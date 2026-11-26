@@ -23,3 +23,9 @@ Forrásazonosító: user_003. Dátum: 2026. november 26.
 Az „Igen” az előző ajánlásra válaszolt: délkeleti öbölváros, délnyugati parti falu, északi völgyi falu, északnyugati dombvidék, kertváros melletti és északkeleti erdő; a városból két vidéki útág, a falvak között várost elkerülő összekötő. Az előző válasz zárókérdése: „Maradjunk a délkeleti városból kiinduló, két vidéki útágas elrendezésnél?”
 
 > Igen, de adjunk nevet a falvaknak, erdőknek és a szigetnek is. Valami direkt fura nevet kell. Ahogy a főváros: 'SlopCity' Ez egy direktbe poénos játék. A főszereplőnk rendre olyanokat csinál és mond, amivel magát alázza meg, a környezet csak adja alá a lovat vagy sajnálja. A humor valóban unott lehet, de a szereplőnkben az a jó, hogy minden kritikát amit kap, azt poénra vesz, hisz mindenről van egy saját jól megformált véleménye amihez ragaszkodik is.
+
+## A fő küldetésszál kért elemei
+
+Forrásazonosító: user_004. Dátum: 2026. november 26.
+
+> Dolgozzuk ki a történet fő küldetés szálát. Mondjuk 3 vagy 4 különböző befejezéssel lehessen odajutni. Legyenek benne Antifa underground réteg, ns underground réteg, legyenek a lehúzós helyek, meg magánszemélyek akik szerveznek bulikat, pár zenekar (Exhumed Divinity, Betegszar, Vaginal Reflux, Kuru mondjuk kezdésnek) akikkel jóban van Káel is. Vezess végig egy ilyen világ és küldetésszál elkészítésén. Segíts, mert egyedül el fogok veszni ebben.

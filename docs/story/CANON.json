@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated_on": "2026-11-26",
   "language": "hu",
-  "purpose": "Kizárólag a felhasználó által rögzített történeti tények. Az ügynöki javaslatok az ISLAND.md és KAEL.md tervezeteiben vannak.",
+  "purpose": "Kizárólag a felhasználó által rögzített történeti tények és követelmények. Az ügynöki javaslatok az ISLAND.md, KAEL.md és MAIN_STORY.md tervezeteiben vannak.",
   "sources": [
     {
       "id": "user_001",
@@ -18,6 +18,11 @@
       "id": "user_003",
       "file": "SOURCES.md",
       "section": "Elfogadott elrendezés és humorirány"
+    },
+    {
+      "id": "user_004",
+      "file": "SOURCES.md",
+      "section": "A fő küldetésszál kért elemei"
     }
   ],
   "entities": [
@@ -75,6 +80,26 @@
       "id": "band_takony",
       "type": "band",
       "name": "Takony"
+    },
+    {
+      "id": "band_exhumed_divinity",
+      "type": "band",
+      "name": "Exhumed Divinity"
+    },
+    {
+      "id": "band_betegszar",
+      "type": "band",
+      "name": "Betegszar"
+    },
+    {
+      "id": "band_vaginal_reflux",
+      "type": "band",
+      "name": "Vaginal Reflux"
+    },
+    {
+      "id": "band_kuru",
+      "type": "band",
+      "name": "Kuru"
     }
   ],
   "facts": [
@@ -416,6 +441,38 @@
       "property": "opinion_pattern",
       "value": "Mindenről saját, jól megformált véleménye van, és ragaszkodik hozzá.",
       "sources": ["user_003"]
+    },
+    {
+      "id": "F037",
+      "subject": "world_main",
+      "property": "requested_ending_count_options",
+      "value": [3, 4],
+      "sources": ["user_004"],
+      "note": "A felhasználó irányadó kérése; a végleges szám és a kimenetek tartalma még nincs eldöntve."
+    },
+    {
+      "id": "F038",
+      "subject": "world_main",
+      "property": "requested_underground_layers",
+      "value": ["Antifa underground réteg", "NS underground réteg"],
+      "sources": ["user_004"],
+      "note": "Az NS rövidítés nincs külön kifejtve; a munkatervezet nemzetiszocialista közegként értelmezi. A megnevezett zenekarok politikai besorolását a felhasználó nem adta meg."
+    },
+    {
+      "id": "F039",
+      "subject": "world_main",
+      "property": "requested_organizer_landscape",
+      "value": ["lehúzós helyek", "magánszemélyek, akik bulikat szerveznek"],
+      "sources": ["user_004"],
+      "note": "A két kategória nem jelenti azt, hogy minden magánszervező lehúzós. Konkrét személyek és helyek még nincsenek megadva."
+    },
+    {
+      "id": "F040",
+      "subject": "char_kael",
+      "property": "friendly_bands",
+      "value": ["band_exhumed_divinity", "band_betegszar", "band_vaginal_reflux", "band_kuru"],
+      "sources": ["user_004"],
+      "note": "Káel jóban van a négy zenekarral. Ebből nem következik politikai kötődés vagy automatikus fellépési ajánlás."
     }
   ]
 }

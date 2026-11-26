@@ -39,3 +39,11 @@ A felhasználó elfogadta a délkeleti öbölvárosból induló két vidéki út
 Forrás: user_003, SOURCES.md. A korábbi karakterterv értelmezését felülírja az érintett pontokon.
 
 A játék szándékosan poénos. Káel rendszeresen maga alázza meg magát a tetteivel és megszólalásaival. A környezete adja alá a lovat vagy sajnálja. Minden kritikát poénra vesz, mindenről saját jól megformált véleménye van, amelyhez ragaszkodik. A korábbi, sértődésre vagy kötelező megjavulásra építő ügynöki javaslat nem tekinthető karakteralapnak. A történet végi változás mértéke és a humor konkrét jelenetei továbbra is nyitottak.
+
+### D007 A fő küldetésszál új követelményei
+
+Forrás: user_004, SOURCES.md.
+
+A felhasználó a fő küldetésszál közös, lépésenként vezetett kidolgozását kéri, irányadóan három vagy négy befejezéssel. A világban jelen legyen Antifa és NS underground réteg, lehúzós helyek és magánszervezők. Káel jóban van az Exhumed Divinity, Betegszar, Vaginal Reflux és Kuru zenekarokkal. A zenekarok politikai besorolása nincs megadva. A közös finálé, a konkrét küldetések és a lehetséges kudarc mint teljes befejezés még megvitatásra váró javaslatok.
+
+A korábbi névjavaslatokra nem érkezett döntés; a felhasználó most a történeti főszálra helyezi a hangsúlyt. Ez nem jelenti a munkanevek elfogadását.

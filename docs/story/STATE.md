@@ -4,7 +4,7 @@ Frissítve: 2026. november 26.
 
 ## A feladat
 
-A sziget helyneveinek kiválasztása és Káel önmegalázó humorának pontosítása zajlik. A korábban kért két párhuzamos történeti ág saját fájlban dolgozik. A játékmenetet a felhasználó külön beszélgetésben tervezi.
+A felhasználó a fő küldetésszál lépésenként vezetett kidolgozását kéri, három vagy négy befejezéssel. Most a történet közös célját és a befejezések alapvető különbségét tisztázzuk. A játékmenetet külön beszélgetésben tervezi. A helynévválasztás nyitva maradt, de nem akadálya a történeti munkának.
 
 ## Mérvadó anyagok
 
@@ -12,6 +12,7 @@ A sziget helyneveinek kiválasztása és Káel önmegalázó humorának pontosí
 - A felhasználó megőrzött felütése: SOURCES.md.
 - Szigetterv: ISLAND.md, az alapelrendezés elfogadott; a nevek és a további részletek javaslatok.
 - Karakterterv: KAEL.md, a rögzített karakteralap külön áll a javasolt jelenetektől és történeti irányoktól.
+- Fő küldetésszál: MAIN_STORY.md, a felhasználó követelményein túl még minden történeti szerkezet és kimenet javaslat.
 - Korábbi döntések: DECISIONS.md.
 
 ## A legújabb elfogadott döntések
@@ -20,7 +21,11 @@ A felhasználó elfogadta a délkeleti öbölvárosból induló két vidéki út
 
 A játék szándékosan poénos. Káel rendre maga alázza meg magát, a környezet adja alá a lovat vagy sajnálja. Minden kritikát poénra vesz, mindenről saját jól megformált véleménye van, amelyhez ragaszkodik. A korábbi sértődő reakciók és a kötelező megjavulás nem karakteralapok. Forrás: user_003; napló: D006.
 
+A főszál kért összetevői: Antifa és NS underground réteg, lehúzós helyek, magánszervezők. Káel jóban van az Exhumed Divinity, Betegszar, Vaginal Reflux és Kuru zenekarokkal. Politikai besorolást nem kaptak. A kért három vagy négy befejezés pontos jelentése még nyitott. Forrás: user_004; napló: D007.
+
 ## Az aktuális javaslatok
+
+Első történeti ajánlás: egy közeledő nagy underground koncertest legyen a közös cél. Több, korábban előkészített kimenethez vezethetne: valódi előzenekari hely, megvásárolt korai nyitósáv, másik baráti koncert, illetve tényleges fellépés nélküli kudarc. A legfontosabb következő kérdés, hogy minden befejezésben teljesüljön-e a nagyobb zenekarral való fellépés. A kudarc mint teljes értékű finálé még nincs elfogadva. A MAIN_STORY.md alternatív szerkezeteket és a közös kidolgozás menetét is tartalmazza.
 
 Ajánlott névsor: Lötty-sziget, Zoknifok (parti falu), Alsósehol (völgyi falu), Púposhát (dombvidék), Papucsos (városközeli erdő), Nyekk-erdő (északkeleti erdő). Egyik új név sincs még elfogadva; a kánonban a helyek neve továbbra is null. A SlopCity név már rögzített.
 
@@ -28,10 +33,12 @@ A KAEL.md ajánlott értelmezése szerint Káel kívülről önmagát alázza me
 
 A nagyváros javasolt belső körzetei: központ, műhelynegyed, sűrű lakónegyed, kertváros. A megadott utazási idők és gazdasági szerepek feltevések; nem írják elő a játszható térkép méretét vagy a valós várakozást.
 
-A basszusgitáros példa szerzői pontosítása gyártói forrással bekerült a KAEL.md végére: a szokásos mély H/B ötödik húr valóban bővíti a hangterjedelmet. A kidolgozott poén javaslata az, hogy Káel a zenekar tudáshiányának megoldását várja a vásárlástól. A felhasználó eredeti példáját a SOURCES.md és a kánon változatlan eredetű karakterpéldaként őrzi.
+A basszusgitáros példa pontosítása és gyártói forrása a KAEL.md végén található. Az eredeti karakterpélda a SOURCES.md és a kánon része maradt.
 
 ## Amit még nem döntöttünk el
 
+- A főszál közös eseménye és szerkezete; három vagy négy finálé legyen-e, és lehessen-e teljes kudarc.
+- A négy baráti zenekar történeti szerepe, a konkrét szervezők és helyszínek, a politikai kapcsolatok és a küldetések.
 - A sziget, a falvak, az erdők és a dombvidék végleges neve; ország, korszak, éghajlat és térképi méret.
 - Az elfogadott alapelrendezésen belüli részletes városrészek, helyszínek és közlekedési rend.
 - Káel életkora, megélhetése, otthona a városon belül, zenekari hangszeres szerepe és kapcsolatai.
@@ -42,6 +49,6 @@ A basszusgitáros példa szerzői pontosítása gyártói forrással bekerült a
 
 ## Következő lépés
 
-A névjavaslatokból kiválasztani vagy módosítani a teljes helynévsort. Ezután a hétköznapi környezet és a városon belüli fontos helyszínek következhetnek. A helyneveket és a további javaslatokat csak elfogadás után kell a kánonba emelni.
+A felhasználóval tisztázni: minden befejezésben ténylegesen fellépjen-e Káel a nagyobb zenekarral, vagy a kudarc is lehet teljes értékű történeti lezárás. Utána kiválasztani a főszál szerkezetét, és ahhoz rendelni a zenekarokat, szervezőket és helyszíneket. Egyszerre egy lényegi döntést kérjünk; a teljes küldetéslistát még ne tekintsük késznek.
 
-A jelen munkaszakaszban a főtörténet még nem készül el. A meglévő cél, a nagyobb zenekarral való fellépés adja majd a történeti szál kiindulását.
+A teljes főtörténet még nincs kidolgozva. A MAIN_STORY.md első munkaváltozata a következő közös döntést készíti elő, nem elfogadott végleges terv.
