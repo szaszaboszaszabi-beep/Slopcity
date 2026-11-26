@@ -57,3 +57,7 @@ Káel fillérbaszó. Semmire nem akar költeni, kivéve arra, hogy minden koncer
 ### D009 Káel tényleg dolgozik és menti a menthetőt
 
 A user_006 tisztázta a D008-ban nyitva hagyott kérdést. Káel igyekszik elvégezni, amit vállalt. Minden meló félremegy valahol, többször a hibája miatt, néha tőle függetlenül. Utána a lehető legtöbbet próbálja megmenteni. A kért főszálhoz több feladatadó, több sorrend, egymást kizáró munkák és ezekből következő befejezések tartoznak. A konkrét munkákat és a négy kimenetet a MAIN_STORY.md javasolja.
+
+### D010 Szereposztás és a kampány kibővítése
+
+user_007. A négy megadott név és zenekari szerep a kánon része. A lakótárs ártatlan megbízásából derül ki az előzenekari lehetőség, majd két párhuzamos első munka nyílik meg. Nagyjából harminc vázlatos küldetésben, több munkát adó szélsőséges jellemekkel, maradandó bukásokkal és kizárásokkal kell kibontani a történetet. A felhasználó összefoglalót, grafikus fát és párhuzamos ügynöki kidolgozást kért a MainQuestLine mappában. A javasolt konkrét feladatok és kapcsolatok az ottani anyagokban olvashatók.

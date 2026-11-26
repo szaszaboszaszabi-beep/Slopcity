@@ -41,3 +41,12 @@ Forrásazonosító: user_005. Dátum: 2026. november 26.
 user_006 · 2026. november 26.
 
 > Legjobb tudása szerint próbálja elvégezni, de mindig történik valami. (Zene boltban rossz embernek szól be, vagy kóbor kutyák rontanak az irodába) Sokszor az ő hibájából romlik el a meló, néha pedig külső tényező teszi tönkre. Mindig történjen valami, és azután próbálja minimalizálni a károkat. Legyen több küldetés adó és sorrendek. Dolgozd ki, hogy ki milyen feladatokat ad, milyen sorrendben lehet őket megcsinálni, milyen feladat elvégzése veszít el egy másik feladatszálat és hogy milyen befejezésekhez jut így a történet.
+
+## Szereposztás és harminc küldetés
+
+user_007 · 2026. november 26.
+
+> Betegszar Dobosa: 'Tárnok'
+> Exhumed Divinity basszerosa az a Kuru énekese és neve: 'Kecske'
+> Kuru gitárosa: 'Kádé'
+> Vaginal reflux marketingese legyen: 'Nixara' aki goth csaj. Minden karakter adjon többféle küldetést is, és egyik zárjon ki másik küldetéseket. Kb mint a GTA-ban is vannak. Több küldetés is választható párhuzamban, legyen olyan amit ha elbukunk akkor elbukik az egész sztoriszál, vagy ha megcsináljuk akkor lezáródik egy másik rész. Sokkal nagyobb fába nyíljon ki az egész. Az első feladatot a lakótárs adja egy ártatlan feladattal. Ott derüljön ki, hogy lesz lehetőség előzenekarozni. Onnan nyíljon meg 2 szál, amikből csílhat újabb szál. Minden küldetés adó személyiségét dolgozzuk ki, meg hogy kik vannak mellettük, a küldetéseket csak vázlatosan jegyezd fel, az legyen benne, hogy a történetben ez mit jelent. Ha végigírtad akkor rajzoljuk is ki egy fa grafikonba az egészet. Összességében legyen mondjuk 30 küldetés is. Ezeket tárold el egy MainQuestLine mappában. Amiben van egy összefoglaló. Ha ez megvan, akkor subagentekkel dolgozd ki párhuzamosan a küldetéseket. Mindegyik legyen humoros, abszurd, undorító igazi grindos fordulattal vagy valami egyszerű és buta ami rámutat a főhősünk primitívségére és butaságára. Ne rugaszkodjon el a földtől, ne legyenek benne beszélő állatok meg szörnyek, maga a szituáció és a főhősünk reakciói legyenek félreérthetők és abszurdak. A játék nem csak a humorra fókuszál, hanem igazi polgárpukkasztásra is. Szélsőségesen ábrázoljuk az antifákat és ns zene tagokat is, a társadalmat, az underground életet kiemelve 1-1 sztereotípiát. A karakterek is szélsőségesen legyenek valamilyenek. Egyik legyen ilyen befásult goregrind arc, aki mindent szarnak gondol ami nem goregrind meg ilyenek.

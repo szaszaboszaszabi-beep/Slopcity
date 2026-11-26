@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated_on": "2026-11-26",
   "language": "hu",
-  "purpose": "Kizárólag a felhasználó által rögzített történeti tények és követelmények. Az ügynöki javaslatok az ISLAND.md, KAEL.md és MAIN_STORY.md tervezeteiben vannak.",
+  "purpose": "Kizárólag a felhasználó által rögzített történeti tények és követelmények. Az ügynöki javaslatok az ISLAND.md, KAEL.md és a MainQuestLine mappa tervezeteiben vannak.",
   "sources": [
     {
       "id": "user_001",
@@ -33,6 +33,11 @@
       "id": "user_006",
       "file": "SOURCES.md",
       "section": "Káel munkamorálja és a küldetések"
+    },
+    {
+      "id": "user_007",
+      "file": "SOURCES.md",
+      "section": "Szereposztás és harminc küldetés"
     }
   ],
   "entities": [
@@ -110,6 +115,31 @@
       "id": "band_kuru",
       "type": "band",
       "name": "Kuru"
+    },
+    {
+      "id": "char_tarnok",
+      "type": "character",
+      "name": "Tárnok"
+    },
+    {
+      "id": "char_kecske",
+      "type": "character",
+      "name": "Kecske"
+    },
+    {
+      "id": "char_kade",
+      "type": "character",
+      "name": "Kádé"
+    },
+    {
+      "id": "char_nixara",
+      "type": "character",
+      "name": "Nixara"
+    },
+    {
+      "id": "char_roommate",
+      "type": "character",
+      "name": null
     }
   ],
   "facts": [
@@ -522,6 +552,102 @@
       "property": "mission_progression",
       "value": "Több küldetésadó, eltérő teljesítési sorrendek és egymást kizáró feladatszálak vezessenek a befejezésekhez.",
       "sources": ["user_006"]
+    },
+    {
+      "id": "F046",
+      "subject": "char_tarnok",
+      "property": "band_roles",
+      "value": [
+        {
+          "band": "band_betegszar",
+          "role": "dobos"
+        }
+      ],
+      "sources": [
+        "user_007"
+      ]
+    },
+    {
+      "id": "F047",
+      "subject": "char_kecske",
+      "property": "band_roles",
+      "value": [
+        {
+          "band": "band_exhumed_divinity",
+          "role": "basszusgitáros"
+        },
+        {
+          "band": "band_kuru",
+          "role": "énekes"
+        }
+      ],
+      "sources": [
+        "user_007"
+      ]
+    },
+    {
+      "id": "F048",
+      "subject": "char_kade",
+      "property": "band_roles",
+      "value": [
+        {
+          "band": "band_kuru",
+          "role": "gitáros"
+        }
+      ],
+      "sources": [
+        "user_007"
+      ]
+    },
+    {
+      "id": "F049",
+      "subject": "char_nixara",
+      "property": "band_roles",
+      "value": [
+        {
+          "band": "band_vaginal_reflux",
+          "role": "marketinges"
+        }
+      ],
+      "sources": [
+        "user_007"
+      ]
+    },
+    {
+      "id": "F050",
+      "subject": "char_nixara",
+      "property": "character_description",
+      "value": "Goth csaj.",
+      "sources": [
+        "user_007"
+      ]
+    },
+    {
+      "id": "F051",
+      "subject": "char_roommate",
+      "property": "opens_main_quest",
+      "value": "Káel lakótársa ártatlan feladatot ad. A munka során derül ki az előzenekari lehetőség. Utána két szál nyílik, amelyek újabb ágakra válnak.",
+      "sources": [
+        "user_007"
+      ]
+    },
+    {
+      "id": "F052",
+      "subject": "world_main",
+      "property": "campaign_scope",
+      "value": "Nagyjából 30 küldetés. Minden küldetésadó többféle feladatot ad. Több munka választható párhuzamosan. Kudarc vagy másik küldetés teljesítése egy egész szálat is végleg lezárhat.",
+      "sources": [
+        "user_007"
+      ]
+    },
+    {
+      "id": "F053",
+      "subject": "world_main",
+      "property": "satire_direction",
+      "value": "Földhözragadt, abszurd, polgárpukkasztó underground szatíra, emberi túlzásokkal, szélsőséges jellemekkel és undorító grindos fordulatokkal. A szereplők között van befásult goregrind-purista. A nézőpont az antifasiszta és NS zenei közegek, illetve a társadalom jellegzetes pózait is kifigurázza. A beszélő állatok és szörnyek kívül esnek a világon.",
+      "sources": [
+        "user_007"
+      ]
     }
   ]
 }

@@ -1,0 +1,485 @@
+{
+  "version": 1,
+  "status": "Munkaváltozat",
+  "semantics": {
+    "requires": "Külső lista VAGY, belső lista ÉS. Üres lista a nyitány.",
+    "excludes": "Sikeres teljesítés zárja ki a felsorolt feladatokat. Egy küldetés egyszer oldható fel teljesítettként vagy végleg elbukottként.",
+    "hardFail": "A két jelölt munkánál a látható határidő után a bukás végleges. Egyéb bonyodalmaknál a kárenyhítés továbbvisz.",
+    "reservation": "22, 25, 26 vagy 27 teljesítése lezárja a hétköznapi megbízásokat. Ezután csak a választott foglalás fináléja jön, a 27 közvetlenül lezárja a játékot."
+  },
+  "quests": [
+    {
+      "id": "01",
+      "title": "Csak a jénait",
+      "giver": "Bori",
+      "requires": [],
+      "excludes": [],
+      "hardFail": null,
+      "final": [],
+      "beat": "Jénai sütőtál visszavitele. A tál gazdájánál derül ki, hogy a Vakáram elé helyi nyitóbandát keresnek. Bori két telefonszámot ad."
+    },
+    {
+      "id": "02",
+      "title": "Csörög a lábdob",
+      "giver": "Tárnok",
+      "requires": [
+        [
+          "01"
+        ]
+      ],
+      "excludes": [],
+      "hardFail": null,
+      "final": [],
+      "beat": "Betegszar-pakolás. Tárnok egy meló után a próba és a falusi buli felé ajánlja Káelt."
+    },
+    {
+      "id": "03",
+      "title": "Fekete a feketén",
+      "giver": "Nixara",
+      "requires": [
+        [
+          "01"
+        ]
+      ],
+      "excludes": [],
+      "hardFail": null,
+      "final": [],
+      "beat": "Vaginal Reflux-sajtófotó. Nixara egy mentett képért bemutatja az egymástól független pénztáras és közösségi szervezőt."
+    },
+    {
+      "id": "04",
+      "title": "Két név, egy torok",
+      "giver": "Kecske",
+      "requires": [
+        [
+          "02"
+        ]
+      ],
+      "excludes": [],
+      "hardFail": null,
+      "final": [],
+      "beat": "Kecske egyszerre két zenekarhoz tartozik. Ki melyik felvételen hallható? Egyetlen ingyenes stúdióóra marad."
+    },
+    {
+      "id": "05",
+      "title": "A faluház kulcsa",
+      "giver": "Kádé",
+      "requires": [
+        [
+          "02"
+        ]
+      ],
+      "excludes": [],
+      "hardFail": null,
+      "final": [],
+      "beat": "Kádé falusi teremkulcsot szerez. Kiderül, kihez kell később visszavinni, és miért számít a dobszőnyeg."
+    },
+    {
+      "id": "06",
+      "title": "A kirakat másik oldala",
+      "giver": "Nóri",
+      "requires": [
+        [
+          "03"
+        ]
+      ],
+      "excludes": [],
+      "hardFail": null,
+      "final": [],
+      "beat": "Két est összekeverhető a kirakatban. Nóri helyreigazítást kér. Varrónál kell egy rossz helyre került személyes tárgyat is átvenni."
+    },
+    {
+      "id": "07",
+      "title": "Két kassza, egy ajtó",
+      "giver": "Feri",
+      "requires": [
+        [
+          "03"
+        ]
+      ],
+      "excludes": [],
+      "hardFail": null,
+      "final": [],
+      "beat": "Káel a lehúzós előtérben találkozik Ferivel. A vendégjegy, a nagytermi belépő és a ruhatár eltérő jogosultság."
+    },
+    {
+      "id": "08",
+      "title": "Kölcsön gurul",
+      "giver": "Bori",
+      "requires": [
+        [
+          "04"
+        ],
+        [
+          "07"
+        ]
+      ],
+      "excludes": [],
+      "hardFail": null,
+      "final": [],
+      "beat": "Bori kölcsön bevásárlókocsija koncertcuccot visz. A lakók visszakérik, és tételes elszámolás lesz belőle."
+    },
+    {
+      "id": "09",
+      "title": "Egy perc szenny",
+      "giver": "Tárnok",
+      "requires": [
+        [
+          "04"
+        ]
+      ],
+      "excludes": [
+        "10"
+      ],
+      "hardFail": null,
+      "final": [],
+      "beat": "Tárnok az utolsó ingyen stúdióórában élő Takony-számot rögzítene. Ez elveszi a 10 közös stúdióidejét."
+    },
+    {
+      "id": "10",
+      "title": "Két banda, egy kazetta",
+      "giver": "Kecske",
+      "requires": [
+        [
+          "04"
+        ]
+      ],
+      "excludes": [
+        "09"
+      ],
+      "hardFail": null,
+      "final": [],
+      "beat": "Kecske ugyanazt az órát a nyers, kétoldalas próbaszalag mentésére fordítja. Elvész 09, megnyílik 17."
+    },
+    {
+      "id": "11",
+      "title": "A terem estig tart",
+      "giver": "Kádé",
+      "requires": [
+        [
+          "05"
+        ]
+      ],
+      "excludes": [],
+      "hardFail": "Elvész a falusi foglalás és az E3.",
+      "final": [],
+      "beat": "A völgyi terembérletet személyesen meg kell újítani a jól látható zárásig. Kemény bukásnál más kapja a termet és az udvart is."
+    },
+    {
+      "id": "12",
+      "title": "A dobszőnyeg alja",
+      "giver": "Tárnok",
+      "requires": [
+        [
+          "05"
+        ]
+      ],
+      "excludes": [],
+      "hardFail": null,
+      "final": [],
+      "beat": "A dobszőnyeg használható felét kell megtalálni. A megmentett szőnyeg elég a szabadtéri pótszínpadhoz."
+    },
+    {
+      "id": "13",
+      "title": "Kié a doboz?",
+      "giver": "Varró",
+      "requires": [
+        [
+          "06"
+        ]
+      ],
+      "excludes": [],
+      "hardFail": null,
+      "final": [],
+      "beat": "Varrónál maradt a közös használatú öltözőből egy fellépő doboza. Visszaadás közben látszik az NS pince hétköznapi kirekesztése."
+    },
+    {
+      "id": "14",
+      "title": "A támogatói leves",
+      "giver": "Nóri",
+      "requires": [
+        [
+          "06"
+        ]
+      ],
+      "excludes": [],
+      "hardFail": null,
+      "final": [],
+      "beat": "Nóri antifasiszta estjének konyhája és a visszaigényelhető belépők. Kinek tették félre a vendéghelyeket?"
+    },
+    {
+      "id": "15",
+      "title": "A ruhatár kulcsa",
+      "giver": "Feri",
+      "requires": [
+        [
+          "07"
+        ]
+      ],
+      "excludes": [],
+      "hardFail": "Elvész az előtéri foglalás és az E2.",
+      "final": [],
+      "beat": "Név szerinti átvétellel kell visszaadni a ruhatár kulcsát a műszak végéig. Ha a tartalék üzemeltető kapja, elesik a pulttal együtt járó koncertlehetőség."
+    },
+    {
+      "id": "16",
+      "title": "A címlap hátulja",
+      "giver": "Nixara",
+      "requires": [
+        [
+          "07"
+        ]
+      ],
+      "excludes": [],
+      "hardFail": null,
+      "final": [],
+      "beat": "Nixara menti a nyomdából a pontos előtéri ajánlatot és az eredeti képet. Saját anyagból készülhet a 24."
+    },
+    {
+      "id": "17",
+      "title": "A szalag két vége",
+      "giver": "Kecske",
+      "requires": [
+        [
+          "10"
+        ]
+      ],
+      "excludes": [],
+      "hardFail": null,
+      "final": [],
+      "beat": "A 10-es nyers szalagból Kecske kihall egy Takony-számot, címkézi és tisztázza a felvétel gazdáját."
+    },
+    {
+      "id": "18",
+      "title": "A faluban marad",
+      "giver": "Kádé",
+      "requires": [
+        [
+          "11"
+        ]
+      ],
+      "excludes": [],
+      "hardFail": null,
+      "final": [],
+      "beat": "A 11-ben biztosított faluházi foglalás mögé Kádé hangfalat és helyi embert szerez."
+    },
+    {
+      "id": "19",
+      "title": "A levett név",
+      "giver": "Varró",
+      "requires": [
+        [
+          "13"
+        ]
+      ],
+      "excludes": [
+        "20"
+      ],
+      "hardFail": null,
+      "final": [],
+      "beat": "Varrónál a Takony engedély nélküli névhasználatát tisztázza Káel, az eredeti anyagot visszakéri. Ugyanekkor tartják 20 név szerinti átadását."
+    },
+    {
+      "id": "20",
+      "title": "Akiért félretették",
+      "giver": "Nóri",
+      "requires": [
+        [
+          "14"
+        ]
+      ],
+      "excludes": [
+        "19"
+      ],
+      "hardFail": null,
+      "final": [],
+      "beat": "Nóri közösségi estjén Káel átadja a félretett helyeket az érintett vendégeknek. Ugyanabban az idősávban Varró nyomdai átvétele elvész."
+    },
+    {
+      "id": "21",
+      "title": "Leltár a gangon",
+      "giver": "Bori",
+      "requires": [
+        [
+          "08"
+        ]
+      ],
+      "excludes": [],
+      "hardFail": null,
+      "final": [],
+      "beat": "A lakótárs közös leltára segít visszaadni a kölcsönkocsit. Menthető vele a falusi technika és lesz két személyes vendégjegy."
+    },
+    {
+      "id": "22",
+      "title": "Udvar lefoglalva",
+      "giver": "Kádé",
+      "requires": [
+        [
+          "18",
+          "12"
+        ],
+        [
+          "18",
+          "21"
+        ]
+      ],
+      "excludes": [
+        "25",
+        "26",
+        "27"
+      ],
+      "hardFail": null,
+      "final": [],
+      "beat": "A falusi foglalás vállalása. Megvan a hangfal, továbbá vagy szőnyeg, vagy a 21-ben visszakapott guruló szállítóeszköz. Innen a hangfalas udvarhoz mennek."
+    },
+    {
+      "id": "23",
+      "title": "A vállalható perc",
+      "giver": "Tárnok",
+      "requires": [
+        [
+          "09",
+          "20"
+        ],
+        [
+          "17",
+          "20"
+        ]
+      ],
+      "excludes": [
+        "24"
+      ],
+      "hardFail": null,
+      "final": [],
+      "beat": "Tárnok ajánlja a Takonyt a Nórinál ledolgozott est és egy kipróbálható felvétel alapján. A Takony egyetlen városi jelentkezésével a 24 kiesik."
+    },
+    {
+      "id": "24",
+      "title": "A saját nevünkben",
+      "giver": "Nixara",
+      "requires": [
+        [
+          "16"
+        ],
+        [
+          "19"
+        ]
+      ],
+      "excludes": [
+        "23"
+      ],
+      "hardFail": null,
+      "final": [],
+      "beat": "Nixara olyan előtéri programlapot készít, amelyből látszik, mire szól a jegy. Forrás az eredeti nyomat vagy a Varrótól visszakért anyag. A Takony egyetlen városi jelentkezésével a 23 kiesik."
+    },
+    {
+      "id": "25",
+      "title": "Egy sor a műsorlapon",
+      "giver": "Nóri",
+      "requires": [
+        [
+          "23"
+        ]
+      ],
+      "excludes": [
+        "22",
+        "26",
+        "27"
+      ],
+      "hardFail": null,
+      "final": [],
+      "beat": "Nóri egyetlen számra igazolja vissza a Takonyt a Vakáram elé. Szombati vállalás, a többi foglalás elesik."
+    },
+    {
+      "id": "26",
+      "title": "Apró betűs színpad",
+      "giver": "Feri",
+      "requires": [
+        [
+          "15",
+          "24"
+        ]
+      ],
+      "excludes": [
+        "22",
+        "25",
+        "27"
+      ],
+      "hardFail": null,
+      "final": [],
+      "beat": "Feri az egyértelmű programlappal és a 15-ben megmentett ruhatárral együtt köti le az előteret. Munka fejében jár a sáv."
+    },
+    {
+      "id": "27",
+      "title": "Plusz egy néző",
+      "giver": "Bori",
+      "requires": [
+        [
+          "21",
+          "02",
+          "03"
+        ]
+      ],
+      "excludes": [
+        "22",
+        "25",
+        "26"
+      ],
+      "hardFail": null,
+      "final": [
+        "E4"
+      ],
+      "beat": "Bori kéri, hogy a maradék vendégjeggyel segítsen egy embernek bejutni. Káel önként a közönséget választja; E4."
+    },
+    {
+      "id": "28",
+      "title": "Nyolcvan másodperc",
+      "giver": "Tárnok",
+      "requires": [
+        [
+          "25"
+        ]
+      ],
+      "excludes": [],
+      "hardFail": null,
+      "final": [
+        "E1",
+        "E4"
+      ],
+      "beat": "Tárnokkal a nagyterem lerövidült beállását kell megmenteni. Egy saját szám a főzenekar előtt (E1), vagy átadott műsoridő és hely a nézőtéren (E4)."
+    },
+    {
+      "id": "29",
+      "title": "A ruhatár előtt",
+      "giver": "Nixara",
+      "requires": [
+        [
+          "26"
+        ]
+      ],
+      "excludes": [],
+      "hardFail": null,
+      "final": [
+        "E2",
+        "E4"
+      ],
+      "beat": "Nixara a fellépők és az előtéri valódi közönség egymásra találását menti. Játszanak, de két jövőbeli műszakot vállalnak (E2), vagy végig rendbe teszik a pultot és nézőként jutnak a nagyterembe (E4)."
+    },
+    {
+      "id": "30",
+      "title": "Az udvar hangja",
+      "giver": "Kecske",
+      "requires": [
+        [
+          "22"
+        ]
+      ],
+      "excludes": [],
+      "hardFail": null,
+      "final": [
+        "E3"
+      ],
+      "beat": "Kecske a Kuru énekeseként a falusi udvaron a Takonnyal megment egy valódi helyi bulit. A városi Vakáramot lekésik (E3)."
+    }
+  ]
+}
