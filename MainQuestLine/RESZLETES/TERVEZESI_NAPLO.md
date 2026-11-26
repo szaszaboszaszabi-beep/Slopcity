@@ -35,10 +35,10 @@ Státusz: fejlesztési dokumentáció készül, az új részletek ügynöki java
 | `kuldetes`: közös szabályok és manifest | Elkészült, önellenőrzéssel átadva. |
 | `varos`: helyszínek és assetigények | Elkészült, 17 helyszín, 133 pont, 34 csomag és mátrixsor. |
 | `karakter`: hang és folytonosság | Elkészült, 34 jelenet, 206 hangmintapont. |
-| `kuldetes`: Q01–Q04 | Folyamatban. |
+| `kuldetes`: Q01–Q04 | Elkészült, önellenőrzéssel átadva. |
 | `kuldetes_05_08`: Q05–Q08 | Folyamatban. |
 | `kuldetes_09_12`: Q09–Q12 | Folyamatban. |
-| Q13–Q16 | Kiosztásra vár. |
+| `kuldetes_13_16`: Q13–Q16 | Folyamatban. |
 | Q17–Q20 | Kiosztásra vár. |
 | Q21–Q24 | Kiosztásra vár. |
 | Q25–Q28 | Kiosztásra vár. |
