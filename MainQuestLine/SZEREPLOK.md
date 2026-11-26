@@ -1,6 +1,6 @@
 # Akiktől Káel szívességet kér
 
-Nyolc ember ad munkát. Káel négyet a zenekarokon keresztül ismer, eggyel közös a villanyszámlája, hárommal egy-egy buli hozza össze. A mellettük dolgozó embereknek saját érdekük van az estében. Ebből derül ki, hogy Káel egy-egy balhé után kinek tartozik valójában. Az alábbi személyiségek a játékhoz javasolt fiktív alakítások.
+Tíz ember ad munkát. Az eredeti nyolcból Káel négyet a zenekarokon keresztül ismer, eggyel közös a villanyszámlája, hárommal egy-egy buli hozza össze. A parti ág két új megbízójához Bori szívességfuvarjai vezetnek. A mellettük dolgozó embereknek saját érdekük van az estében. Ebből derül ki, hogy Káel egy-egy balhé után kinek tartozik valójában. Az alábbi személyiségek és az új nevek a játékhoz javasolt fiktív alakítások.
 
 ## Bori · a lakótárs
 
@@ -49,3 +49,21 @@ Feri a „helyi színtér támogatása” felirat mögött külön pénztárat n
 Varró vérvonalról meg hagyományról beszél a műbőr kanapén ülve, amelynek a tulajdonosát három hete képtelen megnevezni. Szerinte minden a rangsoron múlik. Köszönésnél is megvárja, míg a többiek előreengedik az ajtóban. A körének önképe a hétköznapi kirekesztésben lesz látható. Amikor elküldenek egy vendéget, Varró az ajtósára mutat, az ajtós a pince „régi rendjére”, végül egyedül az áll kinn a hidegben, akit elküldtek. Az ő kárát a játék komolyan veszi. A röhej annak jár, aki még a felelősségért is beosztottat keres.
 
 **Melói.** 13 más öltözői dobozának azonosítása és visszajuttatása, 19 Káel saját zenekarnevének levétele egy téves programról és az eredeti anyag visszaadása. Káelnek mindkét alkalommal személyesen kell beszélnie valakivel, aki egy szívességet politikai közelségként ad tovább. **Mellette** Csatos vezeti a pince kulcsfüzetét. A papírokról gondosan kihúzza a hibás nevet, és közben az ajtónál továbbra is ugyanaz az ember vár. Nóri és Varró személyes átadása egy időre esik. Akihez Káel odamegy, annak a dolgát menti meg, a másik megoldást keres helyette.
+
+## A parti falu beszéde és jellemei
+
+A helyi szereplők erősen vidékies, tájszólásos, egyszerű és időnként bután hangzó beszéde felhasználói irány. A munkaváltozatban visszatér a „mög”, „vót”, „gyüjjé”, „eccer”, „oszt”; rövid mondatok, szó szerint vett fordulatok és ételhez, fuvarhoz, háztáji munkához kötött hasonlatok adják a hangot. Ez kitalált helyi beszéd, nem valamely valós tájegység pontos nyelvjárása. Minden megszólalásnak érthetőnek kell maradnia.
+
+Az új helyi mellékalakok is ezt a hangot kapják. A különbséget az adja, hogy ki mit ért félre és miben makacs. Pista a rakodást érti, Marika az embereket a tányérjuk alapján számolja, Lali a gombokhoz vonzódik. Egyszerűek és tudnak butaságot mondani, de egyikük sem magyarázza meg helyette mindig a világot Káelnek. Káel a saját véleményét itt is megtartja, a kritikát is poénnak veszi.
+
+## Pista · parti fuvaros és alkalmi hangcuccos
+
+Ha háromszor kellett megfordulnia egy udvaron, arról még este is beszámol. Egy tiszta pokrócot is névvel ad kölcsön, a saját zsebkendőjét viszont mindenre alkalmas csomagolóanyagnak tartja. A hangcuccot azért ismeri, mert ő szokta vinni, nem azért, mert zenei tekintély. „A láda nehezit én tudom. Te tudod, mé' köll bele ordítani.” Bori kisebb szívességfuvarjai révén ismeri. A vállalt visszautat akkor is megtartja, ha közben végig morgolódik.
+
+**Melói:** 31 csomagolás és szállítás, 33 udvari hangosítás és kábelrend. **Mellette** Lali minden hanghibát hangerővel javítana. Ha nem működik, szerinte a hosszabbító túl hosszú, és a hang elfárad, mire odaér. A 33-ban végül Pista utasítását követi, a 34-ben az asztal elhúzásával ő rontja el a videót. Pista és Lali is tévedhet; Káel a konkrét rakodásban és kárenyhítésben segít nekik.
+
+## Marika · a parti közösségi ház gondnoka
+
+Minden ígéretet adagban tart számon. Négy segítő az négy tányér, egy késő ember az félretett kenyér. A grindot nem tudja elhelyezni: „Ez a hörgős vagy a másik hörgős?” Attól még az udvari próbát engedi, ha a konyha és a járóút rendben marad. Ha valaki magyarázkodik, eléteszi a mosogatótálat: „Beszéjjé, fiam, a szád attúl még szabad.” Nórinak padot és tálakat szokott adni; a városi szervező azért hisz a beszámolójának, mert az előző szívességeknél is megmondta, ki mit végzett el.
+
+**Melói:** 32 közös evés előkészítése és az elrontott adagok utáni munka, 34 a megígért próba felvétele és rendes lezárása. Káelről konkrétan azt mondhatja el, hogy a maga után hagyott koszt feltakarította és a vállalt munkát befejezte. A zenéjére nem ígér minőséget. A parti helyiek lakóhelye és beszéde nem rendel politikai oldalt az ismerős zenekarokhoz.

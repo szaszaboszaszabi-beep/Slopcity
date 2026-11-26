@@ -1,0 +1,110 @@
+digraph G {
+graph [newrank=true, rankdir=TB, bgcolor="#f6f4ed", pad="0.35", nodesep="0.38", ranksep="0.6", splines=ortho, fontname="Arial", fontsize=22, labelloc=t, label="KAPUNYITÁS ELŐTT\n34 küldetés · két falu · négy befejezés\n "];
+node [shape=box, style="rounded,filled", fontname="Arial", fontsize=11, color="#68918b", fillcolor="#e2eeea", fontcolor="#203c3c", penwidth=1.3, margin="0.15,0.11"];
+edge [color="#688a86", arrowsize=0.65, penwidth=1.1, fontname="Arial", fontsize=9];
+Q01 [label="01 / Bori\nCsak a jénait", fillcolor="#e3edf7", color="#667b82"];
+Q02 [label="02 / Tárnok\nCsörög a lábdob", fillcolor="#e3edf7", color="#667b82"];
+Q03 [label="03 / Nixara\nFekete a feketén", fillcolor="#e3edf7", color="#667b82"];
+Q04 [label="04 / Kecske\nKét név, egy torok", fillcolor="#e3edf7", color="#667b82"];
+Q05 [label="05 / Kádé\nA faluház kulcsa", fillcolor="#e5efd8", color="#667b82"];
+Q06 [label="06 / Nóri\nA kirakat másik oldala", fillcolor="#e3edf7", color="#667b82"];
+Q07 [label="07 / Feri\nKét kassza, egy ajtó", fillcolor="#e3edf7", color="#667b82"];
+Q08 [label="08 / Bori\nKölcsön gurul\nKell: 04 VAGY 07", fillcolor="#e3edf7", color="#667b82"];
+Q09 [label="09 / Tárnok\nEgy perc szenny\nKizárja: 10", fillcolor="#e3edf7", color="#667b82"];
+Q10 [label="10 / Kecske\nKét banda, egy kazetta\nKizárja: 09", fillcolor="#e3edf7", color="#667b82"];
+Q11 [label="11 / Kádé\nA terem estig tart\nBUKÁS: E3 elvész", fillcolor="#e5efd8", color="#667b82"];
+Q12 [label="12 / Tárnok\nA dobszőnyeg alja", fillcolor="#e3edf7", color="#667b82"];
+Q13 [label="13 / Varró\nKié a doboz?", fillcolor="#e3edf7", color="#667b82"];
+Q14 [label="14 / Nóri\nA támogatói leves", fillcolor="#e3edf7", color="#667b82"];
+Q15 [label="15 / Feri\nA ruhatár kulcsa\nBUKÁS: E2 elvész", fillcolor="#e3edf7", color="#667b82"];
+Q16 [label="16 / Nixara\nA címlap hátulja", fillcolor="#e3edf7", color="#667b82"];
+Q17 [label="17 / Kecske\nA szalag két vége", fillcolor="#e3edf7", color="#667b82"];
+Q18 [label="18 / Kádé\nA faluban marad", fillcolor="#e5efd8", color="#667b82"];
+Q19 [label="19 / Varró\nA levett név\nKizárja: 20", fillcolor="#e3edf7", color="#667b82"];
+Q20 [label="20 / Nóri\nAkiért félretették\nKizárja: 19", fillcolor="#e3edf7", color="#667b82"];
+Q21 [label="21 / Bori\nLeltár a gangon", fillcolor="#e3edf7", color="#667b82"];
+Q22 [label="22 / Kádé\nUdvar lefoglalva\nKell: 18 ÉS (12 VAGY 21)\nSZOMBAT: EGYET VÁLLALHATSZ", fillcolor="#e5efd8", color="#667b82"];
+Q23 [label="23 / Tárnok\nA vállalható perc\nKell: (20 ÉS (09 VAGY 17))\nVAGY 34\nKizárja: 24", fillcolor="#e3edf7", color="#667b82"];
+Q24 [label="24 / Nixara\nA saját nevünkben\nKell: 16 VAGY 19\nKizárja: 23", fillcolor="#e3edf7", color="#667b82"];
+Q25 [label="25 / Nóri\nEgy sor a műsorlapon\nSZOMBAT: EGYET VÁLLALHATSZ", fillcolor="#e3edf7", color="#667b82"];
+Q26 [label="26 / Feri\nApró betűs színpad\nKell: 15 ÉS 24\nSZOMBAT: EGYET VÁLLALHATSZ", fillcolor="#e3edf7", color="#667b82"];
+Q27 [label="27 / Bori\nPlusz egy néző\nKell: 21 ÉS 02 ÉS 03\nSZOMBAT: EGYET VÁLLALHATSZ", fillcolor="#e3edf7", color="#667b82"];
+Q28 [label="28 / Tárnok\nNyolcvan másodperc", fillcolor="#e3edf7", color="#667b82"];
+Q29 [label="29 / Nixara\nA ruhatár előtt", fillcolor="#e3edf7", color="#667b82"];
+Q30 [label="30 / Kecske\nAz udvar hangja", fillcolor="#e5efd8", color="#667b82"];
+Q31 [label="31 / Pista\nA láda szaga\nKell: 02 VAGY 03\nAUTOMATIKUS NYITÁS", fillcolor="#fff0c7", color="#667b82"];
+Q32 [label="32 / Marika\nA kocsonya nem leves", fillcolor="#fff0c7", color="#667b82"];
+Q33 [label="33 / Pista\nMög ne tekerd", fillcolor="#fff0c7", color="#667b82"];
+Q34 [label="34 / Marika\nA kamera mögött\nKell: 32 ÉS 33\nFelvétel + személyes ajánlás", fillcolor="#fff0c7", color="#667b82"];
+subgraph cluster_giver_0 { label="Bori / 4 küldetés"; fontname="Arial"; fontsize=14; fontcolor="#354c55"; color="#8c989e"; penwidth=1.6; margin=16; style="rounded"; Q01; Q08; Q21; Q27; }
+subgraph cluster_giver_1 { label="Tárnok / 5 küldetés"; fontname="Arial"; fontsize=14; fontcolor="#354c55"; color="#8c989e"; penwidth=1.6; margin=16; style="rounded"; Q02; Q09; Q12; Q23; Q28; }
+subgraph cluster_giver_2 { label="Nixara / 4 küldetés"; fontname="Arial"; fontsize=14; fontcolor="#354c55"; color="#8c989e"; penwidth=1.6; margin=16; style="rounded"; Q03; Q16; Q24; Q29; }
+subgraph cluster_giver_3 { label="Kecske / 4 küldetés"; fontname="Arial"; fontsize=14; fontcolor="#354c55"; color="#8c989e"; penwidth=1.6; margin=16; style="rounded"; Q04; Q10; Q17; Q30; }
+subgraph cluster_giver_4 { label="Kádé / 4 küldetés"; fontname="Arial"; fontsize=14; fontcolor="#354c55"; color="#8c989e"; penwidth=1.6; margin=16; style="rounded"; Q05; Q11; Q18; Q22; }
+subgraph cluster_giver_5 { label="Nóri / 4 küldetés"; fontname="Arial"; fontsize=14; fontcolor="#354c55"; color="#8c989e"; penwidth=1.6; margin=16; style="rounded"; Q06; Q14; Q20; Q25; }
+subgraph cluster_giver_6 { label="Feri / 3 küldetés"; fontname="Arial"; fontsize=14; fontcolor="#354c55"; color="#8c989e"; penwidth=1.6; margin=16; style="rounded"; Q07; Q15; Q26; }
+subgraph cluster_giver_7 { label="Varró / 2 küldetés"; fontname="Arial"; fontsize=14; fontcolor="#354c55"; color="#8c989e"; penwidth=1.6; margin=16; style="rounded"; Q13; Q19; }
+subgraph cluster_giver_8 { label="Pista / 2 küldetés"; fontname="Arial"; fontsize=14; fontcolor="#354c55"; color="#8c989e"; penwidth=1.6; margin=16; style="rounded"; Q31; Q33; }
+subgraph cluster_giver_9 { label="Marika / 2 küldetés"; fontname="Arial"; fontsize=14; fontcolor="#354c55"; color="#8c989e"; penwidth=1.6; margin=16; style="rounded"; Q32; Q34; }
+Q01 -> Q02;
+Q01 -> Q03;
+Q02 -> Q04;
+Q02 -> Q05;
+Q03 -> Q06;
+Q03 -> Q07;
+Q04 -> Q08;
+Q07 -> Q08;
+Q04 -> Q09;
+Q04 -> Q10;
+Q05 -> Q11;
+Q05 -> Q12;
+Q06 -> Q13;
+Q06 -> Q14;
+Q07 -> Q15;
+Q07 -> Q16;
+Q10 -> Q17;
+Q11 -> Q18;
+Q13 -> Q19;
+Q14 -> Q20;
+Q08 -> Q21;
+Q18 -> Q22;
+Q12 -> Q22;
+Q21 -> Q22;
+Q09 -> Q23;
+Q20 -> Q23;
+Q17 -> Q23;
+Q34 -> Q23 [color="#ac741e", penwidth=1.7];
+Q16 -> Q24;
+Q19 -> Q24;
+Q23 -> Q25;
+Q15 -> Q26;
+Q24 -> Q26;
+Q21 -> Q27;
+Q02 -> Q27;
+Q03 -> Q27;
+Q25 -> Q28;
+Q26 -> Q29;
+Q22 -> Q30;
+Q02 -> Q31 [color="#ac741e", penwidth=1.7];
+Q03 -> Q31 [color="#ac741e", penwidth=1.7];
+Q31 -> Q32 [color="#ac741e", penwidth=1.7];
+Q31 -> Q33 [color="#ac741e", penwidth=1.7];
+Q32 -> Q34 [color="#ac741e", penwidth=1.7];
+Q33 -> Q34 [color="#ac741e", penwidth=1.7];
+Q09 -> Q10 [dir=both, arrowhead=tee, arrowtail=tee, style=dashed, color="#b25d58", constraint=false];
+Q19 -> Q20 [dir=both, arrowhead=tee, arrowtail=tee, style=dashed, color="#b25d58", constraint=false];
+Q23 -> Q24 [dir=both, arrowhead=tee, arrowtail=tee, style=dashed, color="#b25d58", constraint=false];
+E1 [label="E1\nNyolcvan másodperc", fillcolor="#315e5c", color="#315e5c", fontcolor="white", penwidth=2];
+E2 [label="E2\nIngyen volt, csak tartozom", fillcolor="#315e5c", color="#315e5c", fontcolor="white", penwidth=2];
+E3 [label="E3\nA mi esténk", fillcolor="#315e5c", color="#315e5c", fontcolor="white", penwidth=2];
+E4 [label="E4\nA listán voltam", fillcolor="#315e5c", color="#315e5c", fontcolor="white", penwidth=2];
+Q27 -> E4 [color="#315e5c", penwidth=1.7];
+Q28 -> E1 [color="#315e5c", penwidth=1.7];
+Q28 -> E4 [color="#315e5c", penwidth=1.7];
+Q29 -> E2 [color="#315e5c", penwidth=1.7];
+Q29 -> E4 [color="#315e5c", penwidth=1.7];
+Q30 -> E3 [color="#315e5c", penwidth=1.7];
+{rank=same; E1; E2; E3; E4;}
+LEGEND [shape=plain, fontcolor="#526764", fontsize=11, label="Közös körvonal: ugyanaz a küldetésadó.\nDobozháttér: kék = SlopCity; zöld = völgyi falu; sárga = parti falu.\nNyíl: előfeltétel; piros szaggatás: kizárás. A doboz ÉS/VAGY sora dönt.\nA szombati vállalás lezárja az összes többi hétköznapi munkát."];
+E4 -> LEGEND [style=invis];
+}

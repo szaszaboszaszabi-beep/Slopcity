@@ -61,3 +61,21 @@ A user_006 tisztázta a D008-ban nyitva hagyott kérdést. Káel igyekszik elvé
 ### D010 Szereposztás és a kampány kibővítése
 
 user_007. A négy megadott név és zenekari szerep a kánon része. A lakótárs ártatlan megbízásából derül ki az előzenekari lehetőség, majd két párhuzamos első munka nyílik meg. Nagyjából harminc vázlatos küldetésben, több munkát adó szélsőséges jellemekkel, maradandó bukásokkal és kizárásokkal kell kibontani a történetet. A felhasználó összefoglalót, grafikus fát és párhuzamos ügynöki kidolgozást kért a MainQuestLine mappában. A javasolt konkrét feladatok és kapcsolatok az ottani anyagokban olvashatók.
+
+### D011 A küldetések helyigénye kerüljön a területleírásba
+
+user_008. A felhasználó a meglévő küldetések alapján kéri a SlopCityben és a vidéken szükséges helyszínek összegyűjtését és a területleírás bővítését. Az ISLAND.md ezért helyszínjegyzéket és harminc küldetésre kiterjedő helyszínmutatót tartalmaz. A kérés nem fogadja el utólag a konkrét küldetéseket, munkaneveket, épületösszevonásokat vagy városrészi elhelyezéseket; ezek továbbra is tervezeti részletek. A meglévő földrajzi alapelrendezés és küldetéskapcsolatok változtatását nem kéri.
+
+### D012 A parti falu saját ága és helyi hangja
+
+user_009. A felhasználó most a küldetéslánc bővítését kéri: a másik vidéki településre is kötelezően nyíljon ág, amelyből jobb befejezéshez lehet jutni. Az elfogadott földrajzban ez a délnyugati parti falu (`village_01`), nem új nagyváros. A helyiek nagyon vidékiesek, tájszólásos, egyszerű és bután hangzó beszéddel. Konkrét valós tájegység nincs megadva.
+
+Ez felülírja a D011 idején fennálló, feladat nélküli parti falu állapotát és engedélyezi a főszál bővítését. A munkaváltozat négy új, 31–34. feladatot ad, a 02 vagy 03 utáni automatikus feloldással, két párhuzamos helyi munkával és a 23-as meghallgatáshoz visszavezető ajánlással. A konkrét szereplők, nevek, beszédalakok, feladatok, feloldási pont és az E1 mint cél a kidolgozás javaslatai. Az eredeti azonosítók megmaradnak. A 19 a továbbiakban csak a 20-ból származó ajánlást zárja le; a 24 továbbra is kizárja a 23-at. Az elveszett E2/E3 foglalásokat az új út nem állítja vissza.
+
+### D013 A küldetésfa kétféle csoportosítása
+
+user_010. A felhasználó az azonos karakterhez tartozó küldetések körül közös körvonalat, a város és falvak szerint pedig eltérő hátteret kér. A rajzon tíz, névvel jelölt, lekerekített körvonal fogja össze a megbízók feladatait. A munkaváltozatban a küldetésdobozok kék háttere SlopCityt, zöld háttere a völgyi falut, sárga háttere a parti falut jelöli. A konkrét színválasztás megjelenítési megoldás, nem új világbeli tény.
+
+### D014 A 34 küldetés részletes fejlesztési munkaváltozata
+
+user_011. A felhasználó sok subagenttel kéri a meglévő küldetések teljes, játékfejlesztéshez használható kidolgozását. Az átadás helye a MainQuestLine/RESZLETES mappa: egyedi küldetéslapok, közös működési szerződés, helyszín- és assetigények, karakterhang és folytonosság, valamint ellenőrzési bizonyíték. A felhasználó a kidolgozást rendeli meg; ettől a hozzáadott dialógusok, időértékek, belső állapotok és gyártási megoldások nem válnak jóváhagyott kánonná. A meglévő gráf változatlan referencia, a dokumentáció nem elkészült játék vagy Unity-megvalósítás.

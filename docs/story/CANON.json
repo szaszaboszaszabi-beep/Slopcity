@@ -38,6 +38,26 @@
       "id": "user_007",
       "file": "SOURCES.md",
       "section": "Szereposztás és harminc küldetés"
+    },
+    {
+      "id": "user_008",
+      "file": "SOURCES.md",
+      "section": "Küldetésekből levezetett helyszínjegyzék"
+    },
+    {
+      "id": "user_009",
+      "file": "SOURCES.md",
+      "section": "Kötelezően megnyíló parti küldetésszál és falusias hang"
+    },
+    {
+      "id": "user_010",
+      "file": "SOURCES.md",
+      "section": "Küldetésfa szereplői körvonalakkal és területi háttérszínekkel"
+    },
+    {
+      "id": "user_011",
+      "file": "SOURCES.md",
+      "section": "A küldetések teljes fejlesztési részletezése subagentekkel"
     }
   ],
   "entities": [
@@ -648,6 +668,56 @@
       "sources": [
         "user_007"
       ]
+    },
+    {
+      "id": "F054",
+      "subject": "island_main",
+      "property": "location_description_requirement",
+      "value": "A meglévő küldetésekből következő szükséges helyszíneket SlopCity és vidék szerint össze kell gyűjteni, és be kell illeszteni a terület leírásába.",
+      "sources": [
+        "user_008"
+      ],
+      "note": "Dokumentációs követelmény. A konkrét helyszínek, összevonások és városrészi elhelyezések ettől nem válnak elfogadott történeti tényekké."
+    },
+    {
+      "id": "F055",
+      "subject": "village_01",
+      "property": "required_quest_branch",
+      "value": "A másik vidéki településre, a parti faluba is kötelezően nyíljon saját küldetésszál, amelyből jobb befejezés is elérhető.",
+      "sources": [
+        "user_009"
+      ],
+      "note": "A meglévő földrajzban a másik vidéki település a village_01 falu; nem jön létre új város. A konkrét 31–34. feladatok, a feloldási pont és az E1-be vezető visszacsatlakozás munkaváltozatok."
+    },
+    {
+      "id": "F056",
+      "subject": "village_01",
+      "property": "local_character_direction",
+      "value": "A parti falu helyi szereplői legyenek nagyon vidékiek: tájszólás, buta beszéd és egyszerűség jellemezze őket.",
+      "sources": [
+        "user_009"
+      ],
+      "note": "A konkrét beszédalakok, nevek és jellemek tervezeti megoldások. Valós régió vagy nyelvjárás nincs megadva."
+    },
+    {
+      "id": "F057",
+      "subject": "world_main",
+      "property": "quest_graph_presentation",
+      "value": "A küldetésfában az egy karakterhez tartozó küldetéseket közös körvonal fogja össze, a városi és az egyes falusi helyszíneket eltérő háttérszínek jelöljék.",
+      "sources": [
+        "user_010"
+      ],
+      "note": "Megjelenítési követelmény. A konkrét színek és a körvonal alakja a rajz megoldásai."
+    },
+    {
+      "id": "F058",
+      "subject": "world_main",
+      "property": "detailed_quest_documentation_requirement",
+      "value": "Az egyes küldetéseket sok subagent bevonásával, teljes részletességgel, a játékfejlesztéshez szükséges sajátosságaikkal kell kidolgozni.",
+      "sources": [
+        "user_011"
+      ],
+      "note": "A kidolgozás kért mélysége és munkamódja. Az új részletek továbbra is javaslatok; ez önmagában nem Unity-projekt vagy játékrendszer építésének megrendelése."
     }
   ]
 }

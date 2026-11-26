@@ -1,5 +1,9 @@
 # Projektutasítások
 
+## A főnök és a modulagentek
+
+A projekt gyökerében indított beszélgetés főagentje a Főnök. Koordinációhoz olvasd el és alkalmazd a [.codex/agents/fonok.toml](.codex/agents/fonok.toml) profil utasításait. A felhasználó a Főnöknek ír; a tartalmi feladatokat a Főnök delegálja. Városhoz és helyszínhez a `varos`, küldetéshez a `kuldetes`, karakterhez és párbeszédhez a `karakter` subagentet hívd. Egy összetett jeleneten az érintettek együtt dolgoznak. A modulagent a saját profilját és a neki kiosztott feladatot követi, az eredményt a Főnöknek adja vissza.
+
 Ez a projekt jelenleg a játék történeti előkészítését tartalmazza. Ne hozz létre Unity-projektet vagy játékrendszert egy történeti beszélgetés mellékhatásaként.
 
 ## Indulás minden új munkamenetben

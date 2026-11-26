@@ -50,3 +50,27 @@ user_007 · 2026. november 26.
 > Exhumed Divinity basszerosa az a Kuru énekese és neve: 'Kecske'
 > Kuru gitárosa: 'Kádé'
 > Vaginal reflux marketingese legyen: 'Nixara' aki goth csaj. Minden karakter adjon többféle küldetést is, és egyik zárjon ki másik küldetéseket. Kb mint a GTA-ban is vannak. Több küldetés is választható párhuzamban, legyen olyan amit ha elbukunk akkor elbukik az egész sztoriszál, vagy ha megcsináljuk akkor lezáródik egy másik rész. Sokkal nagyobb fába nyíljon ki az egész. Az első feladatot a lakótárs adja egy ártatlan feladattal. Ott derüljön ki, hogy lesz lehetőség előzenekarozni. Onnan nyíljon meg 2 szál, amikből csílhat újabb szál. Minden küldetés adó személyiségét dolgozzuk ki, meg hogy kik vannak mellettük, a küldetéseket csak vázlatosan jegyezd fel, az legyen benne, hogy a történetben ez mit jelent. Ha végigírtad akkor rajzoljuk is ki egy fa grafikonba az egészet. Összességében legyen mondjuk 30 küldetés is. Ezeket tárold el egy MainQuestLine mappában. Amiben van egy összefoglaló. Ha ez megvan, akkor subagentekkel dolgozd ki párhuzamosan a küldetéseket. Mindegyik legyen humoros, abszurd, undorító igazi grindos fordulattal vagy valami egyszerű és buta ami rámutat a főhősünk primitívségére és butaságára. Ne rugaszkodjon el a földtől, ne legyenek benne beszélő állatok meg szörnyek, maga a szituáció és a főhősünk reakciói legyenek félreérthetők és abszurdak. A játék nem csak a humorra fókuszál, hanem igazi polgárpukkasztásra is. Szélsőségesen ábrázoljuk az antifákat és ns zene tagokat is, a társadalmat, az underground életet kiemelve 1-1 sztereotípiát. A karakterek is szélsőségesen legyenek valamilyenek. Egyik legyen ilyen befásult goregrind arc, aki mindent szarnak gondol ami nem goregrind meg ilyenek.
+
+## Küldetésekből levezetett helyszínjegyzék
+
+user_008 · 2026. november 26.
+
+> A küldetések alapján szedd össze, milyen helyszíneknek kell lennie Slopcityben és milyen helyszíneknek vidéken. A terület leírását bővítsd a helyszínekkel.
+
+## Kötelezően megnyíló parti küldetésszál és falusias hang
+
+user_009 · 2026. november 26.
+
+> Akkor bővítsük a küldetés láncolatot kötelezően nyíljon egy küldetésszál a másik vidéki városba is. Onnan is ki lehet lyukadni majd egy jobb befejezéshez. De ott legyen mindenki nagyon vidéki. Tájszólás, buta beszéd, egyszerűség.
+
+## Küldetésfa szereplői körvonalakkal és területi háttérszínekkel
+
+user_010 · 2026. november 26.
+
+> A fa rajzban karikázd be az egy karakterhez tartozó küldetéseket. Valamint szinesítsd a háttered a város/faluk szerint szintén külön.
+
+## A küldetések teljes fejlesztési részletezése subagentekkel
+
+user_011 · 2026. november 26.
+
+> Most Indíts sok subagentet és teljes részletességében dolgozd ki az egyes küldetéseket, azok minden sajátosságával, amit egy játék fejlesztésnél tudni kell.

@@ -1,0 +1,2079 @@
+{
+  "schema_version": 1,
+  "proposal_status": "javaslat",
+  "purpose": "A 34 meglévő küldetés részletes fejlesztési dossziéinak és javasolt kimeneteinek jegyzéke. Nem futtatókód, nem új kánon és nem második mérvadó gráf.",
+  "source_graph": {
+    "file": "../KULDETESEK.json",
+    "version": 2,
+    "sha256": "d0c50594b0100fef3ff40562a1d68f6cc7915038d33abf662cf151d72bc524d9",
+    "lookup": "A graph_ref.quest_id egyezik a forrás quests rekordjának változatlan szöveges id mezőjével. Minden előfeltétel, kizárás, hard fail és megengedett finálé kizárólag onnan olvasandó."
+  },
+  "contract": "KOZOS_SZABALYOK.md",
+  "authoring_brief": "SZERZOI_BRIEF.md",
+  "location_source": "../../docs/story/ISLAND.md",
+  "conventions": {
+    "quest_id": "Kétjegyű szöveg, 01–34; sosem egész számmá alakított tárolási kulcs.",
+    "state": "quest.<id>.status, quest.<id>.phase, quest.<id>.attempt, quest.<id>.local",
+    "event": "evt.quest.<id>.<verb>; külön globális evt.story.<verb>",
+    "fact": "fact.<id>.<snake_case>; completed csak származtatott tükör.",
+    "completion_dedup_key": "quest.<id>.completion, a playthrough_id hatókörében.",
+    "coastal_unlock_dedup_key": "quest.31.unlocked, a playthrough_id hatókörében.",
+    "ending_field": "endingselected: null vagy pontosan egy E1/E2/E3/E4. A végpontlista nem automatikus többes jutalom.",
+    "output_scope": "Minden kimenet javaslat. A when=completed a baj, javítás és vállalt munka utáni atomi commitot jelenti. Feltételes facts kizárólag a megadott endingre íródnak.",
+    "naming": "A giver és title forráshű; az új szereplő- és helynevek munkanevek maradnak. A region csak stabil területi entitásazonosító."
+  },
+  "inherited_unknowns": [
+    {
+      "id": "unknown_takony_instruments",
+      "proposal_status": "nyitott",
+      "detail": "Takony tagjainak hangszeres szerepei és Káel konkrét hangszeres posztja nincsenek rögzítve; a manifest nem oszt hangszert."
+    },
+    {
+      "id": "estimated_metrics",
+      "proposal_status": "becsles",
+      "detail": "A Q-lapok játékideje, szimulációs percei, prop- és interakciós távolságai, lépései, útvonalai és buszidői nem mért implementációs adatok."
+    },
+    {
+      "id": "no_asset_validation",
+      "proposal_status": "nem_ellenorzott",
+      "detail": "Nem történt tényleges asset-, Unity-jelenet-, collision-, navigáció-, animáció-, hang- vagy buildellenőrzés. Unity-projekt és termékkód nem készült e dokumentummunkában."
+    },
+    {
+      "id": "working_names_and_layout",
+      "proposal_status": "javaslat",
+      "detail": "Az új szereplőnevek, névtelen falvak munkanevei és épületösszevonások nem új elfogadott kánonadatok."
+    }
+  ],
+  "location_registry": [
+    {
+      "id": "loc_city_home",
+      "region": "city_slop_city",
+      "description": "Lakóház, gang és mosókonyha",
+      "proposal_status": "javaslat"
+    },
+    {
+      "id": "loc_city_music_shop",
+      "region": "city_slop_city",
+      "description": "Zenebolt és emeleti stúdió",
+      "proposal_status": "javaslat"
+    },
+    {
+      "id": "loc_city_rehearsal_base",
+      "region": "city_slop_city",
+      "description": "Próba- és raktárbázis",
+      "proposal_status": "javaslat"
+    },
+    {
+      "id": "loc_city_printshop",
+      "region": "city_slop_city",
+      "description": "Nyomda",
+      "proposal_status": "javaslat"
+    },
+    {
+      "id": "loc_city_community_venue",
+      "region": "city_slop_city",
+      "description": "Közösségi rendezvényhely",
+      "proposal_status": "javaslat"
+    },
+    {
+      "id": "loc_city_basement_venue",
+      "region": "city_slop_city",
+      "description": "Pinceest épülete és közös öltöző",
+      "proposal_status": "javaslat"
+    },
+    {
+      "id": "loc_city_kettes_kassza",
+      "region": "city_slop_city",
+      "description": "Előtéri és nagytermi koncerthely",
+      "proposal_status": "javaslat"
+    },
+    {
+      "id": "loc_city_transit",
+      "region": "city_slop_city",
+      "description": "Utcai tájékozódás és városi közlekedés",
+      "proposal_status": "javaslat"
+    },
+    {
+      "id": "loc_valley_village_hall",
+      "region": "village_02",
+      "description": "Völgyi faluház",
+      "proposal_status": "javaslat"
+    },
+    {
+      "id": "loc_valley_pub",
+      "region": "village_02",
+      "description": "Kocsma és szódás pince",
+      "proposal_status": "javaslat"
+    },
+    {
+      "id": "loc_valley_pitch_path",
+      "region": "village_02",
+      "description": "Focipálya melletti gyalogút",
+      "proposal_status": "javaslat"
+    },
+    {
+      "id": "loc_valley_helper_home",
+      "region": "village_02",
+      "description": "A hangfalat őrző segítő háza",
+      "proposal_status": "javaslat"
+    },
+    {
+      "id": "loc_valley_transit",
+      "region": "village_02",
+      "description": "Völgyi buszmegálló és fuvarpont",
+      "proposal_status": "javaslat"
+    },
+    {
+      "id": "loc_coast_fish_yard",
+      "region": "village_01",
+      "description": "Halasudvar és rakodóhely",
+      "proposal_status": "javaslat"
+    },
+    {
+      "id": "loc_coast_community_house",
+      "region": "village_01",
+      "description": "Parti közösségi ház, konyha és étkező",
+      "proposal_status": "javaslat"
+    },
+    {
+      "id": "loc_coast_rehearsal_yard",
+      "region": "village_01",
+      "description": "Parti udvari próbahely",
+      "proposal_status": "javaslat"
+    },
+    {
+      "id": "loc_coast_transit",
+      "region": "village_01",
+      "description": "Parti megálló és fuvarpont",
+      "proposal_status": "javaslat"
+    }
+  ],
+  "quests": [
+    {
+      "id": "01",
+      "title": "Csak a jénait",
+      "giver": "Bori",
+      "dossier": "Q01.md",
+      "graph_ref": {
+        "file": "../KULDETESEK.json",
+        "quest_id": "01"
+      },
+      "source_scene": "../01-10.md",
+      "region": "city_slop_city",
+      "location_ids": [
+        "loc_city_home"
+      ],
+      "proposal_status": "javaslat",
+      "trouble_origin": "kael",
+      "trouble_origin_rationale": "Káel rossz méretű fedőt visz vissza.",
+      "outputs": {
+        "events": [
+          {
+            "type": "evt.quest.01.trouble_started",
+            "when": "A konkrét baj egyszeri jeleneteseménye."
+          },
+          {
+            "type": "evt.quest.01.recovery_completed",
+            "when": "A lapban előírt javító munka igazoltan kész."
+          },
+          {
+            "type": "evt.quest.01.completed",
+            "when": "A sikeres lezáró tranzakcióban."
+          }
+        ],
+        "facts": [
+          {
+            "key": "fact.01.completed",
+            "value": true,
+            "when": "completed",
+            "authority": "Származtatott tükör a quest státuszból; nem külön előfeltételforrás."
+          },
+          {
+            "key": "fact.01.lid_pair_returned",
+            "value": true,
+            "when": "completed"
+          },
+          {
+            "key": "fact.01.opening_opportunity_heard",
+            "value": true,
+            "when": "completed"
+          }
+        ],
+        "global_state_writes": []
+      }
+    },
+    {
+      "id": "02",
+      "title": "Csörög a lábdob",
+      "giver": "Tárnok",
+      "dossier": "Q02.md",
+      "graph_ref": {
+        "file": "../KULDETESEK.json",
+        "quest_id": "02"
+      },
+      "source_scene": "../01-10.md",
+      "region": "city_slop_city",
+      "location_ids": [
+        "loc_city_rehearsal_base"
+      ],
+      "proposal_status": "javaslat",
+      "trouble_origin": "kael",
+      "trouble_origin_rationale": "A szárnyasanyákat Káel a lábdobba teszi, ahol kiborulnak.",
+      "outputs": {
+        "events": [
+          {
+            "type": "evt.quest.02.trouble_started",
+            "when": "A konkrét baj egyszeri jeleneteseménye."
+          },
+          {
+            "type": "evt.quest.02.recovery_completed",
+            "when": "A lapban előírt javító munka igazoltan kész."
+          },
+          {
+            "type": "evt.quest.02.completed",
+            "when": "A sikeres lezáró tranzakcióban."
+          },
+          {
+            "type": "evt.story.coastal_unlocked",
+            "when": "Csak a quest.31.unlocked kulcs első, atomi létrehozásakor."
+          }
+        ],
+        "facts": [
+          {
+            "key": "fact.02.completed",
+            "value": true,
+            "when": "completed",
+            "authority": "Származtatott tükör a quest státuszból; nem külön előfeltételforrás."
+          },
+          {
+            "key": "fact.02.drum_unrattled",
+            "value": true,
+            "when": "completed"
+          },
+          {
+            "key": "fact.02.hauling_ticket_earned",
+            "value": true,
+            "when": "completed"
+          }
+        ],
+        "global_state_writes": []
+      }
+    },
+    {
+      "id": "03",
+      "title": "Fekete a feketén",
+      "giver": "Nixara",
+      "dossier": "Q03.md",
+      "graph_ref": {
+        "file": "../KULDETESEK.json",
+        "quest_id": "03"
+      },
+      "source_scene": "../01-10.md",
+      "region": "city_slop_city",
+      "location_ids": [
+        "loc_city_rehearsal_base"
+      ],
+      "proposal_status": "javaslat",
+      "trouble_origin": "kael",
+      "trouble_origin_rationale": "A fekete függönytől eltűnnek a feketébe öltözött emberek.",
+      "outputs": {
+        "events": [
+          {
+            "type": "evt.quest.03.trouble_started",
+            "when": "A konkrét baj egyszeri jeleneteseménye."
+          },
+          {
+            "type": "evt.quest.03.recovery_completed",
+            "when": "A lapban előírt javító munka igazoltan kész."
+          },
+          {
+            "type": "evt.quest.03.completed",
+            "when": "A sikeres lezáró tranzakcióban."
+          },
+          {
+            "type": "evt.story.coastal_unlocked",
+            "when": "Csak a quest.31.unlocked kulcs első, atomi létrehozásakor."
+          }
+        ],
+        "facts": [
+          {
+            "key": "fact.03.completed",
+            "value": true,
+            "when": "completed",
+            "authority": "Származtatott tükör a quest státuszból; nem külön előfeltételforrás."
+          },
+          {
+            "key": "fact.03.usable_press_photo",
+            "value": true,
+            "when": "completed"
+          },
+          {
+            "key": "fact.03.city_contacts_introduced",
+            "value": true,
+            "when": "completed"
+          }
+        ],
+        "global_state_writes": []
+      }
+    },
+    {
+      "id": "04",
+      "title": "Két név, egy torok",
+      "giver": "Kecske",
+      "dossier": "Q04.md",
+      "graph_ref": {
+        "file": "../KULDETESEK.json",
+        "quest_id": "04"
+      },
+      "source_scene": "../01-10.md",
+      "region": "city_slop_city",
+      "location_ids": [
+        "loc_city_music_shop"
+      ],
+      "proposal_status": "javaslat",
+      "trouble_origin": "kael",
+      "trouble_origin_rationale": "Káel tévesen mindkét zenekarhoz mindkét hangszeres szerepet írja.",
+      "outputs": {
+        "events": [
+          {
+            "type": "evt.quest.04.trouble_started",
+            "when": "A konkrét baj egyszeri jeleneteseménye."
+          },
+          {
+            "type": "evt.quest.04.recovery_completed",
+            "when": "A lapban előírt javító munka igazoltan kész."
+          },
+          {
+            "type": "evt.quest.04.completed",
+            "when": "A sikeres lezáró tranzakcióban."
+          }
+        ],
+        "facts": [
+          {
+            "key": "fact.04.completed",
+            "value": true,
+            "when": "completed",
+            "authority": "Származtatott tükör a quest státuszból; nem külön előfeltételforrás."
+          },
+          {
+            "key": "fact.04.sleeve_credits_corrected",
+            "value": true,
+            "when": "completed"
+          },
+          {
+            "key": "fact.04.free_studio_hour_obtained",
+            "value": true,
+            "when": "completed"
+          }
+        ],
+        "global_state_writes": []
+      }
+    },
+    {
+      "id": "05",
+      "title": "A faluház kulcsa",
+      "giver": "Kádé",
+      "dossier": "Q05.md",
+      "graph_ref": {
+        "file": "../KULDETESEK.json",
+        "quest_id": "05"
+      },
+      "source_scene": "../01-10.md",
+      "region": "village_02",
+      "location_ids": [
+        "loc_valley_village_hall",
+        "loc_valley_transit"
+      ],
+      "proposal_status": "javaslat",
+      "trouble_origin": "external",
+      "trouble_origin_rationale": "A kóbor kutyák szakítják félbe a kulcsátvételt; Káel irattálcás megoldása tovább ront rajta.",
+      "outputs": {
+        "events": [
+          {
+            "type": "evt.quest.05.trouble_started",
+            "when": "A konkrét baj egyszeri jeleneteseménye."
+          },
+          {
+            "type": "evt.quest.05.recovery_completed",
+            "when": "A lapban előírt javító munka igazoltan kész."
+          },
+          {
+            "type": "evt.quest.05.completed",
+            "when": "A sikeres lezáró tranzakcióban."
+          }
+        ],
+        "facts": [
+          {
+            "key": "fact.05.completed",
+            "value": true,
+            "when": "completed",
+            "authority": "Származtatott tükör a quest státuszból; nem külön előfeltételforrás."
+          },
+          {
+            "key": "fact.05.hall_key_collected",
+            "value": true,
+            "when": "completed"
+          },
+          {
+            "key": "fact.05.renewal_rule_known",
+            "value": true,
+            "when": "completed"
+          }
+        ],
+        "global_state_writes": []
+      }
+    },
+    {
+      "id": "06",
+      "title": "A kirakat másik oldala",
+      "giver": "Nóri",
+      "dossier": "Q06.md",
+      "graph_ref": {
+        "file": "../KULDETESEK.json",
+        "quest_id": "06"
+      },
+      "source_scene": "../01-10.md",
+      "region": "city_slop_city",
+      "location_ids": [
+        "loc_city_transit"
+      ],
+      "proposal_status": "javaslat",
+      "trouble_origin": "kael",
+      "trouble_origin_rationale": "Káel két plakátból összeolvasott címre küldi a látogatót.",
+      "outputs": {
+        "events": [
+          {
+            "type": "evt.quest.06.trouble_started",
+            "when": "A konkrét baj egyszeri jeleneteseménye."
+          },
+          {
+            "type": "evt.quest.06.recovery_completed",
+            "when": "A lapban előírt javító munka igazoltan kész."
+          },
+          {
+            "type": "evt.quest.06.completed",
+            "when": "A sikeres lezáró tranzakcióban."
+          }
+        ],
+        "facts": [
+          {
+            "key": "fact.06.completed",
+            "value": true,
+            "when": "completed",
+            "authority": "Származtatott tükör a quest státuszból; nem külön előfeltételforrás."
+          },
+          {
+            "key": "fact.06.poster_address_corrected",
+            "value": true,
+            "when": "completed"
+          },
+          {
+            "key": "fact.06.misdirected_visitor_returned",
+            "value": true,
+            "when": "completed"
+          }
+        ],
+        "global_state_writes": []
+      }
+    },
+    {
+      "id": "07",
+      "title": "Két kassza, egy ajtó",
+      "giver": "Feri",
+      "dossier": "Q07.md",
+      "graph_ref": {
+        "file": "../KULDETESEK.json",
+        "quest_id": "07"
+      },
+      "source_scene": "../01-10.md",
+      "region": "city_slop_city",
+      "location_ids": [
+        "loc_city_kettes_kassza"
+      ],
+      "proposal_status": "javaslat",
+      "trouble_origin": "kael",
+      "trouble_origin_rationale": "Káel az előtéri jegyet nagytermi jogként kezeli.",
+      "outputs": {
+        "events": [
+          {
+            "type": "evt.quest.07.trouble_started",
+            "when": "A konkrét baj egyszeri jeleneteseménye."
+          },
+          {
+            "type": "evt.quest.07.recovery_completed",
+            "when": "A lapban előírt javító munka igazoltan kész."
+          },
+          {
+            "type": "evt.quest.07.completed",
+            "when": "A sikeres lezáró tranzakcióban."
+          }
+        ],
+        "facts": [
+          {
+            "key": "fact.07.completed",
+            "value": true,
+            "when": "completed",
+            "authority": "Származtatott tükör a quest státuszból; nem külön előfeltételforrás."
+          },
+          {
+            "key": "fact.07.ticket_scope_explained",
+            "value": true,
+            "when": "completed"
+          },
+          {
+            "key": "fact.07.coat_returned",
+            "value": true,
+            "when": "completed"
+          }
+        ],
+        "global_state_writes": []
+      }
+    },
+    {
+      "id": "08",
+      "title": "Kölcsön gurul",
+      "giver": "Bori",
+      "dossier": "Q08.md",
+      "graph_ref": {
+        "file": "../KULDETESEK.json",
+        "quest_id": "08"
+      },
+      "source_scene": "../01-10.md",
+      "region": "city_slop_city",
+      "location_ids": [
+        "loc_city_home",
+        "loc_city_rehearsal_base"
+      ],
+      "proposal_status": "javaslat",
+      "trouble_origin": "kael",
+      "trouble_origin_rationale": "Káel a kocsi kivehető bélését is odacsomózza a kábelekhez.",
+      "outputs": {
+        "events": [
+          {
+            "type": "evt.quest.08.trouble_started",
+            "when": "A konkrét baj egyszeri jeleneteseménye."
+          },
+          {
+            "type": "evt.quest.08.recovery_completed",
+            "when": "A lapban előírt javító munka igazoltan kész."
+          },
+          {
+            "type": "evt.quest.08.completed",
+            "when": "A sikeres lezáró tranzakcióban."
+          }
+        ],
+        "facts": [
+          {
+            "key": "fact.08.completed",
+            "value": true,
+            "when": "completed",
+            "authority": "Származtatott tükör a quest státuszból; nem külön előfeltételforrás."
+          },
+          {
+            "key": "fact.08.cart_lining_freed",
+            "value": true,
+            "when": "completed"
+          },
+          {
+            "key": "fact.08.blanket_carrying_finished",
+            "value": true,
+            "when": "completed"
+          }
+        ],
+        "global_state_writes": []
+      }
+    },
+    {
+      "id": "09",
+      "title": "Egy perc szenny",
+      "giver": "Tárnok",
+      "dossier": "Q09.md",
+      "graph_ref": {
+        "file": "../KULDETESEK.json",
+        "quest_id": "09"
+      },
+      "source_scene": "../01-10.md",
+      "region": "city_slop_city",
+      "location_ids": [
+        "loc_city_music_shop"
+      ],
+      "proposal_status": "javaslat",
+      "trouble_origin": "kael",
+      "trouble_origin_rationale": "Káel egy percnél félbeszakítja a saját szám végét.",
+      "outputs": {
+        "events": [
+          {
+            "type": "evt.quest.09.trouble_started",
+            "when": "A konkrét baj egyszeri jeleneteseménye."
+          },
+          {
+            "type": "evt.quest.09.recovery_completed",
+            "when": "A lapban előírt javító munka igazoltan kész."
+          },
+          {
+            "type": "evt.quest.09.completed",
+            "when": "A sikeres lezáró tranzakcióban."
+          }
+        ],
+        "facts": [
+          {
+            "key": "fact.09.completed",
+            "value": true,
+            "when": "completed",
+            "authority": "Származtatott tükör a quest státuszból; nem külön előfeltételforrás."
+          },
+          {
+            "key": "fact.09.live_take_complete",
+            "value": true,
+            "when": "completed"
+          }
+        ],
+        "global_state_writes": [
+          {
+            "key": "shared.studio_slot.spent_by",
+            "value": "09",
+            "when": "completed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "10",
+      "title": "Két banda, egy kazetta",
+      "giver": "Kecske",
+      "dossier": "Q10.md",
+      "graph_ref": {
+        "file": "../KULDETESEK.json",
+        "quest_id": "10"
+      },
+      "source_scene": "../01-10.md",
+      "region": "city_slop_city",
+      "location_ids": [
+        "loc_city_music_shop"
+      ],
+      "proposal_status": "javaslat",
+      "trouble_origin": "kael",
+      "trouble_origin_rationale": "Káel a taps után túl korán leállítja a kazettamásolást.",
+      "outputs": {
+        "events": [
+          {
+            "type": "evt.quest.10.trouble_started",
+            "when": "A konkrét baj egyszeri jeleneteseménye."
+          },
+          {
+            "type": "evt.quest.10.recovery_completed",
+            "when": "A lapban előírt javító munka igazoltan kész."
+          },
+          {
+            "type": "evt.quest.10.completed",
+            "when": "A sikeres lezáró tranzakcióban."
+          }
+        ],
+        "facts": [
+          {
+            "key": "fact.10.completed",
+            "value": true,
+            "when": "completed",
+            "authority": "Származtatott tükör a quest státuszból; nem külön előfeltételforrás."
+          },
+          {
+            "key": "fact.10.raw_tape_complete",
+            "value": true,
+            "when": "completed"
+          }
+        ],
+        "global_state_writes": [
+          {
+            "key": "shared.studio_slot.spent_by",
+            "value": "10",
+            "when": "completed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "11",
+      "title": "A terem estig tart",
+      "giver": "Kádé",
+      "dossier": "Q11.md",
+      "graph_ref": {
+        "file": "../KULDETESEK.json",
+        "quest_id": "11"
+      },
+      "source_scene": "../11-20.md",
+      "region": "village_02",
+      "location_ids": [
+        "loc_valley_pub",
+        "loc_valley_pitch_path",
+        "loc_valley_village_hall",
+        "loc_valley_transit"
+      ],
+      "proposal_status": "javaslat",
+      "trouble_origin": "kael",
+      "trouble_origin_rationale": "Káel az ingyenfuvarra alapozza a megújítást; a megállásnál a továbbvárás vagy a gyalogút között kell javító döntést hoznia.",
+      "outputs": {
+        "events": [
+          {
+            "type": "evt.quest.11.trouble_started",
+            "when": "A konkrét baj egyszeri jeleneteseménye."
+          },
+          {
+            "type": "evt.quest.11.recovery_completed",
+            "when": "A lapban előírt javító munka igazoltan kész."
+          },
+          {
+            "type": "evt.quest.11.completed",
+            "when": "A sikeres lezáró tranzakcióban."
+          },
+          {
+            "type": "evt.quest.11.failed",
+            "when": "A még nem teljesített látható határidő lejártakor."
+          }
+        ],
+        "facts": [
+          {
+            "key": "fact.11.completed",
+            "value": true,
+            "when": "completed",
+            "authority": "Származtatott tükör a quest státuszból; nem külön előfeltételforrás."
+          },
+          {
+            "key": "fact.11.valley_booking_renewed",
+            "value": true,
+            "when": "completed"
+          },
+          {
+            "key": "fact.11.deadline_missed",
+            "value": true,
+            "when": "failed"
+          }
+        ],
+        "global_state_writes": []
+      }
+    },
+    {
+      "id": "12",
+      "title": "A dobszőnyeg alja",
+      "giver": "Tárnok",
+      "dossier": "Q12.md",
+      "graph_ref": {
+        "file": "../KULDETESEK.json",
+        "quest_id": "12"
+      },
+      "source_scene": "../11-20.md",
+      "region": "city_slop_city",
+      "location_ids": [
+        "loc_city_rehearsal_base"
+      ],
+      "proposal_status": "javaslat",
+      "trouble_origin": "kael",
+      "trouble_origin_rationale": "A korhadt részben fennakadt villára lépve Káel szétszakítja a szőnyeget.",
+      "outputs": {
+        "events": [
+          {
+            "type": "evt.quest.12.trouble_started",
+            "when": "A konkrét baj egyszeri jeleneteseménye."
+          },
+          {
+            "type": "evt.quest.12.recovery_completed",
+            "when": "A lapban előírt javító munka igazoltan kész."
+          },
+          {
+            "type": "evt.quest.12.completed",
+            "when": "A sikeres lezáró tranzakcióban."
+          }
+        ],
+        "facts": [
+          {
+            "key": "fact.12.completed",
+            "value": true,
+            "when": "completed",
+            "authority": "Származtatott tükör a quest státuszból; nem külön előfeltételforrás."
+          },
+          {
+            "key": "fact.12.drum_rug_salvaged",
+            "value": true,
+            "when": "completed"
+          }
+        ],
+        "global_state_writes": []
+      }
+    },
+    {
+      "id": "13",
+      "title": "Kié a doboz?",
+      "giver": "Varró",
+      "dossier": "Q13.md",
+      "graph_ref": {
+        "file": "../KULDETESEK.json",
+        "quest_id": "13"
+      },
+      "source_scene": "../11-20.md",
+      "region": "city_slop_city",
+      "location_ids": [
+        "loc_city_basement_venue"
+      ],
+      "proposal_status": "javaslat",
+      "trouble_origin": "external",
+      "trouble_origin_rationale": "Az elzárt öltözőben egy kutya rágja a fellépő visszatartott bakancsának fűzőjét.",
+      "outputs": {
+        "events": [
+          {
+            "type": "evt.quest.13.trouble_started",
+            "when": "A konkrét baj egyszeri jeleneteseménye."
+          },
+          {
+            "type": "evt.quest.13.recovery_completed",
+            "when": "A lapban előírt javító munka igazoltan kész."
+          },
+          {
+            "type": "evt.quest.13.completed",
+            "when": "A sikeres lezáró tranzakcióban."
+          }
+        ],
+        "facts": [
+          {
+            "key": "fact.13.completed",
+            "value": true,
+            "when": "completed",
+            "authority": "Származtatott tükör a quest státuszból; nem külön előfeltételforrás."
+          },
+          {
+            "key": "fact.13.boots_returned",
+            "value": true,
+            "when": "completed"
+          }
+        ],
+        "global_state_writes": []
+      }
+    },
+    {
+      "id": "14",
+      "title": "A támogatói leves",
+      "giver": "Nóri",
+      "dossier": "Q14.md",
+      "graph_ref": {
+        "file": "../KULDETESEK.json",
+        "quest_id": "14"
+      },
+      "source_scene": "../11-20.md",
+      "region": "city_slop_city",
+      "location_ids": [
+        "loc_city_community_venue"
+      ],
+      "proposal_status": "javaslat",
+      "trouble_origin": "kael",
+      "trouble_origin_rationale": "Káel minden asztalon maradt jegyet visszavisz, a dolgozó saját helyét is.",
+      "outputs": {
+        "events": [
+          {
+            "type": "evt.quest.14.trouble_started",
+            "when": "A konkrét baj egyszeri jeleneteseménye."
+          },
+          {
+            "type": "evt.quest.14.recovery_completed",
+            "when": "A lapban előírt javító munka igazoltan kész."
+          },
+          {
+            "type": "evt.quest.14.completed",
+            "when": "A sikeres lezáró tranzakcióban."
+          }
+        ],
+        "facts": [
+          {
+            "key": "fact.14.completed",
+            "value": true,
+            "when": "completed",
+            "authority": "Származtatott tükör a quest státuszból; nem külön előfeltételforrás."
+          },
+          {
+            "key": "fact.14.guest_envelopes_named",
+            "value": true,
+            "when": "completed"
+          }
+        ],
+        "global_state_writes": []
+      }
+    },
+    {
+      "id": "15",
+      "title": "A ruhatár kulcsa",
+      "giver": "Feri",
+      "dossier": "Q15.md",
+      "graph_ref": {
+        "file": "../KULDETESEK.json",
+        "quest_id": "15"
+      },
+      "source_scene": "../11-20.md",
+      "region": "city_slop_city",
+      "location_ids": [
+        "loc_city_kettes_kassza"
+      ],
+      "proposal_status": "javaslat",
+      "trouble_origin": "external",
+      "trouble_origin_rationale": "Az ingyen kapott kulcszsinór elszakad és a kulcs az állványok közé esik; az időben végzett javítás módja Káel döntése.",
+      "outputs": {
+        "events": [
+          {
+            "type": "evt.quest.15.trouble_started",
+            "when": "A konkrét baj egyszeri jeleneteseménye."
+          },
+          {
+            "type": "evt.quest.15.recovery_completed",
+            "when": "A lapban előírt javító munka igazoltan kész."
+          },
+          {
+            "type": "evt.quest.15.completed",
+            "when": "A sikeres lezáró tranzakcióban."
+          },
+          {
+            "type": "evt.quest.15.failed",
+            "when": "A még nem teljesített látható határidő lejártakor."
+          }
+        ],
+        "facts": [
+          {
+            "key": "fact.15.completed",
+            "value": true,
+            "when": "completed",
+            "authority": "Származtatott tükör a quest státuszból; nem külön előfeltételforrás."
+          },
+          {
+            "key": "fact.15.cloakroom_key_received_on_time",
+            "value": true,
+            "when": "completed"
+          },
+          {
+            "key": "fact.15.floor_cleaned",
+            "value": true,
+            "when": "completed"
+          },
+          {
+            "key": "fact.15.deadline_missed",
+            "value": true,
+            "when": "failed"
+          }
+        ],
+        "global_state_writes": []
+      }
+    },
+    {
+      "id": "16",
+      "title": "A címlap hátulja",
+      "giver": "Nixara",
+      "dossier": "Q16.md",
+      "graph_ref": {
+        "file": "../KULDETESEK.json",
+        "quest_id": "16"
+      },
+      "source_scene": "../11-20.md",
+      "region": "city_slop_city",
+      "location_ids": [
+        "loc_city_printshop"
+      ],
+      "proposal_status": "javaslat",
+      "trouble_origin": "kael",
+      "trouble_origin_rationale": "Káel a friss próbanyomat alá csúsztatott képet összefestékezi.",
+      "outputs": {
+        "events": [
+          {
+            "type": "evt.quest.16.trouble_started",
+            "when": "A konkrét baj egyszeri jeleneteseménye."
+          },
+          {
+            "type": "evt.quest.16.recovery_completed",
+            "when": "A lapban előírt javító munka igazoltan kész."
+          },
+          {
+            "type": "evt.quest.16.completed",
+            "when": "A sikeres lezáró tranzakcióban."
+          }
+        ],
+        "facts": [
+          {
+            "key": "fact.16.completed",
+            "value": true,
+            "when": "completed",
+            "authority": "Származtatott tükör a quest státuszból; nem külön előfeltételforrás."
+          },
+          {
+            "key": "fact.16.clean_photo_and_terms_obtained",
+            "value": true,
+            "when": "completed"
+          }
+        ],
+        "global_state_writes": []
+      }
+    },
+    {
+      "id": "17",
+      "title": "A szalag két vége",
+      "giver": "Kecske",
+      "dossier": "Q17.md",
+      "graph_ref": {
+        "file": "../KULDETESEK.json",
+        "quest_id": "17"
+      },
+      "source_scene": "../11-20.md",
+      "region": "city_slop_city",
+      "location_ids": [
+        "loc_city_music_shop"
+      ],
+      "proposal_status": "javaslat",
+      "trouble_origin": "kael",
+      "trouble_origin_rationale": "Káel a szám elején hallott Kecske-hang alapján rossz bandát ír a címkére.",
+      "outputs": {
+        "events": [
+          {
+            "type": "evt.quest.17.trouble_started",
+            "when": "A konkrét baj egyszeri jeleneteseménye."
+          },
+          {
+            "type": "evt.quest.17.recovery_completed",
+            "when": "A lapban előírt javító munka igazoltan kész."
+          },
+          {
+            "type": "evt.quest.17.completed",
+            "when": "A sikeres lezáró tranzakcióban."
+          }
+        ],
+        "facts": [
+          {
+            "key": "fact.17.completed",
+            "value": true,
+            "when": "completed",
+            "authority": "Származtatott tükör a quest státuszból; nem külön előfeltételforrás."
+          },
+          {
+            "key": "fact.17.takony_copy_identified_and_cleared",
+            "value": true,
+            "when": "completed"
+          }
+        ],
+        "global_state_writes": []
+      }
+    },
+    {
+      "id": "18",
+      "title": "A faluban marad",
+      "giver": "Kádé",
+      "dossier": "Q18.md",
+      "graph_ref": {
+        "file": "../KULDETESEK.json",
+        "quest_id": "18"
+      },
+      "source_scene": "../11-20.md",
+      "region": "village_02",
+      "location_ids": [
+        "loc_valley_village_hall",
+        "loc_valley_helper_home",
+        "loc_valley_transit"
+      ],
+      "proposal_status": "javaslat",
+      "trouble_origin": "kael",
+      "trouble_origin_rationale": "Káel kész koncertet hirdet, pedig csak a hangfal helye biztos.",
+      "outputs": {
+        "events": [
+          {
+            "type": "evt.quest.18.trouble_started",
+            "when": "A konkrét baj egyszeri jeleneteseménye."
+          },
+          {
+            "type": "evt.quest.18.recovery_completed",
+            "when": "A lapban előírt javító munka igazoltan kész."
+          },
+          {
+            "type": "evt.quest.18.completed",
+            "when": "A sikeres lezáró tranzakcióban."
+          }
+        ],
+        "facts": [
+          {
+            "key": "fact.18.completed",
+            "value": true,
+            "when": "completed",
+            "authority": "Származtatott tükör a quest státuszból; nem külön előfeltételforrás."
+          },
+          {
+            "key": "fact.18.speaker_stored_with_helper",
+            "value": true,
+            "when": "completed"
+          },
+          {
+            "key": "fact.18.premature_announcement_corrected",
+            "value": true,
+            "when": "completed"
+          }
+        ],
+        "global_state_writes": []
+      }
+    },
+    {
+      "id": "19",
+      "title": "A levett név",
+      "giver": "Varró",
+      "dossier": "Q19.md",
+      "graph_ref": {
+        "file": "../KULDETESEK.json",
+        "quest_id": "19"
+      },
+      "source_scene": "../11-20.md",
+      "region": "city_slop_city",
+      "location_ids": [
+        "loc_city_printshop"
+      ],
+      "proposal_status": "javaslat",
+      "trouble_origin": "kael",
+      "trouble_origin_rationale": "Káel emlékpéldánykérése újraindítaná az engedély nélküli műsorlap nyomását.",
+      "outputs": {
+        "events": [
+          {
+            "type": "evt.quest.19.trouble_started",
+            "when": "A konkrét baj egyszeri jeleneteseménye."
+          },
+          {
+            "type": "evt.quest.19.recovery_completed",
+            "when": "A lapban előírt javító munka igazoltan kész."
+          },
+          {
+            "type": "evt.quest.19.completed",
+            "when": "A sikeres lezáró tranzakcióban."
+          }
+        ],
+        "facts": [
+          {
+            "key": "fact.19.completed",
+            "value": true,
+            "when": "completed",
+            "authority": "Származtatott tükör a quest státuszból; nem külön előfeltételforrás."
+          },
+          {
+            "key": "fact.19.unauthorized_name_removed",
+            "value": true,
+            "when": "completed"
+          },
+          {
+            "key": "fact.19.original_lettering_reclaimed",
+            "value": true,
+            "when": "completed"
+          }
+        ],
+        "global_state_writes": [
+          {
+            "key": "shared.friday_handoff_window.committed_by",
+            "value": "19",
+            "when": "completed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20",
+      "title": "Akiért félretették",
+      "giver": "Nóri",
+      "dossier": "Q20.md",
+      "graph_ref": {
+        "file": "../KULDETESEK.json",
+        "quest_id": "20"
+      },
+      "source_scene": "../11-20.md",
+      "region": "city_slop_city",
+      "location_ids": [
+        "loc_city_community_venue"
+      ],
+      "proposal_status": "javaslat",
+      "trouble_origin": "kael",
+      "trouble_origin_rationale": "Káel név szerinti átadás helyett sorsolásként kezdi osztani a helyeket.",
+      "outputs": {
+        "events": [
+          {
+            "type": "evt.quest.20.trouble_started",
+            "when": "A konkrét baj egyszeri jeleneteseménye."
+          },
+          {
+            "type": "evt.quest.20.recovery_completed",
+            "when": "A lapban előírt javító munka igazoltan kész."
+          },
+          {
+            "type": "evt.quest.20.completed",
+            "when": "A sikeres lezáró tranzakcióban."
+          }
+        ],
+        "facts": [
+          {
+            "key": "fact.20.completed",
+            "value": true,
+            "when": "completed",
+            "authority": "Származtatott tükör a quest státuszból; nem külön előfeltételforrás."
+          },
+          {
+            "key": "fact.20.named_guest_places_delivered",
+            "value": true,
+            "when": "completed"
+          }
+        ],
+        "global_state_writes": [
+          {
+            "key": "shared.friday_handoff_window.committed_by",
+            "value": "20",
+            "when": "completed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "21",
+      "title": "Leltár a gangon",
+      "giver": "Bori",
+      "dossier": "Q21.md",
+      "graph_ref": {
+        "file": "../KULDETESEK.json",
+        "quest_id": "21"
+      },
+      "source_scene": "../21-30.md",
+      "region": "city_slop_city",
+      "location_ids": [
+        "loc_city_home"
+      ],
+      "proposal_status": "javaslat",
+      "trouble_origin": "kael",
+      "trouble_origin_rationale": "Káel a kocsiheveder helyett egy lakó nadrágszíját csatolja fel.",
+      "outputs": {
+        "events": [
+          {
+            "type": "evt.quest.21.trouble_started",
+            "when": "A konkrét baj egyszeri jeleneteseménye."
+          },
+          {
+            "type": "evt.quest.21.recovery_completed",
+            "when": "A lapban előírt javító munka igazoltan kész."
+          },
+          {
+            "type": "evt.quest.21.completed",
+            "when": "A sikeres lezáró tranzakcióban."
+          }
+        ],
+        "facts": [
+          {
+            "key": "fact.21.completed",
+            "value": true,
+            "when": "completed",
+            "authority": "Származtatott tükör a quest státuszból; nem külön előfeltételforrás."
+          },
+          {
+            "key": "fact.21.cart_restored",
+            "value": true,
+            "when": "completed"
+          },
+          {
+            "key": "fact.21.bori_guest_places_available",
+            "value": true,
+            "when": "completed"
+          }
+        ],
+        "global_state_writes": []
+      }
+    },
+    {
+      "id": "22",
+      "title": "Udvar lefoglalva",
+      "giver": "Kádé",
+      "dossier": "Q22.md",
+      "graph_ref": {
+        "file": "../KULDETESEK.json",
+        "quest_id": "22"
+      },
+      "source_scene": "../21-30.md",
+      "region": "village_02",
+      "location_ids": [
+        "loc_valley_village_hall",
+        "loc_valley_transit"
+      ],
+      "proposal_status": "javaslat",
+      "trouble_origin": "kael",
+      "trouble_origin_rationale": "Káel a kinyíló konyhaajtó útjába jelöli a dobhelyet.",
+      "outputs": {
+        "events": [
+          {
+            "type": "evt.quest.22.trouble_started",
+            "when": "A konkrét baj egyszeri jeleneteseménye."
+          },
+          {
+            "type": "evt.quest.22.recovery_completed",
+            "when": "A lapban előírt javító munka igazoltan kész."
+          },
+          {
+            "type": "evt.quest.22.completed",
+            "when": "A sikeres lezáró tranzakcióban."
+          },
+          {
+            "type": "evt.story.reservation_committed",
+            "when": "Az informált végleges megerősítéssel egy atomi completed commitban."
+          }
+        ],
+        "facts": [
+          {
+            "key": "fact.22.completed",
+            "value": true,
+            "when": "completed",
+            "authority": "Származtatott tükör a quest státuszból; nem külön előfeltételforrás."
+          },
+          {
+            "key": "fact.22.courtyard_layout_tested",
+            "value": true,
+            "when": "completed"
+          },
+          {
+            "key": "fact.22.courtyard_booking_committed",
+            "value": true,
+            "when": "completed"
+          }
+        ],
+        "global_state_writes": [
+          {
+            "key": "reservation",
+            "value": "22",
+            "when": "completed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "23",
+      "title": "A vállalható perc",
+      "giver": "Tárnok",
+      "dossier": "Q23.md",
+      "graph_ref": {
+        "file": "../KULDETESEK.json",
+        "quest_id": "23"
+      },
+      "source_scene": "../21-30.md",
+      "region": "city_slop_city",
+      "location_ids": [
+        "loc_city_community_venue"
+      ],
+      "proposal_status": "javaslat",
+      "trouble_origin": "kael",
+      "trouble_origin_rationale": "Káel a meghallgatási időt a felvétel helyett annak történetével tölti ki.",
+      "outputs": {
+        "events": [
+          {
+            "type": "evt.quest.23.trouble_started",
+            "when": "A konkrét baj egyszeri jeleneteseménye."
+          },
+          {
+            "type": "evt.quest.23.recovery_completed",
+            "when": "A lapban előírt javító munka igazoltan kész."
+          },
+          {
+            "type": "evt.quest.23.completed",
+            "when": "A sikeres lezáró tranzakcióban."
+          }
+        ],
+        "facts": [
+          {
+            "key": "fact.23.completed",
+            "value": true,
+            "when": "completed",
+            "authority": "Származtatott tükör a quest státuszból; nem külön előfeltételforrás."
+          },
+          {
+            "key": "fact.23.recording_heard_and_city_application_submitted",
+            "value": true,
+            "when": "completed"
+          }
+        ],
+        "global_state_writes": [
+          {
+            "key": "shared.city_application.committed_by",
+            "value": "23",
+            "when": "completed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "24",
+      "title": "A saját nevünkben",
+      "giver": "Nixara",
+      "dossier": "Q24.md",
+      "graph_ref": {
+        "file": "../KULDETESEK.json",
+        "quest_id": "24"
+      },
+      "source_scene": "../21-30.md",
+      "region": "city_slop_city",
+      "location_ids": [
+        "loc_city_transit"
+      ],
+      "proposal_status": "javaslat",
+      "trouble_origin": "kael",
+      "trouble_origin_rationale": "Káel ingyen ragasztószalagja eltakarja az előtéri jegy korlátját.",
+      "outputs": {
+        "events": [
+          {
+            "type": "evt.quest.24.trouble_started",
+            "when": "A konkrét baj egyszeri jeleneteseménye."
+          },
+          {
+            "type": "evt.quest.24.recovery_completed",
+            "when": "A lapban előírt javító munka igazoltan kész."
+          },
+          {
+            "type": "evt.quest.24.completed",
+            "when": "A sikeres lezáró tranzakcióban."
+          }
+        ],
+        "facts": [
+          {
+            "key": "fact.24.completed",
+            "value": true,
+            "when": "completed",
+            "authority": "Származtatott tükör a quest státuszból; nem külön előfeltételforrás."
+          },
+          {
+            "key": "fact.24.foyer_program_terms_visible",
+            "value": true,
+            "when": "completed"
+          },
+          {
+            "key": "fact.24.foyer_application_submitted",
+            "value": true,
+            "when": "completed"
+          }
+        ],
+        "global_state_writes": [
+          {
+            "key": "shared.city_application.committed_by",
+            "value": "24",
+            "when": "completed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "25",
+      "title": "Egy sor a műsorlapon",
+      "giver": "Nóri",
+      "dossier": "Q25.md",
+      "graph_ref": {
+        "file": "../KULDETESEK.json",
+        "quest_id": "25"
+      },
+      "source_scene": "../21-30.md",
+      "region": "city_slop_city",
+      "location_ids": [
+        "loc_city_kettes_kassza"
+      ],
+      "proposal_status": "javaslat",
+      "trouble_origin": "kael",
+      "trouble_origin_rationale": "Káel a Takony kezdése helyett a Vakáram kezdésére hívja a barátokat.",
+      "outputs": {
+        "events": [
+          {
+            "type": "evt.quest.25.trouble_started",
+            "when": "A konkrét baj egyszeri jeleneteseménye."
+          },
+          {
+            "type": "evt.quest.25.recovery_completed",
+            "when": "A lapban előírt javító munka igazoltan kész."
+          },
+          {
+            "type": "evt.quest.25.completed",
+            "when": "A sikeres lezáró tranzakcióban."
+          },
+          {
+            "type": "evt.story.reservation_committed",
+            "when": "Az informált végleges megerősítéssel egy atomi completed commitban."
+          }
+        ],
+        "facts": [
+          {
+            "key": "fact.25.completed",
+            "value": true,
+            "when": "completed",
+            "authority": "Származtatott tükör a quest státuszból; nem külön előfeltételforrás."
+          },
+          {
+            "key": "fact.25.start_time_corrected",
+            "value": true,
+            "when": "completed"
+          },
+          {
+            "key": "fact.25.main_hall_booking_committed",
+            "value": true,
+            "when": "completed"
+          }
+        ],
+        "global_state_writes": [
+          {
+            "key": "reservation",
+            "value": "25",
+            "when": "completed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "26",
+      "title": "Apró betűs színpad",
+      "giver": "Feri",
+      "dossier": "Q26.md",
+      "graph_ref": {
+        "file": "../KULDETESEK.json",
+        "quest_id": "26"
+      },
+      "source_scene": "../21-30.md",
+      "region": "city_slop_city",
+      "location_ids": [
+        "loc_city_kettes_kassza"
+      ],
+      "proposal_status": "javaslat",
+      "trouble_origin": "kael",
+      "trouble_origin_rationale": "Káel beállással párhuzamosan vállalja a ruhatárat, így nem hallja a csengőt.",
+      "outputs": {
+        "events": [
+          {
+            "type": "evt.quest.26.trouble_started",
+            "when": "A konkrét baj egyszeri jeleneteseménye."
+          },
+          {
+            "type": "evt.quest.26.recovery_completed",
+            "when": "A lapban előírt javító munka igazoltan kész."
+          },
+          {
+            "type": "evt.quest.26.completed",
+            "when": "A sikeres lezáró tranzakcióban."
+          },
+          {
+            "type": "evt.story.reservation_committed",
+            "when": "Az informált végleges megerősítéssel egy atomi completed commitban."
+          }
+        ],
+        "facts": [
+          {
+            "key": "fact.26.completed",
+            "value": true,
+            "when": "completed",
+            "authority": "Származtatott tükör a quest státuszból; nem külön előfeltételforrás."
+          },
+          {
+            "key": "fact.26.cloakroom_coverage_agreed",
+            "value": true,
+            "when": "completed"
+          },
+          {
+            "key": "fact.26.foyer_booking_committed",
+            "value": true,
+            "when": "completed"
+          }
+        ],
+        "global_state_writes": [
+          {
+            "key": "reservation",
+            "value": "26",
+            "when": "completed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "27",
+      "title": "Plusz egy néző",
+      "giver": "Bori",
+      "dossier": "Q27.md",
+      "graph_ref": {
+        "file": "../KULDETESEK.json",
+        "quest_id": "27"
+      },
+      "source_scene": "../21-30.md",
+      "region": "city_slop_city",
+      "location_ids": [
+        "loc_city_transit",
+        "loc_city_kettes_kassza"
+      ],
+      "proposal_status": "javaslat",
+      "trouble_origin": "kael",
+      "trouble_origin_rationale": "Káel lakáscímmel vetetné fel a név szerinti vendéget.",
+      "outputs": {
+        "events": [
+          {
+            "type": "evt.quest.27.trouble_started",
+            "when": "A konkrét baj egyszeri jeleneteseménye."
+          },
+          {
+            "type": "evt.quest.27.recovery_completed",
+            "when": "A lapban előírt javító munka igazoltan kész."
+          },
+          {
+            "type": "evt.quest.27.completed",
+            "when": "A sikeres lezáró tranzakcióban."
+          },
+          {
+            "type": "evt.story.reservation_committed",
+            "when": "Az informált végleges megerősítéssel egy atomi completed commitban."
+          },
+          {
+            "type": "evt.story.ending_selected",
+            "when": "A választott zárójelenet completed commitjában; 27 esetén a reservation commit részeként."
+          }
+        ],
+        "facts": [
+          {
+            "key": "fact.27.completed",
+            "value": true,
+            "when": "completed",
+            "authority": "Származtatott tükör a quest státuszból; nem külön előfeltételforrás."
+          },
+          {
+            "key": "fact.27.neighbor_admitted_by_name",
+            "value": true,
+            "when": "completed"
+          },
+          {
+            "key": "fact.27.audience_choice_committed",
+            "value": true,
+            "when": "completed"
+          }
+        ],
+        "global_state_writes": [
+          {
+            "key": "reservation",
+            "value": "27",
+            "when": "completed"
+          },
+          {
+            "key": "endingselected",
+            "value": "E4",
+            "when": "A közönséget választó, név szerinti belépés lezárva.",
+            "exclusive": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "28",
+      "title": "Nyolcvan másodperc",
+      "giver": "Tárnok",
+      "dossier": "Q28.md",
+      "graph_ref": {
+        "file": "../KULDETESEK.json",
+        "quest_id": "28"
+      },
+      "source_scene": "../21-30.md",
+      "region": "city_slop_city",
+      "location_ids": [
+        "loc_city_kettes_kassza"
+      ],
+      "proposal_status": "javaslat",
+      "trouble_origin": "external",
+      "trouble_origin_rationale": "A vendégzenekar buszának késése rövidíti a beállást; Káel tokjai további akadályt képeznek.",
+      "outputs": {
+        "events": [
+          {
+            "type": "evt.quest.28.trouble_started",
+            "when": "A konkrét baj egyszeri jeleneteseménye."
+          },
+          {
+            "type": "evt.quest.28.recovery_completed",
+            "when": "A lapban előírt javító munka igazoltan kész."
+          },
+          {
+            "type": "evt.quest.28.completed",
+            "when": "A sikeres lezáró tranzakcióban."
+          },
+          {
+            "type": "evt.story.ending_selected",
+            "when": "A választott zárójelenet completed commitjában; 27 esetén a reservation commit részeként."
+          }
+        ],
+        "facts": [
+          {
+            "key": "fact.28.completed",
+            "value": true,
+            "when": "completed",
+            "authority": "Származtatott tükör a quest státuszból; nem külön előfeltételforrás."
+          },
+          {
+            "key": "fact.28.loadin_cleared",
+            "value": true,
+            "when": "completed"
+          },
+          {
+            "key": "fact.28.performance_kept",
+            "value": true,
+            "when": "completed és endingselected=E1"
+          },
+          {
+            "key": "fact.28.slot_donated",
+            "value": true,
+            "when": "completed és endingselected=E4"
+          }
+        ],
+        "global_state_writes": [
+          {
+            "key": "endingselected",
+            "value": "E1",
+            "when": "A játékos megtartja a saját számot.",
+            "exclusive": true
+          },
+          {
+            "key": "endingselected",
+            "value": "E4",
+            "when": "A játékos átadja a műsoridőt.",
+            "exclusive": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "29",
+      "title": "A ruhatár előtt",
+      "giver": "Nixara",
+      "dossier": "Q29.md",
+      "graph_ref": {
+        "file": "../KULDETESEK.json",
+        "quest_id": "29"
+      },
+      "source_scene": "../21-30.md",
+      "region": "city_slop_city",
+      "location_ids": [
+        "loc_city_kettes_kassza"
+      ],
+      "proposal_status": "javaslat",
+      "trouble_origin": "kael",
+      "trouble_origin_rationale": "Káel a mozgó ruhatárajtóra ragasztja az útirányjelzést.",
+      "outputs": {
+        "events": [
+          {
+            "type": "evt.quest.29.trouble_started",
+            "when": "A konkrét baj egyszeri jeleneteseménye."
+          },
+          {
+            "type": "evt.quest.29.recovery_completed",
+            "when": "A lapban előírt javító munka igazoltan kész."
+          },
+          {
+            "type": "evt.quest.29.completed",
+            "when": "A sikeres lezáró tranzakcióban."
+          },
+          {
+            "type": "evt.story.ending_selected",
+            "when": "A választott zárójelenet completed commitjában; 27 esetén a reservation commit részeként."
+          }
+        ],
+        "facts": [
+          {
+            "key": "fact.29.completed",
+            "value": true,
+            "when": "completed",
+            "authority": "Származtatott tükör a quest státuszból; nem külön előfeltételforrás."
+          },
+          {
+            "key": "fact.29.coats_receipted_and_wayfinding_fixed",
+            "value": true,
+            "when": "completed"
+          },
+          {
+            "key": "fact.29.future_shifts_promised",
+            "value": 2,
+            "when": "completed és endingselected=E2"
+          },
+          {
+            "key": "fact.29.foyer_set_played",
+            "value": true,
+            "when": "completed és endingselected=E2"
+          },
+          {
+            "key": "fact.29.nixara_guest_place_used",
+            "value": true,
+            "when": "completed és endingselected=E4"
+          }
+        ],
+        "global_state_writes": [
+          {
+            "key": "endingselected",
+            "value": "E2",
+            "when": "A barátok átveszik a pultot két következő műszakért.",
+            "exclusive": true
+          },
+          {
+            "key": "endingselected",
+            "value": "E4",
+            "when": "Káel személyesen végigviszi a pultot.",
+            "exclusive": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "30",
+      "title": "Az udvar hangja",
+      "giver": "Kecske",
+      "dossier": "Q30.md",
+      "graph_ref": {
+        "file": "../KULDETESEK.json",
+        "quest_id": "30"
+      },
+      "source_scene": "../21-30.md",
+      "region": "village_02",
+      "location_ids": [
+        "loc_valley_village_hall"
+      ],
+      "proposal_status": "javaslat",
+      "trouble_origin": "external",
+      "trouble_origin_rationale": "Az eső a hangfal mögé tereli a közönséget.",
+      "outputs": {
+        "events": [
+          {
+            "type": "evt.quest.30.trouble_started",
+            "when": "A konkrét baj egyszeri jeleneteseménye."
+          },
+          {
+            "type": "evt.quest.30.recovery_completed",
+            "when": "A lapban előírt javító munka igazoltan kész."
+          },
+          {
+            "type": "evt.quest.30.completed",
+            "when": "A sikeres lezáró tranzakcióban."
+          },
+          {
+            "type": "evt.story.ending_selected",
+            "when": "A választott zárójelenet completed commitjában; 27 esetén a reservation commit részeként."
+          }
+        ],
+        "facts": [
+          {
+            "key": "fact.30.completed",
+            "value": true,
+            "when": "completed",
+            "authority": "Származtatott tükör a quest státuszból; nem külön előfeltételforrás."
+          },
+          {
+            "key": "fact.30.audience_can_hear",
+            "value": true,
+            "when": "completed"
+          },
+          {
+            "key": "fact.30.local_concert_finished",
+            "value": true,
+            "when": "completed"
+          }
+        ],
+        "global_state_writes": [
+          {
+            "key": "endingselected",
+            "value": "E3",
+            "when": "A helyi koncert megmentve és végigjátszva.",
+            "exclusive": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "31",
+      "title": "A láda szaga",
+      "giver": "Pista",
+      "dossier": "Q31.md",
+      "graph_ref": {
+        "file": "../KULDETESEK.json",
+        "quest_id": "31"
+      },
+      "source_scene": "../31-34.md",
+      "region": "village_01",
+      "location_ids": [
+        "loc_coast_fish_yard",
+        "loc_coast_community_house",
+        "loc_coast_transit"
+      ],
+      "proposal_status": "javaslat",
+      "trouble_origin": "kael",
+      "trouble_origin_rationale": "Káel a halleves rongyot választja a kölcsön felszerelés tokjához.",
+      "outputs": {
+        "events": [
+          {
+            "type": "evt.quest.31.trouble_started",
+            "when": "A konkrét baj egyszeri jeleneteseménye."
+          },
+          {
+            "type": "evt.quest.31.recovery_completed",
+            "when": "A lapban előírt javító munka igazoltan kész."
+          },
+          {
+            "type": "evt.quest.31.completed",
+            "when": "A sikeres lezáró tranzakcióban."
+          }
+        ],
+        "facts": [
+          {
+            "key": "fact.31.completed",
+            "value": true,
+            "when": "completed",
+            "authority": "Származtatott tükör a quest státuszból; nem külön előfeltételforrás."
+          },
+          {
+            "key": "fact.31.clean_case_delivered",
+            "value": true,
+            "when": "completed"
+          },
+          {
+            "key": "fact.31.coastal_return_ride_earned",
+            "value": true,
+            "when": "completed"
+          }
+        ],
+        "global_state_writes": []
+      }
+    },
+    {
+      "id": "32",
+      "title": "A kocsonya nem leves",
+      "giver": "Marika",
+      "dossier": "Q32.md",
+      "graph_ref": {
+        "file": "../KULDETESEK.json",
+        "quest_id": "32"
+      },
+      "source_scene": "../31-34.md",
+      "region": "village_01",
+      "location_ids": [
+        "loc_coast_community_house"
+      ],
+      "proposal_status": "javaslat",
+      "trouble_origin": "kael",
+      "trouble_origin_rationale": "Káel a kocsonyát a meleg radiátorra rakja.",
+      "outputs": {
+        "events": [
+          {
+            "type": "evt.quest.32.trouble_started",
+            "when": "A konkrét baj egyszeri jeleneteseménye."
+          },
+          {
+            "type": "evt.quest.32.recovery_completed",
+            "when": "A lapban előírt javító munka igazoltan kész."
+          },
+          {
+            "type": "evt.quest.32.completed",
+            "when": "A sikeres lezáró tranzakcióban."
+          }
+        ],
+        "facts": [
+          {
+            "key": "fact.32.completed",
+            "value": true,
+            "when": "completed",
+            "authority": "Származtatott tükör a quest státuszból; nem külön előfeltételforrás."
+          },
+          {
+            "key": "fact.32.meal_service_and_washing_finished",
+            "value": true,
+            "when": "completed"
+          }
+        ],
+        "global_state_writes": []
+      }
+    },
+    {
+      "id": "33",
+      "title": "Mög ne tekerd",
+      "giver": "Pista",
+      "dossier": "Q33.md",
+      "graph_ref": {
+        "file": "../KULDETESEK.json",
+        "quest_id": "33"
+      },
+      "source_scene": "../31-34.md",
+      "region": "village_01",
+      "location_ids": [
+        "loc_coast_rehearsal_yard"
+      ],
+      "proposal_status": "javaslat",
+      "trouble_origin": "kael",
+      "trouble_origin_rationale": "Káel a visszacsatolásra további hangerővel válaszol.",
+      "outputs": {
+        "events": [
+          {
+            "type": "evt.quest.33.trouble_started",
+            "when": "A konkrét baj egyszeri jeleneteseménye."
+          },
+          {
+            "type": "evt.quest.33.recovery_completed",
+            "when": "A lapban előírt javító munka igazoltan kész."
+          },
+          {
+            "type": "evt.quest.33.completed",
+            "when": "A sikeres lezáró tranzakcióban."
+          }
+        ],
+        "facts": [
+          {
+            "key": "fact.33.completed",
+            "value": true,
+            "when": "completed",
+            "authority": "Származtatott tükör a quest státuszból; nem külön előfeltételforrás."
+          },
+          {
+            "key": "fact.33.rehearsal_sound_and_cables_repaired",
+            "value": true,
+            "when": "completed"
+          }
+        ],
+        "global_state_writes": []
+      }
+    },
+    {
+      "id": "34",
+      "title": "A kamera mögött",
+      "giver": "Marika",
+      "dossier": "Q34.md",
+      "graph_ref": {
+        "file": "../KULDETESEK.json",
+        "quest_id": "34"
+      },
+      "source_scene": "../31-34.md",
+      "region": "village_01",
+      "location_ids": [
+        "loc_coast_rehearsal_yard",
+        "loc_coast_transit"
+      ],
+      "proposal_status": "javaslat",
+      "trouble_origin": "external",
+      "trouble_origin_rationale": "Lali arrébb húzza a telefont tartó asztalt és elfordul a kép.",
+      "outputs": {
+        "events": [
+          {
+            "type": "evt.quest.34.trouble_started",
+            "when": "A konkrét baj egyszeri jeleneteseménye."
+          },
+          {
+            "type": "evt.quest.34.recovery_completed",
+            "when": "A lapban előírt javító munka igazoltan kész."
+          },
+          {
+            "type": "evt.quest.34.completed",
+            "when": "A sikeres lezáró tranzakcióban."
+          }
+        ],
+        "facts": [
+          {
+            "key": "fact.34.completed",
+            "value": true,
+            "when": "completed",
+            "authority": "Származtatott tükör a quest státuszból; nem külön előfeltételforrás."
+          },
+          {
+            "key": "fact.34.complete_rehearsal_video",
+            "value": true,
+            "when": "completed"
+          },
+          {
+            "key": "fact.34.coastal_recommendation_delivered",
+            "value": true,
+            "when": "completed"
+          }
+        ],
+        "global_state_writes": []
+      }
+    }
+  ]
+}

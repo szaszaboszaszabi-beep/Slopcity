@@ -11,7 +11,8 @@ A játék történetének és világának helyi nyilvántartása. A főszereplő
 | [CANON.json](docs/story/CANON.json) | A felhasználó által rögzített tények egyetlen mérvadó listája, stabil azonosítókkal és forráshivatkozásokkal. |
 | [ISLAND.md](docs/story/ISLAND.md) | A sziget földrajzi és társadalmi munkaváltozata. A hozzáadott részletek javaslatok. |
 | [KAEL.md](docs/story/KAEL.md) | Káel karakterének munkaváltozata és a humor szerzői szabályai. |
-| [MainQuestLine](MainQuestLine/README.md) | Harminc küldetés, nyolc megbízó, elbukható ágak, négy befejezés és a kirajzolt küldetésfa. |
+| [MainQuestLine](MainQuestLine/README.md) | 34 küldetés, tíz megbízó, külön parti falusi ág, elbukható szálak, négy befejezés és a kirajzolt küldetésfa. |
+| [Részletes küldetések](MainQuestLine/RESZLETES/README.md) | Egyedi fejlesztési küldetéslapok, közös működés, párbeszéd és folytonosság, helyszín- és assetigények, elfogadási próbák. |
 | [STATE.md](docs/story/STATE.md) | Rövid belépési pont: hol tartunk, mit kell következőként eldönteni. |
 | [DECISIONS.md](docs/story/DECISIONS.md) | A valóban meghozott döntések és módosítások időrendje. |
 | [SOURCES.md](docs/story/SOURCES.md) | A felhasználói alapanyag megőrzött szövege és a forrásazonosítók. |

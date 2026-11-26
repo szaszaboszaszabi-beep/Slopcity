@@ -1,11 +1,12 @@
 {
-  "version": 1,
+  "version": 2,
   "status": "Munkaváltozat",
   "semantics": {
     "requires": "Külső lista VAGY, belső lista ÉS. Üres lista a nyitány.",
     "excludes": "Sikeres teljesítés zárja ki a felsorolt feladatokat. Egy küldetés egyszer oldható fel teljesítettként vagy végleg elbukottként.",
     "hardFail": "A két jelölt munkánál a látható határidő után a bukás végleges. Egyéb bonyodalmaknál a kárenyhítés továbbvisz.",
-    "reservation": "22, 25, 26 vagy 27 teljesítése lezárja a hétköznapi megbízásokat. Ezután csak a választott foglalás fináléja jön, a 27 közvetlenül lezárja a játékot."
+    "reservation": "22, 25, 26 vagy 27 teljesítése lezárja a hétköznapi megbízásokat. Ezután csak a választott foglalás fináléja jön, a 27 közvetlenül lezárja a játékot.",
+    "coastalUnlock": "A 31 a 02 vagy 03 első teljesítése után automatikusan feloldódik. A megnyílás biztos, a teljesítés választható. A 32 és 33 tetszőleges sorrendű; a 34-hez mindkettő kell. A szombati vállalások ezeket a hétköznapi munkákat is lezárják."
   },
   "quests": [
     {
@@ -344,6 +345,9 @@
         [
           "17",
           "20"
+        ],
+        [
+          "34"
         ]
       ],
       "excludes": [
@@ -351,7 +355,7 @@
       ],
       "hardFail": null,
       "final": [],
-      "beat": "Tárnok ajánlja a Takonyt a Nórinál ledolgozott est és egy kipróbálható felvétel alapján. A Takony egyetlen városi jelentkezésével a 24 kiesik."
+      "beat": "Tárnok a 20 és a 09/17 hanganyaga, vagy külön alternatívaként a parti 34 felvétele és személyes ajánlása alapján hallgattatja meg a Takonyt. A 24-es előtéri jelentkezés ezt az utat is kizárja."
     },
     {
       "id": "24",
@@ -480,6 +484,66 @@
         "E3"
       ],
       "beat": "Kecske a Kuru énekeseként a falusi udvaron a Takonnyal megment egy valódi helyi bulit. A városi Vakáramot lekésik (E3)."
+    },
+    {
+      "id": "31",
+      "title": "A láda szaga",
+      "giver": "Pista",
+      "requires": [
+        [
+          "02"
+        ],
+        [
+          "03"
+        ]
+      ],
+      "excludes": [],
+      "hardFail": null,
+      "final": [],
+      "beat": "A parti falu halasudvarán Káel büdös csomagolást választ a kölcsön hangcuccnak. Rendbe teszi a tokot és befejezi a szállítást a közösségi házhoz. Megnyílik a 32 és a 33."
+    },
+    {
+      "id": "32",
+      "title": "A kocsonya nem leves",
+      "giver": "Marika",
+      "requires": [
+        [
+          "31"
+        ]
+      ],
+      "excludes": [],
+      "hardFail": null,
+      "final": [],
+      "beat": "Káel a hideg kocsonyát melegíti, majd feltakarít és végigdolgozza a közös evés kiszolgálását. Marika később személyesen beszámolhat a munkájáról."
+    },
+    {
+      "id": "33",
+      "title": "Mög ne tekerd",
+      "giver": "Pista",
+      "requires": [
+        [
+          "31"
+        ]
+      ],
+      "excludes": [],
+      "hardFail": null,
+      "final": [],
+      "beat": "Káel a parti udvari hangpróbán ráhangosít a visszacsatoló mikrofonra. Pista vezetésével átrendezi a mikrofont és a kábeleket, használhatóvá teszik a próbahelyet."
+    },
+    {
+      "id": "34",
+      "title": "A kamera mögött",
+      "giver": "Marika",
+      "requires": [
+        [
+          "32",
+          "33"
+        ]
+      ],
+      "excludes": [],
+      "hardFail": null,
+      "final": [],
+      "beat": "A hétköznapi Takony-próba videóját Lali asztalmozgatása rontja el. Új felvételt készítenek, Marika és Pista pedig beszámol Nórinak Káel munkájáról. Ez önálló alternatíva a 23-hoz, és azon át az E1/E4 felé vezet; a 24 kizárását és a szombati vállalásokat nem írja felül."
     }
   ]
 }
