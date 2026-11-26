@@ -53,3 +53,7 @@ A korábbi névjavaslatokra nem érkezett döntés; a felhasználó most a tört
 Forrás: user_005, SOURCES.md. A korábbi karakterterv és főszál költekező feltételezéseit felülírja.
 
 Káel fillérbaszó. Semmire nem akar költeni, kivéve arra, hogy minden koncertre eljusson. Mindent akar, de ingyen vagy szívességekért. A felszerelést vásárolgató karakter és a magától fizetős fellépést választó Káel nem felel meg ennek az alapnak. A korábbi öthúrosbasszus-példa hangszervágyként megmarad, a beszerzés módja ehhez a pontosításhoz igazodik. A tényleges anyagi helyzete és a szívességekért cserébe kért munka teljesítéséhez való viszonya még nyitott. A korábbi személyes cél, a nagyobb zenekarral való fellépés nem lett visszavonva.
+
+### D009 Káel tényleg dolgozik és menti a menthetőt
+
+A user_006 tisztázta a D008-ban nyitva hagyott kérdést. Káel igyekszik elvégezni, amit vállalt. Minden meló félremegy valahol, többször a hibája miatt, néha tőle függetlenül. Utána a lehető legtöbbet próbálja megmenteni. A kért főszálhoz több feladatadó, több sorrend, egymást kizáró munkák és ezekből következő befejezések tartoznak. A konkrét munkákat és a négy kimenetet a MAIN_STORY.md javasolja.

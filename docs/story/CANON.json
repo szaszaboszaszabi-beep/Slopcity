@@ -28,6 +28,11 @@
       "id": "user_005",
       "file": "SOURCES.md",
       "section": "Káel fillérbaszó alapvonása"
+    },
+    {
+      "id": "user_006",
+      "file": "SOURCES.md",
+      "section": "Káel munkamorálja és a küldetések"
     }
   ],
   "entities": [
@@ -495,7 +500,28 @@
       "property": "acquisition_preference",
       "value": "Mindent akar, de ingyen vagy szívességekért akar hozzájutni.",
       "sources": ["user_005"],
-      "note": "Az, hogy a viszonzásként kért munkát mennyire végzi el, még nincs eldöntve."
+      "note": "A vállalt munka teljesítését az F043 pontosítja."
+    },
+    {
+      "id": "F043",
+      "subject": "char_kael",
+      "property": "work_ethic",
+      "value": "A rábízott melót a legjobb tudása szerint próbálja elvégezni. Ha baj történik, igyekszik minimalizálni a kárt.",
+      "sources": ["user_006"]
+    },
+    {
+      "id": "F044",
+      "subject": "world_main",
+      "property": "mission_complications",
+      "value": "Minden küldetés közben történik valami. Gyakran Káel hibázik, néha külső tényező rontja el a munkát. A baj után következik a kárenyhítés.",
+      "sources": ["user_006"]
+    },
+    {
+      "id": "F045",
+      "subject": "world_main",
+      "property": "mission_progression",
+      "value": "Több küldetésadó, eltérő teljesítési sorrendek és egymást kizáró feladatszálak vezessenek a befejezésekhez.",
+      "sources": ["user_006"]
     }
   ]
 }

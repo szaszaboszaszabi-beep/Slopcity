@@ -35,3 +35,9 @@ Forrásazonosító: user_004. Dátum: 2026. november 26.
 Forrásazonosító: user_005. Dátum: 2026. november 26.
 
 > Káel személyisége ne ilyen legyen. Fillérbaszó legyen. Ne akarjon semmire se költeni csak arra, hogy minden koncertre eljusson. Viszont mindent akar, csak ingyen vagy szívességekért.
+
+## Káel munkamorálja és a küldetések
+
+user_006 · 2026. november 26.
+
+> Legjobb tudása szerint próbálja elvégezni, de mindig történik valami. (Zene boltban rossz embernek szól be, vagy kóbor kutyák rontanak az irodába) Sokszor az ő hibájából romlik el a meló, néha pedig külső tényező teszi tönkre. Mindig történjen valami, és azután próbálja minimalizálni a károkat. Legyen több küldetés adó és sorrendek. Dolgozd ki, hogy ki milyen feladatokat ad, milyen sorrendben lehet őket megcsinálni, milyen feladat elvégzése veszít el egy másik feladatszálat és hogy milyen befejezésekhez jut így a történet.

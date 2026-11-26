@@ -6,7 +6,7 @@
 
 Káel tipikusan buta, egyszerű és **fillérbaszó** ember. Van egy grindosabb zenekara, a **Takony**. Nem tud zenélni, ezért borzalmasak a bulik. Nem tudja, mi az oktáv. Az öthúros basszus hangjához fűzött reménye a megadott karakterpéldák egyike; ennek technikai részét az alábbi szerzői megjegyzés pontosítja.
 
-Nem akar semmire költeni, csak arra, hogy minden koncertre eljusson. Mindent akar, de ingyen vagy szívességekért. A koncertre eljutásra fordított pénz megengedett kivétel; ettől még arra is kereshet ingyenes megoldást. Nem tudjuk, mennyi pénze van, és azt sem, hogy a szívességért cserébe kért munkát milyen lelkiismeretesen teljesíti. Forrás: user_005.
+Nem akar semmire költeni, csak arra, hogy minden koncertre eljusson. Mindent akar, de ingyen vagy szívességekért. A koncertre eljutásra fordított pénz megengedett kivétel; ettől még arra is kereshet ingyenes megoldást. Amit elvállal, azt a legjobb tudása szerint megpróbálja elvégezni. Gyakran ő rontja el a melót, néha kívülről jön a baj. Ilyenkor ott marad és menti, amit lehet. A pénzhez való viszonyát a user_005, a munkamorálját a user_006 rögzíti.
 
 Mániákusan jár underground koncertekre, és minden zenekartagról minél többet akar tudni. Közben képes gyűjtőknek vagy zenekaroknak odavetni: „CD amúgy is elavult, ki a faszom vesz CD-t ha egy kattintás a telefonomon”. Személyes célja egyszer egy nagyobb zenekarral fellépni. Ennek pontos jelentése még nyitott: közös koncerteste, előzenekari hely vagy tényleges közös színpadi szereplés is lehet.
 
@@ -20,7 +20,7 @@ Ajánlott értelmezés: kívülről önmegalázás, belülről működő vélem�
 
 Első javasolt hibás alapelve: amit ingyen is meg lehet szerezni, arra értelmetlen pénzt adni. A ráfordított időt, kerülőt és mások költségét könnyen alábecsüli a megspórolt összeghez képest. Kétórás kitérőt tesz egy ingyen fuvarért, vagy szívességlistát gyárt egy kölcsönhangszerért. Ettől még a jobb hangszertől várhat jobb zenét; a megoldást ismerőstől kölcsönkérné vagy más szívességért szerezné meg. A költségkerülése szervezi a döntéseit.
 
-Második javasolt alapelve: az ismeretségből valamilyen kedvezménynek kell következnie. Ismeri a tagokat, ott van a koncerteken, tehát szerinte meg lehet beszélni egy ingyen pólót, kölcsön erősítőt vagy helyet az autóban. Az udvarias beszélgetést könnyen túlértékeli. A nyilvános zenekari adatokat megjegyezheti anélkül, hogy értené a zenét vagy a szervezést. Az még nyitott, mennyit vállalna ő ténylegesen cserébe.
+Második javasolt alapelve: az ismeretségből valamilyen kedvezménynek kell következnie. Ismeri a tagokat, ott van a koncerteken, tehát szerinte meg lehet beszélni egy ingyen pólót, kölcsön erősítőt vagy helyet az autóban. Az udvarias beszélgetést könnyen túlértékeli. A nyilvános zenekari adatokat megjegyezheti anélkül, hogy értené a zenét vagy a szervezést. A szívességekbe könnyen beleszámítja ugyanazt a szabad délutánt kétszer.
 
 Harmadik alapelve: a kifogás csak rosszul megnevezett előny. A késő belépés különleges megszólalás, az üres terem exkluzív buli, az elmaradt meghívás szabadon hagyott hétvége. Ezeket nem véletlen szavakkal fordítja át: ugyanazt a hibás gondolatot viszi tovább, amelyből az eredeti döntése született. A visszavágás közben még több tudatlanságot árulhat el magáról.
 
@@ -38,7 +38,7 @@ A javasolt fő ellentmondás: mindent igénybe venne a közegből, miközben a s
 
 **A kölcsön technika megérkezik, a tudás nem.** Ingyen kér egy öthúros basszust egy próbára, de ugyanott rontja el a számot. A mélyebb hangot azonnal meghallja, a széteső ritmust különleges stílusként magyarázza. A tulajdonos visszakéri a hangszert, Káel pedig előadja, mennyivel egyszerűbb volna a következő koncertig nála hagyni. A hangszer tulajdonjoga és a szívesség határa ténylegesen számít; nem lesz automatikusan ingyen felszerelése.
 
-**A legolcsóbb belépő.** Egy szervező belépőt ajánl a buli előtti pakolásért. Káel számára ez rögtön érdekesebb az olcsóbb elővételnél. A feladatnak kezdési ideje és tényleges munkája van; a koncert egy részét is lekésheti miatta. Az még nyitott karakterdöntés, hogy rendesen dolgozik, vagy a vállalásból is ki akar bújni. Ezt a jelenetet ennek tisztázására használjuk, nem kész állításként.
+**A legolcsóbb belépő.** Egy szervező belépőt ajánl a buli előtti pakolásért. Káel számára ez rögtön érdekesebb az olcsóbb elővételnél. A feladatnak kezdési ideje és tényleges munkája van; a koncert egy részét is lekésheti miatta. A javasolt nyitóküldetésben a szétszóródott lábdobalkatrészeket keresi a kavicsban. Az első szám alatt már ő tartja a dobot. A zenészeknek ez ér annyit, hogy legközelebb is hívják.
 
 **A rajongói tudás rosszkor érkezik.** Káel nyilvános interjúkból ismeri a tagcseréket és korábbi kiadványokat, kapcsolódni szeretne. Pakolás közben bizonyítaná, hogy egy zenész rosszul emlékszik a saját demójára. A zenész sajnálkozva ráhagyja: „Akkor te jobban tudod.” Káel ezt elismerésként viheti tovább. A privát kérdés erőltetése lehet határátlépés, de a gyűjtögetés alapja ne legyen automatikusan követés vagy thriller.
 
@@ -76,7 +76,7 @@ A javasolt fő ellentmondás: mindent igénybe venne a közegből, miközben a s
 
 ## Javaslat: következmények és történeti mozgás
 
-Káel önbizalma maradhat sértetlen, miközben az ingyenes megoldása miatt elkésik, kimarad egy programból, felhasznál egy baráti szívességet vagy nem kap fellépést. A környezet rájátszása sem jelent automatikus támogatást. A viszonzás nem eldöntött: nem írjuk kész tényként sem korrekt szívességcserélőnek, sem minden munkát elsumákoló embernek. A poén akkor ismétlődik, ha mindig ugyanazt kéri ugyanazzal a kifogással; a megspórolt pénz mellé kerülő idő, macera és kapcsolati ár adhat változatosságot.
+Káel önbizalma maradhat sértetlen, miközben az ingyenes megoldása miatt elkésik, kimarad egy programból, felhasznál egy baráti szívességet vagy nem kap fellépést. A környezet rájátszása sem jelent automatikus támogatást. A tényleges erőfeszítése teszi hihetővé, hogy a barátai a melléfogásai után is adnak neki munkát. A poén akkor ismétlődik, ha mindig ugyanazt kéri ugyanazzal a kifogással; a megspórolt pénz mellé kerülő idő, macera és kapcsolati ár adhat változatosságot.
 
 Az alábbi irányok még nem kiválasztott alternatívák:
 
@@ -92,4 +92,3 @@ Az eredeti poén szándéka működik, a technikai állítást érdemes árnyaln
 
 - Mit jelent Káelnek a nagyobb zenekarral fellépés: közös estét vagy közös színpadi produkciót?
 - Mennyit érzékel Káel a saját önmegalázásából: tudatosan is játszik vele, vagy főként a saját magyarázataiban hisz?
-- Ha egy ingyen belépőért munkát kérnek, rendesen elvégzi, vagy abból is ki akar bújni?
