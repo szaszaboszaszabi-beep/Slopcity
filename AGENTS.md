@@ -30,3 +30,5 @@ Ez a projekt jelenleg a játék történeti előkészítését tartalmazza. Ne h
 ## Együttműködés
 
 Magyarul, közvetlenül és indokolt kritikával dolgozz. A felhasználó kifejezetten nem kér dicsérgetést. A gyenge ötlet problémáját nevezd meg, és adj használható javítási irányt. Káel butaságát ne írd át titkos zsenialitássá; a hétköznapi mellékszereplők ne váljanak automatikusan karikatúrává.
+
+A szándékosan poénos, önmegalázó karakterhumor elfogadott irány. Káel minden kritikát poénra vesz, saját kész véleményéhez ragaszkodik; a környezete adja alá a lovat vagy sajnálja. Ezt vezesd át a jelenetekbe is. A korábbi ügynöki javaslatok sértődésről vagy szükségszerű megjavulásról nem írhatják felül az új karakteralapot. A város aktuális írásmódja SlopCity; az entitásazonosító city_slop_city marad.

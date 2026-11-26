@@ -8,47 +8,71 @@ Káel tipikusan buta, egyszerű ember. Van egy grindosabb zenekara, a **Takony**
 
 Mániákusan jár underground koncertekre, és minden zenekartagról minél többet akar tudni. Közben képes gyűjtőknek vagy zenekaroknak odavetni: „CD amúgy is elavult, ki a faszom vesz CD-t ha egy kattintás a telefonomon”. Személyes célja egyszer egy nagyobb zenekarral fellépni. Ennek pontos jelentése még nyitott: közös koncerteste, előzenekari hely vagy tényleges közös színpadi szereplés is lehet.
 
-Nincs jogosítványa; busszal és tarhált fuvarokkal közlekedik. Egy szigeten, Slop City nagyvárosban él. A világ további földrajza nincs eldöntve. A városlakók normális emberek, és a történethez nem tartozik lövöldözős, fegyveres vagy rablásos GTA-játékmenet. Életkor, foglalkozás, család és előélet nincs rögzítve.
+Ez direkt poénos játék: Káel rendre olyasmit mond vagy csinál, amivel magát alázza meg. A környezet adja alá a lovat vagy sajnálja. Minden kapott kritikát poénra vesz; mindenről van saját, jól megformált véleménye, amelyhez ragaszkodik. A tudatos önirónia és a tényleges önfélreismerés aránya nincs eldöntve.
+
+Nincs jogosítványa; busszal és tarhált fuvarokkal közlekedik. Egy szigeten, **SlopCity** nagyvárosban él. A sziget alapelrendezése elfogadott; ezt a karakterterv nem részletezi tovább. A városlakók normális emberek. Nincs lövöldözős, fegyveres vagy rablásos GTA-játékmenet. Életkor, foglalkozás, család és előélet nincs rögzítve.
 
 ## Javaslat: hogyan működjön a butasága?
 
-Káel gyorsan gyárt magyarázatokat kevés tapasztalatból, majd nehezen különíti el a magyarázatát attól, amit ténylegesen tud. Egy rossz koncert után hallja, hogy kevés volt a mély. Ebből arra jut, hogy új hangszer kell; azt már nem vizsgálja, hogy rosszkor lépett be, elrontotta a hangokat vagy nem hallotta a többieket. A hiba nem minden alkalommal ugyanaz, de az okoskodása következetes: a kézzelfogható tárgycsere könnyebben érthető neki, mint a gyakorlás eredménye.
+Ajánlott értelmezés: kívülről önmegalázás, belülről működő véleményrendszer. Káel hallja a kritikát, és tud rá viccelni, de többnyire a saját magyarázatát tartja helyesnek. Ez javaslat, nem eldöntött állítás az önismeretéről. Nem rejtett zseni, és nem mindenkit tudatosan átverő komikus: gyakran egyszerűen hibásan gondolkodik, magabiztosan.
 
-Második mechanizmusa a felszíni jelek túlértékelése. Ha egy ismert zenész röviden válaszolt neki, Káel úgy beszél róla, mint akivel már megbeszélt valamit. Egy plakáton meglátott logóméretet fontosabbnak tart, mint a fellépés időpontját. Képes részletesen elmesélni egy zenekar tagcseréit, miközben saját próbájuk pontos kezdését rosszul jegyezte meg. Ez nem rejtett szakértelem: a felhalmozott adatokból gyenge következtetéseket von le.
+Első hibás alapelve: a megfelelő tárgy magával hozza a megfelelő eredményt. Ha kevés volt a mély, új basszus kell. Ha rosszul szólnak, komolyabb kábel kell. A gyakorlás kevésbé meggyőző megoldás számára, mert ugyanazzal a hangszerrel történik, amellyel eddig is rosszak voltak. Egy kudarc ezért könnyen a következő vásárlási ötlet bizonyítékává válik.
 
-Harmadik mechanizmusa a türelmetlenség. Kérdez, de a választ félbeszakítja, amint talál benne egy ismerős szót. A hangosító azt mondja, „előbb nézzük meg a bemenő jelet”, Káel már tekeri az erősítőt, mert szerinte a jel az, ami hangosabban jön. A másik ember először segíthet, aztán határt szabhat: most tegye le a kezét a potméterről. Káel nem minden szociális helyzetben tudatlan; a visszautasítást felismerheti, és sértődötten reagálhat rá.
+Második alapelve: a közelség már majdnem részvétel. Ismeri a tagok nevét, ott volt három koncerten, kapott egy választ, tehát szerinte a közös fellépés szervezése már zajlik. Nyilvános zenekari adatokat megjegyezhet anélkül, hogy értené a zenét vagy az egyeztetést. A plakáton elfoglalt hely fontosabbnak tűnhet neki, mint a még hiányzó visszaigazolás.
+
+Harmadik alapelve: a kifogás csak rosszul megnevezett előny. A késő belépés különleges megszólalás, az üres terem exkluzív buli, az elmaradt meghívás szabadon hagyott hétvége. Ezeket nem véletlen szavakkal fordítja át: ugyanazt a hibás gondolatot viszi tovább, amelyből az eredeti döntése született. A visszavágás közben még több tudatlanságot árulhat el magáról.
 
 ## Javaslat: vágya és az azt akadályozó viselkedése
 
 Ajánlott belső vágy: számítsanak rá a koncertközegben, és kezeljék zenészként. Ezt jelenleg a közelséggel méri. Ott volt, ismeri a neveket, látott ritka felvételt, tehát szerinte közelebb került a kívánt fellépéshez. Nehezen fogja fel, hogy valaki szeretheti a lelkesedését, miközben a Takonyt nem akarja műsorra tenni.
 
-A fő ellentmondás, hogy azok elismerését keresi, akiknek a munkáját gyakran könnyűnek vagy értelmetlennek minősíti. A CD-s beszólás ezért több egyszerű bunkóságnál. Éppen annál a pultnál mutatja be a „haladó” véleményét, ahol valaki a saját kiadványát árulja, a másik pedig régóta keresi azt. Nem kell mindenkit megsértenie: egyikük vállat von, másikuk visszakérdez, a harmadik megszakítja a beszélgetést. A fontos következmény, hogy a későbbi szívességkéréskor emlékeznek rá.
+A fő ellentmondás: azok elismerését keresi, akik előtt rendszeresen bizonyítja az alkalmatlanságát. A CD-s véleményét éppen a saját kiadványát áruló zenész előtt fejti ki. A zenész rájátszhat, egy gyűjtő rezignáltan bólinthat, valaki pedig megsajnálhatja. Nem szükséges közös leckéztetés. Káel elégedetten távozhat, miközben a beszélgetésből külső szemmel éppen ő jött ki rosszul.
 
 ## Javasolt jelenetek és következmények
 
-**A fuvar nem automatikus.** Káel koncert után közli egy ismerőssel, hogy „akkor hazafelé engem is”. Az ismerős másfelé megy, dolgozik reggel, és eleve nem ígért semmit. Káelnek el kell érnie egy még járó buszt, vagy saját megoldást kell találnia. Ha számonkéri a nemet, legközelebb kevesebb segítséget kap. A jelenethez nem kell rosszindulatú sofőr vagy csapdának megírt menetrend.
+**A fuvar haladásnak számít.** Káel olyan ismerőstől tarhál fuvart, aki másfelé megy. Tud az útvonalról, mégis azt gondolja, hogy minden ingyen megtett kilométer nyereség. Egy távolabbi megállónál száll ki, és lemarad a közvetlen buszról. Kívülről rosszabb helyzetbe került; szerinte legalább nem buszozta végig az estét. A vezetőnek elég szórakozottan rákérdeznie, biztos-e benne.
 
-**A bemutatkozás helyett önreklám jön.** Egy koncerten végre alkalma lenne röviden beszélni egy szervezővel. Káel a Takony teljes történetét mondja, a szervező közben pakol. A „küldjetek egy meghallgatható felvételt” választ már majdnem meghívásként adja tovább. Később a zenekartársak azt kérdezik, hol a konkrét időpont. A konfliktust az ő túlállítása okozza; a szervező nem tartozik egy olyan ígérettel, amelyet nem tett meg.
+**A demókérés már majdnem meghívás.** A szervező azt mondja, küldjenek felvételt. Káel ezt a nagy fellépés előkészítéseként meséli tovább. Egy ismerős tréfából megkérdezi, mi kerül a turnépólóra; Káel komolyan sorolni kezdi a méreteket. Később kiderül, hogy nincs időpont. Nem kell összeomlania: szerinte nagy zenekarnál nyilván hosszabb a szervezés. A közönség közben már látta a saját maga által előállított lebőgést.
 
-**A technika megérkezik, a tudás nem.** Kölcsönkap vagy kipróbál egy öthúros basszust; a pontos hozzájutás nincs eldöntve. Az első próba ugyanott esik szét. A hang valóban lehet mélyebb, de ettől még nem kezdenek együtt. Káel ezután a kábelre gyanakszik. A zenekartárs megmutatja ugyanazt a részt lassan, Káel pedig azt mondja, hogy ilyen lassan nem lehet grindot játszani. Itt a gyakorlási helyzet félreértése viszi a poént.
+**A technika megérkezik, a tudás nem.** Kipróbál egy öthúros basszust, de ugyanott rontja el a számot. A mélyebb hangot azonnal meghallja, a széteső ritmust különleges stílusként magyarázza. A zenekartárs fáradtan hagyhat neki egy külön belépést, amit ettől még elhibáz. A következmény rossz felvétel vagy elvesztegetett próbaidő lehet; a saját előadásában viszont új hangzást kerestek.
 
-**A rajongói kérdés rosszkor érkezik.** Nyilvános interjúkból tudni akarja, ki hol zenélt korábban, milyen kiadványokon szerepelt, mit hallgat. Ez lehet kapcsolódási kísérlet. Ha azonban pakolás közben sorolja a kérdéseket, vagy egy „ezt nem szeretném elmondani” után is faggat, a jelenet határátlépésről szólhat. A másik fél röviden elköszönhet. Ehhez nem kell magánéleti adatgyűjtés, követés vagy thrillerirány; ezek nincsenek javasolt alapként elfogadva.
+**A rajongói tudás rosszkor érkezik.** Káel nyilvános interjúkból ismeri a tagcseréket és korábbi kiadványokat, kapcsolódni szeretne. Pakolás közben bizonyítaná, hogy egy zenész rosszul emlékszik a saját demójára. A zenész sajnálkozva ráhagyja: „Akkor te jobban tudod.” Káel ezt elismerésként viheti tovább. A privát kérdés erőltetése lehet határátlépés, de a gyűjtögetés alapja ne legyen automatikusan követés vagy thriller.
 
-## Javaslat: humor és jelenetritmus
+## Javasolt dialógusminták
 
-A humor legerősebb formája: Káel érthető célt követ, hibás egyszerűsítéssel próbálja elérni, majd a hétköznapi helyzet ellenáll. Hangosabban akar hallatszani, ezért minden szám előtt feljebb teker, végül a hangosító visszakéri az eredeti beállítást. A zenekari fotón előreáll, hogy komolyabbnak látszódjon, aztán kiderül, hogy kitakarta a Takony nevét. Fuvart szeretne, ezért „csak egy kis kerülőnek” nevezi az utat, majd a vezetővel együtt nézi a telefonon, mekkora is az.
+**CD – ami egyszer ki van fizetve, arra fölösleges még költeni:**
 
-Nem érdemes minden mondata után látványos megszégyenítést rendezni. Elég egy elhallgatás, egy félretett hangszer, egy kimaradt visszahívás. Máskor rájöhet egy konkrét hibára, miközben a következő helyzetet újra elrontja. A káromkodás lehet beszédmód, de ne helyettesítse az eltérő reakciókat. Ne az legyen az összes poén, hogy a környezet helyesen elmagyarázza a világot, ő pedig semmit sem ért.
+> Zenész: A lemezt mi fizettük ki.
+>
+> Káel: Pont ezért nem veszem meg még én is. Egyszer már ki van fizetve.
 
-Néha a hibás következtetése is sodorhatja jó helyzetbe: rosszul értett egy meghívást, de a nyilvános eseményen végül jól érzi magát; túl korán érkezik, és akad ideje beszélgetni valakivel. Ezek véletlen, korlátozott sikerek, nem rejtett zsenialitás bizonyítékai. A kapcsolatokban közös élmény, kölcsönös szívesség és egyszerűen jó este is legyen. Ha minden próbálkozását bünteti a történet, a karakter hamar csak a szerző céltáblájának érződik.
+**Ritmus – akkor hallani őt, ha máskor játszik:**
 
-## Lehetséges fejlődés – javasolt alternatívák
+> Zenekartárs: Megint egy ütemmel később jöttél.
+>
+> Káel: Mert mindenki egyszerre kezd. Aztán csodálkoztok, hogy nem hallani a basszust.
 
-1. **Kis, költséges változás – ajánlott.** Káel rájön, hogy egy vágyott lehetőséget ő veszített el túlállítással és felkészületlenséggel. Nem lesz jó zenész a felismeréstől. Viszont egyszer őszintén elmondja, mit tudnak eljátszani, végighallgat egy instrukciót, és vállalja az unalmas próbát. Egy későbbi esély mérete továbbra is eldöntendő. Ez megtartja a karaktert, miközben kézzelfogható fejlődést enged.
+**Fuvar – az ingyen mozgás önmagában nyereség:**
 
-2. **Kudarcos ismétlés.** Káel eljut egy lehetőség közelébe, de másokat hibáztat, ezért eljátssza. A végén új felszerelésről beszél. Keserűbb, ismétlődő történetekhez működhet, de hamar egynótás és kívülről kegyetlen lesz, ha soha nem dönthet másképp.
+> Ismerős: Mondom, ellenkező irányba megyek.
+>
+> Káel: A busz is kerül. Csak annak még fizetni is kell.
 
-3. **A cél szűkítése.** Káel elfogadja, hogy először egy rövid, előre egyeztetett műsort kell vállalhatóan végigjátszani. Nem talál magának csodás új tehetséget, és nem kap jutalmul automatikusan nagy koncertet. Ezt az első változat konkrét állomásaként ajánlom, nem külön személyiségcserének.
+**Koncertígéret – az érdeklődés már beleegyezés:**
+
+> Zenekartárs: A „küldjetek demót” nem meghívás.
+>
+> Káel: Ha nem akarnának minket, minek hallgatnának bele?
+
+## Javaslat: következmények és történeti mozgás
+
+Káel önbizalma maradhat sértetlen, miközben elkésik, pénzt veszít, kimarad egy programból vagy nem kap fellépést. A környezet rájátszása sem jelent automatikus szívességet. Valaki együtt nevet vele, aztán hazamegy; ettől még normális ember. A poén veszélye akkor az ismétlődés, ha minden jelenet ugyanaz a „rosszul csináltad – direkt volt”. Váltakozzon a tárgycsere, a túlértett kapcsolat és az átkeretezett kudarc; néha a tett, máskor a magyarázat legyen kínosabb.
+
+Az alábbi irányok még nem kiválasztott alternatívák:
+
+1. **Változatlan Káel, növekvő tét – ajánlott munkairány.** Ugyanazzal az önbizalommal egyre fontosabb helyzetekbe jut. Kapcsolatok és véletlenek valódi lehetőséget hozhatnak, amelyet ugyanúgy félreért. A cél felé haladás nem bizonyítja, hogy végig igaza volt.
+2. **Kudarc, új saját változatban.** Elmarad a vágyott fellépés, de ő úgy meséli tovább, hogy most még nem akarta elkapkodni. Külső eredmény és belső értékelés szétválik; morális felismerés nem szükséges.
+3. **Helyi alkalmazkodás.** Egy konkrét rutint megtanulhat, például előre ellenőrzi az utolsó buszt. Ettől még ugyanúgy rosszul értelmezi a koncertígéreteket. Ez választható apró változás, nem kötelező megkomolyodás.
 
 ## Rövid szerzői megjegyzés: az ötödik húr
 
@@ -57,5 +81,5 @@ Az eredeti poén szándéka működik, a technikai állítást érdemes árnyaln
 ## Nyitott döntések
 
 - Mit jelent Káelnek a nagyobb zenekarral fellépés: közös estét vagy közös színpadi produkciót?
-- Mennyire keserű következményeket bírjon el a humor: rövid kellemetlenségeket vagy tartósan elveszített kapcsolatokat is?
-- Vállaljon-e Káel a történet során tényleges, unalmas gyakorlást, vagy éppen ennek elutasítása vigye a történetet?
+- Mennyit érzékel Káel a saját önmegalázásából: tudatosan is játszik vele, vagy főként a saját magyarázataiban hisz?
+- A három történeti irány közül melyik vigye a nagyobb ívet: növekvő lehetőség, átkeretezett kudarc vagy helyi alkalmazkodás?

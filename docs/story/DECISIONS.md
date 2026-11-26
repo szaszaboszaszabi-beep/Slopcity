@@ -27,3 +27,15 @@ Egy sziget, egy Slop City nevű nagyváros kertvárosi résszel, ezen felül ké
 Forrás: user_002, SOURCES.md.
 
 A felhasználó két párhuzamos feladatot kért, a sziget és Káel kidolgozását, továbbá fájlos vagy adatos tárolási megoldást. A worktree-k használatát engedélyezte. Az elkészített szigetterv és karakterterv hozzáadott részleteinek tartalmi elfogadása még nyitott.
+
+### D005 Elfogadott alapelrendezés és a város írásmódja
+
+Forrás: user_003, SOURCES.md. A korábbi D003 és D004 állapotát pontosítja.
+
+A felhasználó elfogadta a délkeleti öbölvárosból induló két vidéki útágas elrendezést, a falvak közötti várost elkerülő összekötővel. A parti falu délnyugati, a völgyi falu északi helyzetű; a dombvidék északnyugati, az egyik erdő városközeli, a másik északkeleti. A város aktuális írásmódja SlopCity. A névtelen helyekhez direkt fura, poénos neveket kér; az új névötletek még javaslatok.
+
+### D006 Káel önmegalázó humora és kritikára adott reakciója
+
+Forrás: user_003, SOURCES.md. A korábbi karakterterv értelmezését felülírja az érintett pontokon.
+
+A játék szándékosan poénos. Káel rendszeresen maga alázza meg magát a tetteivel és megszólalásaival. A környezete adja alá a lovat vagy sajnálja. Minden kritikát poénra vesz, mindenről saját jól megformált véleménye van, amelyhez ragaszkodik. A korábbi, sértődésre vagy kötelező megjavulásra építő ügynöki javaslat nem tekinthető karakteralapnak. A történet végi változás mértéke és a humor konkrét jelenetei továbbra is nyitottak.

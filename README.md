@@ -1,6 +1,6 @@
-# Slop City történeti munkafüzet
+# SlopCity történeti munkafüzet
 
-A játék történetének és világának helyi nyilvántartása. A főszereplő Káel, a kiinduló helyszín egy sziget Slop City nagyvárossal. A név jelenleg a város neve; a játék és a sziget végleges címe nincs eldöntve.
+A játék történetének és világának helyi nyilvántartása. A főszereplő Káel, a kiinduló helyszín egy sziget SlopCity nagyvárossal. A név jelenleg a város neve; a játék és a sziget végleges címe nincs eldöntve.
 
 Új vagy elágaztatott beszélgetésben először olvasd el az [AGENTS.md](AGENTS.md) és a [történeti állapot](docs/story/STATE.md) fájlt. Ezután a [kánon](docs/story/CANON.json) és az adott témához tartozó tervezet következik.
 
@@ -33,6 +33,6 @@ C:\Users\Sasa\Documents\ChatGPT\Unity Agentic
 
 Átadható kezdőutasítás:
 
-> Ebben a projektben folytatjuk Káel és Slop City történetét. Olvasd el az AGENTS.md, docs/story/STATE.md és docs/story/CANON.json fájlokat, majd a feladathoz tartozó tervezetet. A megerősített tényeket és a javaslatokat külön kezeld.
+> Ebben a projektben folytatjuk Káel és SlopCity történetét. Olvasd el az AGENTS.md, docs/story/STATE.md és docs/story/CANON.json fájlokat, majd a feladathoz tartozó tervezetet. A megerősített tényeket és a javaslatokat külön kezeld.
 
 A rendszer helyi fájlokra és Git-verziókövetésre épül. A kontextusablak vagy egy másik chat nem helyettesíti a fájlok újraolvasását. A verziótörténet az anyag változásait követi; egy tervezet commitolása nem jelent tartalmi jóváhagyást. A távoli mentés külön beállítás.

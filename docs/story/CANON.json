@@ -13,6 +13,11 @@
       "id": "user_002",
       "file": "SOURCES.md",
       "section": "Káel és a sziget megadott alapjai"
+    },
+    {
+      "id": "user_003",
+      "file": "SOURCES.md",
+      "section": "Elfogadott elrendezés és humorirány"
     }
   ],
   "entities": [
@@ -29,7 +34,7 @@
     {
       "id": "city_slop_city",
       "type": "city",
-      "name": "Slop City"
+      "name": "SlopCity"
     },
     {
       "id": "district_suburb",
@@ -347,6 +352,70 @@
         "user_002"
       ],
       "note": "Felhasználói karakterpélda. A hangszerelméleti magyarázatot nem tekintjük bizonyított fizikai ténynek; lásd a KAEL.md szerzői megjegyzését."
+    },
+    {
+      "id": "F030",
+      "subject": "island_main",
+      "property": "accepted_layout",
+      "value": {
+        "city_slop_city": "Délkeleti, védett öböl mellett.",
+        "village_01": "Délnyugati parti falu.",
+        "village_02": "Északi völgyi falu.",
+        "upland_01": "Északnyugati dombvidék.",
+        "forest_01": "Városközeli erdő a kertváros mellett.",
+        "forest_02": "Északkeleti, távolabbi erdő.",
+        "road_connections": [
+          ["city_slop_city", "village_01"],
+          ["city_slop_city", "village_02"],
+          ["village_01", "village_02"]
+        ],
+        "village_link_bypasses_city": true
+      },
+      "sources": ["user_003"],
+      "note": "A felhasználó elfogadta az előző ajánlás délkeleti városból kiinduló két vidéki útágas elrendezését. A helynevek, méretek, részletes városrészek és gazdasági szerepek ettől külön javaslatok."
+    },
+    {
+      "id": "F031",
+      "subject": "world_main",
+      "property": "comedic_intent",
+      "value": "Direkt poénos játék.",
+      "sources": ["user_003"]
+    },
+    {
+      "id": "F032",
+      "subject": "island_main",
+      "property": "requested_naming_style",
+      "value": "A sziget, a falvak és az erdők neve legyen szándékosan fura, poénos, a SlopCity névhez hasonló szellemben.",
+      "sources": ["user_003"],
+      "note": "Névadási irány; a konkrét új helynevek még nincsenek kiválasztva."
+    },
+    {
+      "id": "F033",
+      "subject": "char_kael",
+      "property": "recurring_comic_behaviour",
+      "value": "Rendszeresen olyanokat tesz és mond, amivel saját magát alázza meg.",
+      "sources": ["user_003"]
+    },
+    {
+      "id": "F034",
+      "subject": "char_kael",
+      "property": "typical_environment_reaction",
+      "value": "A környezete adja alá a lovat vagy sajnálja.",
+      "sources": ["user_003"]
+    },
+    {
+      "id": "F035",
+      "subject": "char_kael",
+      "property": "reaction_to_criticism",
+      "value": "Minden kritikát poénra vesz.",
+      "sources": ["user_003"]
+    },
+    {
+      "id": "F036",
+      "subject": "char_kael",
+      "property": "opinion_pattern",
+      "value": "Mindenről saját, jól megformált véleménye van, és ragaszkodik hozzá.",
+      "sources": ["user_003"]
     }
   ]
 }
