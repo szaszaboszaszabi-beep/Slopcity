@@ -4,7 +4,7 @@ Frissítve: 2026. november 26.
 
 ## A feladat
 
-A felhasználó a fő küldetésszál lépésenként vezetett kidolgozását kéri, három vagy négy befejezéssel. Most a történet közös célját és a befejezések alapvető különbségét tisztázzuk. A játékmenetet külön beszélgetésben tervezi. A helynévválasztás nyitva maradt, de nem akadálya a történeti munkának.
+A felhasználó a fő küldetésszál lépésenként vezetett kidolgozását kéri, három vagy négy befejezéssel. A legújabb pontosítás szerint Káel fillérbaszó: csak a koncertekre eljutásra akar költeni, minden mást ingyen vagy szívességekért akar. Ezt a karakteren és a főszálon átvezettük. A következő kérdés a szívességekért cserébe kért munka teljesítése. A játékmenet külön ágban készül, a helynévválasztás továbbra is nyitott.
 
 ## Mérvadó anyagok
 
@@ -23,13 +23,15 @@ A játék szándékosan poénos. Káel rendre maga alázza meg magát, a környe
 
 A főszál kért összetevői: Antifa és NS underground réteg, lehúzós helyek, magánszervezők. Káel jóban van az Exhumed Divinity, Betegszar, Vaginal Reflux és Kuru zenekarokkal. Politikai besorolást nem kaptak. A kért három vagy négy befejezés pontos jelentése még nyitott. Forrás: user_004; napló: D007.
 
+Káel fillérbaszósága és a mindent ingyen vagy szívességekért akarás rögzített alapvonás. Nem felszerelést vásárolgató és nem fizetős fellépést könnyen elfogadó ember. Az eredeti basszusgitáros példa hangszervágyként maradt meg; a beszerzés módja az új pontosításhoz igazodik. Nem döntöttük el, mennyi pénze van, és hogy a szívességért kért munkát rendesen teljesíti-e. A nagyobb zenekarral való fellépés célját a felhasználó nem vonta vissza. Forrás: user_005; napló: D008.
+
 ## Az aktuális javaslatok
 
-Első történeti ajánlás: egy közeledő nagy underground koncertest legyen a közös cél. Több, korábban előkészített kimenethez vezethetne: valódi előzenekari hely, megvásárolt korai nyitósáv, másik baráti koncert, illetve tényleges fellépés nélküli kudarc. A legfontosabb következő kérdés, hogy minden befejezésben teljesüljön-e a nagyobb zenekarral való fellépés. A kudarc mint teljes értékű finálé még nincs elfogadva. A MAIN_STORY.md alternatív szerkezeteket és a közös kidolgozás menetét is tartalmazza.
+Első történeti ajánlás: egy közeledő nagy underground koncertest legyen a közös cél. Több, korábban előkészített kimenethez vezethetne: valódi előzenekari hely, összeegyeztethetetlen szívességek árán szerzett fellépés, másik baráti koncert, illetve tényleges fellépés nélküli kudarc. A korábbi megvásárolt nyitósáv ötletét elvetettük. A kudarc mint teljes értékű finálé továbbra is nyitott; a felhasználó a karakter pontosításával folytatta a beszélgetést. A MAIN_STORY.md alternatív szerkezeteket és a közös kidolgozás menetét is tartalmazza.
 
 Ajánlott névsor: Lötty-sziget, Zoknifok (parti falu), Alsósehol (völgyi falu), Púposhát (dombvidék), Papucsos (városközeli erdő), Nyekk-erdő (északkeleti erdő). Egyik új név sincs még elfogadva; a kánonban a helyek neve továbbra is null. A SlopCity név már rögzített.
 
-A KAEL.md ajánlott értelmezése szerint Káel kívülről önmagát alázza meg, belülről a saját kész magyarázataival működik. Tárgycserével oldaná meg a tudáshiányt, az ismeretséget fellépési ígéretnek veszi, a kifogást különleges előnynek magyarázza. Az ajánlott nagyobb történeti irány változatlan Káel egyre fontosabb helyzetekben; ez még nincs kiválasztva. Az önbizalma megmaradhat, a kudarcok külső következményei attól még érvényesülnek.
+A KAEL.md ajánlott értelmezése szerint Káel az ingyenességet túlértékeli az idővel, macerával és kapcsolati árral szemben. Az ismeretségből kedvezményt vár, a kritikát saját magyarázatával fordítja át. A zenészi elismerést hajszoló korábbi értelmezés helyett a koncertmánia és költségkerülés szervezi a döntéseit. Az ajánlott nagyobb történeti irány továbbra is változatlan Káel egyre fontosabb helyzetekben; ez még nincs kiválasztva.
 
 A nagyváros javasolt belső körzetei: központ, műhelynegyed, sűrű lakónegyed, kertváros. A megadott utazási idők és gazdasági szerepek feltevések; nem írják elő a játszható térkép méretét vagy a valós várakozást.
 
@@ -37,6 +39,7 @@ A basszusgitáros példa pontosítása és gyártói forrása a KAEL.md végén 
 
 ## Amit még nem döntöttünk el
 
+- Káel mennyire végzi el a szívességekért cserébe kért munkát; tényleges anyagi helyzete sincs megadva.
 - A főszál közös eseménye és szerkezete; három vagy négy finálé legyen-e, és lehessen-e teljes kudarc.
 - A négy baráti zenekar történeti szerepe, a konkrét szervezők és helyszínek, a politikai kapcsolatok és a küldetések.
 - A sziget, a falvak, az erdők és a dombvidék végleges neve; ország, korszak, éghajlat és térképi méret.
@@ -49,6 +52,6 @@ A basszusgitáros példa pontosítása és gyártói forrása a KAEL.md végén 
 
 ## Következő lépés
 
-A felhasználóval tisztázni: minden befejezésben ténylegesen fellépjen-e Káel a nagyobb zenekarral, vagy a kudarc is lehet teljes értékű történeti lezárás. Utána kiválasztani a főszál szerkezetét, és ahhoz rendelni a zenekarokat, szervezőket és helyszíneket. Egyszerre egy lényegi döntést kérjünk; a teljes küldetéslistát még ne tekintsük késznek.
+A felhasználóval tisztázni: ha egy ingyen belépőért cserébe pakolást kérnek, Káel rendesen elvégzi-e, vagy abból is ki akar bújni. Utána térünk vissza a fellépés és a kudarc mint befejezés kérdésére, majd a szerkezet és a szereplők részleteire. Egyszerre egy lényegi döntést kérjünk; a teljes küldetéslistát még ne tekintsük késznek.
 
 A teljes főtörténet még nincs kidolgozva. A MAIN_STORY.md első munkaváltozata a következő közös döntést készíti elő, nem elfogadott végleges terv.

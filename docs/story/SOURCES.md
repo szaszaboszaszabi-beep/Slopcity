@@ -29,3 +29,9 @@ Az „Igen” az előző ajánlásra válaszolt: délkeleti öbölváros, délny
 Forrásazonosító: user_004. Dátum: 2026. november 26.
 
 > Dolgozzuk ki a történet fő küldetés szálát. Mondjuk 3 vagy 4 különböző befejezéssel lehessen odajutni. Legyenek benne Antifa underground réteg, ns underground réteg, legyenek a lehúzós helyek, meg magánszemélyek akik szerveznek bulikat, pár zenekar (Exhumed Divinity, Betegszar, Vaginal Reflux, Kuru mondjuk kezdésnek) akikkel jóban van Káel is. Vezess végig egy ilyen világ és küldetésszál elkészítésén. Segíts, mert egyedül el fogok veszni ebben.
+
+## Káel fillérbaszó alapvonása
+
+Forrásazonosító: user_005. Dátum: 2026. november 26.
+
+> Káel személyisége ne ilyen legyen. Fillérbaszó legyen. Ne akarjon semmire se költeni csak arra, hogy minden koncertre eljusson. Viszont mindent akar, csak ingyen vagy szívességekért.

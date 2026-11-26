@@ -47,3 +47,9 @@ Forrás: user_004, SOURCES.md.
 A felhasználó a fő küldetésszál közös, lépésenként vezetett kidolgozását kéri, irányadóan három vagy négy befejezéssel. A világban jelen legyen Antifa és NS underground réteg, lehúzós helyek és magánszervezők. Káel jóban van az Exhumed Divinity, Betegszar, Vaginal Reflux és Kuru zenekarokkal. A zenekarok politikai besorolása nincs megadva. A közös finálé, a konkrét küldetések és a lehetséges kudarc mint teljes befejezés még megvitatásra váró javaslatok.
 
 A korábbi névjavaslatokra nem érkezett döntés; a felhasználó most a történeti főszálra helyezi a hangsúlyt. Ez nem jelenti a munkanevek elfogadását.
+
+### D008 Káel pénzhez és szívességekhez való viszonya
+
+Forrás: user_005, SOURCES.md. A korábbi karakterterv és főszál költekező feltételezéseit felülírja.
+
+Káel fillérbaszó. Semmire nem akar költeni, kivéve arra, hogy minden koncertre eljusson. Mindent akar, de ingyen vagy szívességekért. A felszerelést vásárolgató karakter és a magától fizetős fellépést választó Káel nem felel meg ennek az alapnak. A korábbi öthúrosbasszus-példa hangszervágyként megmarad, a beszerzés módja ehhez a pontosításhoz igazodik. A tényleges anyagi helyzete és a szívességekért cserébe kért munka teljesítéséhez való viszonya még nyitott. A korábbi személyes cél, a nagyobb zenekarral való fellépés nem lett visszavonva.

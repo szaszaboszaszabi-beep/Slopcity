@@ -23,6 +23,11 @@
       "id": "user_004",
       "file": "SOURCES.md",
       "section": "A fő küldetésszál kért elemei"
+    },
+    {
+      "id": "user_005",
+      "file": "SOURCES.md",
+      "section": "Káel fillérbaszó alapvonása"
     }
   ],
   "entities": [
@@ -257,10 +262,11 @@
       "id": "F017",
       "subject": "char_kael",
       "property": "character_baseline",
-      "value": "Tipikusan buta, egyszerű ember.",
+      "value": "Tipikusan buta, egyszerű és fillérbaszó ember.",
       "sources": [
         "user_001",
-        "user_002"
+        "user_002",
+        "user_005"
       ]
     },
     {
@@ -372,11 +378,12 @@
       "id": "F029",
       "subject": "char_kael",
       "property": "author_example_of_reasoning",
-      "value": "Öthúros basszus vásárlásától vár mélyebb hangzást, mert több rajta a húr.",
+      "value": "Öthúros basszustól vár mélyebb hangzást, mert több rajta a húr.",
       "sources": [
-        "user_002"
+        "user_002",
+        "user_005"
       ],
-      "note": "Felhasználói karakterpélda. A hangszerelméleti magyarázatot nem tekintjük bizonyított fizikai ténynek; lásd a KAEL.md szerzői megjegyzését."
+      "note": "Az eredeti vásárlási példát a user_005 pénzköltési pontosítása felülírja: a kívánt hangszert is ingyen vagy szívességért akarja megszerezni. Az eredeti idézet megmaradt a SOURCES.md fájlban. A hangszerelméleti magyarázatot lásd a KAEL.md végén."
     },
     {
       "id": "F030",
@@ -473,6 +480,22 @@
       "value": ["band_exhumed_divinity", "band_betegszar", "band_vaginal_reflux", "band_kuru"],
       "sources": ["user_004"],
       "note": "Káel jóban van a négy zenekarral. Ebből nem következik politikai kötődés vagy automatikus fellépési ajánlás."
+    },
+    {
+      "id": "F041",
+      "subject": "char_kael",
+      "property": "spending_priorities",
+      "value": "Nem akar semmire költeni, csak arra, hogy minden koncertre eljusson.",
+      "sources": ["user_005"],
+      "note": "A koncertre eljutás az elfogadott kivétel, nem kötelező költés: ahhoz is kereshet ingyenes megoldást. A pénzének mennyisége nincs megadva."
+    },
+    {
+      "id": "F042",
+      "subject": "char_kael",
+      "property": "acquisition_preference",
+      "value": "Mindent akar, de ingyen vagy szívességekért akar hozzájutni.",
+      "sources": ["user_005"],
+      "note": "Az, hogy a viszonzásként kért munkát mennyire végzi el, még nincs eldöntve."
     }
   ]
 }
