@@ -74,3 +74,15 @@ user_010 · 2026. november 26.
 user_011 · 2026. november 26.
 
 > Most Indíts sok subagentet és teljes részletességében dolgozd ki az egyes küldetéseket, azok minden sajátosságával, amit egy játék fejlesztésnél tudni kell.
+
+## Tíz részletes mellékszál és négy kötött alaphelyzet
+
+Forrásazonosító: user_013. Dátum: 2026. november 26.
+
+> Dolgozz ki 10 különböző mellékszálat. Az egyikben a papokat figurázzuk ki, a másikban egy takarítás közben nyitunk rá egy bdsm párosra ahol meg kell verekedni a domina nővel, legyen egy olyan ahol random zenekarhoz beengednek a backstagebe és véletlen elszakítjuk a húrokat a koncert előtt közvetlen. Legyen egy olyan ahol egy kocsmában kulázó versenyt kell játszani egy random részeggel. Meg ehhez hasonló, de legyen 10 és részletesen kidolgozott sidequest.
+
+## A mellékszálak feltöltése a GitHub-repóba
+
+Forrásazonosító: user_014. Dátum: 2026. november 26.
+
+> Ha kész, akkor frissitsd ezt is a github repóba.

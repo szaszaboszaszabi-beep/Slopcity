@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated_on": "2026-11-26",
   "language": "hu",
-  "purpose": "Kizárólag a felhasználó által rögzített történeti tények és követelmények. Az ügynöki javaslatok az ISLAND.md, KAEL.md és a MainQuestLine mappa tervezeteiben vannak.",
+  "purpose": "Kizárólag a felhasználó által rögzített történeti tények és követelmények. Az ügynöki javaslatok az ISLAND.md, KAEL.md, MainQuestLine és SideQuestLine tervezeteiben vannak.",
   "sources": [
     {
       "id": "user_001",
@@ -58,6 +58,16 @@
       "id": "user_011",
       "file": "SOURCES.md",
       "section": "A küldetések teljes fejlesztési részletezése subagentekkel"
+    },
+    {
+      "id": "user_013",
+      "file": "SOURCES.md",
+      "section": "Tíz részletes mellékszál és négy kötött alaphelyzet"
+    },
+    {
+      "id": "user_014",
+      "file": "SOURCES.md",
+      "section": "A mellékszálak feltöltése a GitHub-repóba"
     }
   ],
   "entities": [
@@ -718,6 +728,31 @@
         "user_011"
       ],
       "note": "A kidolgozás kért mélysége és munkamódja. Az új részletek továbbra is javaslatok; ez önmagában nem Unity-projekt vagy játékrendszer építésének megrendelése."
+    },
+    {
+      "id": "F059",
+      "subject": "world_main",
+      "property": "requested_sidequests",
+      "value": {
+        "count": 10,
+        "detail": "Tíz különböző, részletesen kidolgozott mellékszál.",
+        "required_situations": [
+          "Papokat kifigurázó mellékszál.",
+          "Takarítás közben Káel rányit egy BDSM párosra, és meg kell verekednie a domina nővel.",
+          "Egy véletlenszerű zenekar backstage-ébe beengedik Káelt, aki közvetlenül a koncert előtt véletlenül elszakítja a húrokat.",
+          "Kocsmában kulázóverseny egy véletlenszerű részeggel."
+        ]
+      },
+      "sources": ["user_013"],
+      "note": "A darabszám, a részletesség és a négy alaphelyzet felhasználói követelmény. A további hat téma, a szereplők, helyszínek, dialógusok, harci megoldások, feloldások és jutalmak a SideQuestLine munkaváltozatai. A kért verekedés önmagában nem oldja fel a fegyveres játékmenet kizárását."
+    },
+    {
+      "id": "F060",
+      "subject": "world_main",
+      "property": "sidequest_delivery_requirement",
+      "value": "Az elkészült mellékszálak anyagát a projekt meglévő GitHub-repójába is fel kell tölteni.",
+      "sources": ["user_014"],
+      "note": "Átadási utasítás, nem a hozzáadott történeti javaslatok tartalmi jóváhagyása."
     }
   ]
 }

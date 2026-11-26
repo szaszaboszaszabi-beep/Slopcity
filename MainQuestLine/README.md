@@ -11,6 +11,7 @@ A 34 küldetés és a négy finálé egy teljes történeti javaslat. A parti fa
 3. Az [első tíz](01-10.md), a [középső tíz](11-20.md), a [szombati vállalások](21-30.md) és az [új parti ág](31-34.md) rövid jelenetvázlat. A [küldetésadatok](KULDETESEK.json) tartalmazzák a pontos előfeltételeket, kizárásokat, bukásokat és végpontokat.
 4. A [területleírás helyszínjegyzéke](../docs/story/ISLAND.md) városra és vidékre bontja a jelenetek térigényét, és mind a 34 küldetéshez megadja a helyszínt. Az épületek összevonása és városrészi elhelyezése területi javaslat.
 5. A [részletes fejlesztési munkafüzet](RESZLETES/README.md) küldetésenként külön lapra bontja a játszható fázisokat, párbeszédeket, kimeneteket, mentési eseteket, gyártási igényeket és elfogadási próbákat. A közös működési, helyszín- és karaktercsomagok az egyedi lapokhoz kapcsolódnak. Minden új részlet munkaváltozat.
+6. A [tíz önálló mellékszál](../SideQuestLine/README.md) külön SQ01–SQ10 azonosítókat használ. Nem előfeltételei a főszálnak, és nem adnak szombati ajánlást, belépőt vagy foglalást. A feloldásuk és lezárásuk külön tervezeti szabály; az itteni 34 küldetés kapcsolatai változatlanok.
 
 ## A hét három része
 

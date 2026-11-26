@@ -13,6 +13,7 @@ A játék történetének és világának helyi nyilvántartása. A főszereplő
 | [KAEL.md](docs/story/KAEL.md) | Káel karakterének munkaváltozata és a humor szerzői szabályai. |
 | [MainQuestLine](MainQuestLine/README.md) | 34 küldetés, tíz megbízó, külön parti falusi ág, elbukható szálak, négy befejezés és a kirajzolt küldetésfa. |
 | [Részletes küldetések](MainQuestLine/RESZLETES/README.md) | Egyedi fejlesztési küldetéslapok, közös működés, párbeszéd és folytonosság, helyszín- és assetigények, elfogadási próbák. |
+| [Tíz mellékszál](SideQuestLine/README.md) | SQ01–SQ10: különálló, részletes feladatok, minijátékok, döntések, kárenyhítés, helyszínek és párbeszédek. Új történeti munkaváltozatok. |
 | [STATE.md](docs/story/STATE.md) | Rövid belépési pont: hol tartunk, mit kell következőként eldönteni. |
 | [DECISIONS.md](docs/story/DECISIONS.md) | A valóban meghozott döntések és módosítások időrendje. |
 | [SOURCES.md](docs/story/SOURCES.md) | A felhasználói alapanyag megőrzött szövege és a forrásazonosítók. |

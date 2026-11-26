@@ -79,3 +79,13 @@ user_010. A felhasználó az azonos karakterhez tartozó küldetések körül k�
 ### D014 A 34 küldetés részletes fejlesztési munkaváltozata
 
 user_011. A felhasználó sok subagenttel kéri a meglévő küldetések teljes, játékfejlesztéshez használható kidolgozását. Az átadás helye a MainQuestLine/RESZLETES mappa: egyedi küldetéslapok, közös működési szerződés, helyszín- és assetigények, karakterhang és folytonosság, valamint ellenőrzési bizonyíték. A felhasználó a kidolgozást rendeli meg; ettől a hozzáadott dialógusok, időértékek, belső állapotok és gyártási megoldások nem válnak jóváhagyott kánonná. A meglévő gráf változatlan referencia, a dokumentáció nem elkészült játék vagy Unity-megvalósítás.
+
+### D016 Tíz önálló, részletes mellékszál
+
+user_013. A felhasználó tíz különböző mellékszál részletes kidolgozását kéri. Négy kötelező alaphelyzet: papok kifigurázása; takarítás közben egy BDSM párra rányitás és verekedés a domina nővel; egy véletlenszerű zenekar backstage-ébe történő beengedés után a húrok véletlen elszakítása közvetlenül koncert előtt; kocsmai kulázóverseny egy véletlenszerű részeggel. A véletlen a húrszakadásra vonatkozik; a backstage-beengedés lehet kifejezetten engedélyezett. Ezek a kért tartalmi elemek, nem helyettesíthetők általános takarítással, párbeszédes harckerüléssel vagy szellentőversennyel.
+
+A részletes munkaváltozat a `SideQuestLine` mappában készül, SQ01–SQ10 azonosítókkal. A további hat téma, minden új név, épület, párbeszéd, jutalom és a főszálhoz való időzítés javaslat. A nem szexuális, ruhás, nem halálos dulakodás az SQ02 szerzői megoldása; a jelenet minden résztvevője felnőttként írt munkaváltozat, Káel pontos életkora továbbra sincs rögzítve. Az új mellékszálak nem írják át a 34 fő küldetést és a négy finálét. Az F041–F044 pénz-, munka- és kárenyhítési alapjai rájuk is érvényesek. Nem készül Unity-projekt.
+
+### D017 A mellékszálak távoli átadása
+
+user_014. Az elkészült mellékszálakat a meglévő `szaszaboszaszabi-beep/Slopcity` GitHub-repóba is fel kell tölteni. Az utasítás erre a munkacsomagra vonatkozik; a korábban vagy másik munkaszakaszban létrejött, még nem commitolt változások önálló anyagok maradnak. A feltöltés nem teszi a tervezeti részleteket elfogadott kánonná.

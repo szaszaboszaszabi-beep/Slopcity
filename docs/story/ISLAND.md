@@ -172,9 +172,30 @@ Az alábbi hozzárendelés a fenti területi munkaváltozatot követi. A „java
 | **33** · Mög ne tekerd | Parti falu: udvari próbahely a konyhaablak előtt, hangfal, mikrofon és kábelút. |
 | **34** · A kamera mögött | Parti falu: ugyanaz az udvari próbahely, mozgatható kerti asztal és videózó telefon; utána Pista városi visszafuvarja. |
 
+## A tíz mellékszál külön helyszínmutatója — javaslat
+
+A [SideQuestLine](../../SideQuestLine/README.md) tíz önálló mellékszálat ad. A négy kért alaphelyzet felhasználói követelmény; az alábbi konkrét helyek, útvonalak és további témák munkaváltozatok. A [részletes tércsomag](../../SideQuestLine/HELYSZINEK.md) tartalmazza az érkezést, munkapontokat, mentési teret és kijáratot. A főszál 34 sorát ez a külön mutató nem számozza át.
+
+| Mellékszál | Terület és helyazonosító | A szükséges térbeli bővítés |
+| --- | --- | --- |
+| [SQ01 · Papok és az első sor](../../SideQuestLine/SQ01.md) | SlopCity · új `loc_city_church` | Templom és plébániaudvar, szék- és térdeplőtároló, kordonozott ülőhelyek, felborult rakomány mellett megnyitható oldalsó átjáró. |
+| [SQ02 · Panziótakarítás és verekedés](../../SideQuestLine/SQ02.md) | SlopCity · új `loc_city_guesthouse` | Recepció, takarítószertár, vendégajtók, takarásban maradó magánszoba, a küszöbön kívül ruhás dulakodásra alkalmas tágas folyosórész. |
+| [SQ03 · Húrszakadás a backstage-ben](../../SideQuestLine/SQ03.md) | SlopCity · meglévő `loc_city_kettes_kassza` | Másik, hétköznapi koncert backstage-e, gitárállvány, elérhető saját cserehúrok és engedélyezett tartalék hangszer, szabad munkapad és színpadi átadó. |
+| [SQ04 · Kocsmai kulázóverseny](../../SideQuestLine/SQ04.md) | Völgyi falu · meglévő `loc_valley_pub` | Két privát WC-fülke, kívül maradó bíró és nézők, kézmosó, lezárható hibás rész és működő utcai kijárat. |
+| [SQ05 · Elszínezett díszterítő](../../SideQuestLine/SQ05.md) | SlopCity · meglévő `loc_city_home` | Közös mosókonyha külön válogatóasztallal, kosarakkal, öblítőmedencével és szárítósorral; nem új üzlet. |
+| [SQ06 · Falusi búcsúztató](../../SideQuestLine/SQ06.md) | Völgyi falu · meglévő `loc_valley_village_hall` | Más időpontú gyásztermi használat, védett beszédasztal és lapgyűjtő udvar; gyalogkapcsolat a koszorú téves kocsmai leadásához és a megállóhoz. |
+| [SQ07 · Erdei reklámforgatás](../../SideQuestLine/SQ07.md) | Városközeli erdő · új `loc_forest01_film_clearing` | Ideiglenes filmes tisztás, műkaki-kellékmező, tiszta munkaasztal, gyűjtő és szabad gyalogos kerülő. |
+| [SQ08 · Félresikerült halfüstölés](../../SideQuestLine/SQ08.md) | Parti falu · meglévő `loc_coast_fish_yard` | Füstölő és külön kóstolótér, friss levegős várakozó, lefedhető tiszta adagok; az üzemi ajtót a személyzet kezeli. |
+| [SQ09 · Életmódguru a szélben](../../SideQuestLine/SQ09.md) | Dombvidék · új `loc_upland_retreat` | Ideiglenes napellenzős tábor, csomagpont, szélárnyékos menedék, biztonságosan gyűjthető szétszórt holmik és fuvarforduló. |
+| [SQ10 · Téves riasztás a csendtúrán](../../SideQuestLine/SQ10.md) | Távoli erdő · új `loc_forest02_hide_walk` | Jelölt erdei ösvény, talajszinti les, másik túracsoport jelzőpontja és közös létszámellenőrző várakozó. |
+
+Az eloszlás **4 városi + 2 völgyi falusi + 1 parti falusi + 1 dombvidéki + 1 városközeli erdei + 1 távoli erdei = 10 mellékszál**. Két új városi épület és három kisebb külterületi munkapont szerepel a javaslatban. A földrajzi egységek száma továbbra is **egy nagyváros, két falu, két erdő és egy dombvidék**.
+
+Káel a városban gyalog is eljut a munkákhoz; a vidéki feladatoknak a pénzköltési alaphoz illő, munkával viszonzott fuvarjuk is van. A fuvarautót vagy kisbuszt az adott megbízó vagy kijelölt vezető vezeti. A dombvidéki táborhoz és a távoli erdőhöz javasolt bekötő a meglévő északi útágból vagy faluközi összekötőből ágazik ki; külön közvetlen buszjárat egyikhez sincs rögzítve. Az SQ03 koncertje és az SQ06 teremhasználata másik időpont, mint a főszál érintett eseményei. Ezek a helyek nem rövidítik le a főszál döntési útjait.
+
 ## Kockázatok és nyitott döntések
 
-A jelenlegi 34 küldetésből **25 városi, 5 völgyi falusi és 4 parti falusi helyszínű**; a 12 vidéki célja ellenére SlopCityben játszódik. A parti falu hiányát a felhasználó által kért új ág tölti ki. A kertváros önálló feladatai, a dombvidék és a két erdő még nem kapott küldetést. Ha az egész szigetet a főszálon is be akarjuk járni, ezekhez külön történeti okot kell találni. A két falu eltérő szerepet kap: a parti falu a városi lehetőséghez vezető hétköznapi kerülő, a völgyi falu az E3 szombati koncertjének helye.
+A jelenlegi 34 fő küldetésből **25 városi, 5 völgyi falusi és 4 parti falusi helyszínű**; a 12 vidéki célja ellenére SlopCityben játszódik. A parti falu hiányát a felhasználó által kért új ág tölti ki. A dombvidék és a két erdő az SQ07/SQ09/SQ10 javaslatával külön mellékfeladatot kapott; a főszálban továbbra sem szerepelnek. A kertváros az erdei forgatás megközelítési útja, saját külön küldetése nincs. A két falu eltérő főszálbeli szerepe megmarad: a parti falu a városi lehetőséghez vezető hétköznapi kerülő, a völgyi falu az E3 szombati koncertjének helye.
 
 1. Maradjon-e az ajánlott névsor: Lötty-sziget, Zoknifok, Alsósehol, Papucsos, Nyekk-erdő és Púposhát? A SlopCity már rögzített.
 2. Milyen országot, korszakot és éghajlatot idézzen a hétköznapi környezet? A vegyes névvilág önmagában nem dönti el ezeket.
@@ -182,4 +203,4 @@ A jelenlegi 34 küldetésből **25 városi, 5 völgyi falusi és 4 parti falusi 
 4. Maradjon-e a zenebolt kirakata a két plakátos jelenet közös felülete, illetve a zenekari bázis a pakolás és a sajtófotó közös helye? Ezek az összevonások most területi javaslatok.
 5. Nóri pénteki közösségi estje maradjon külön épületben, vagy legyen a Kettes Kassza másik napi használata? A nyomdától való távolságot és a konyhát mindkét változatnak biztosítania kell.
 6. Milyen erős legyen a parti tájszólás a hosszabb párbeszédekben? A vidékies, egyszerű, bután szó szerinti hang követelmény; a konkrét szóalakok és Pista, Marika, Lali jellemei javaslatok.
-7. Kapjon-e a dombvidék és a két erdő saját történeti feladatot? Jelenleg csak területi hátterük van; a főszálat ehhez külön kellene módosítani.
+7. Megfelel-e a dombvidék és a két erdő SQ07/SQ09/SQ10 mellékszála? A konkrét történetek és megközelítések javaslatok; a főszál módosítása külön döntés lenne.

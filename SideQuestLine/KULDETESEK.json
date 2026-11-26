@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "status": "JAVASLAT — történeti és játékmeneti munkaváltozat",
+  "sources": [
+    "user_013",
+    "user_014"
+  ],
+  "main_quest_source": "../MainQuestLine/KULDETESEK.json",
+  "unlock_requires_any_main": [
+    "02",
+    "03"
+  ],
+  "close_on_any_main": [
+    "22",
+    "25",
+    "26",
+    "27"
+  ],
+  "semantics": {
+    "unlock": "Mind a tíz SQ külön, a 02 vagy 03 első sikeres teljesítése után vehető fel. Más SQ nem előfeltétel.",
+    "close": "Bármely felsorolt szombati vállalás teljesítése lezárja a még el nem kezdett és félbehagyott hétköznapi SQ-kat. Félbehagyott munkát a helyi NPC vesz át.",
+    "outcomes": "Három helyi lezárás küldetésenként. Az eredmény és az egyszeri jutalom külön mentendő; a nevek a küldetéslap kimeneteit követik.",
+    "timers": "Csak a külön jelzett és elfogadott helyi szakaszban futnak. Nem fogyasztják rejtve a főszál 11/15 határidejét.",
+    "main_quest_effects": "Üres lista: nincs új főszál-előfeltétel, -kizárás, -ajánlás, szombati belépő, foglalás vagy finálé.",
+    "authority": "A négy alaphelyzet és a tízes darabszám követelmény. Minden új név, konkrét történet és működési szabály javaslat."
+  },
+  "quests": [
+    {
+      "id": "SQ01",
+      "title": "Első sor a mennyországba",
+      "document": "SQ01.md",
+      "area": "city_slop_city",
+      "location": "loc_city_church",
+      "characters": [
+        "char_sq01_lambert",
+        "char_sq01_vince"
+      ],
+      "cause": "kael",
+      "outcomes": [
+        "Közös első sor",
+        "Az atya rendszere",
+        "Csak a járható udvar készül el"
+      ],
+      "main_quest_effects": []
+    },
+    {
+      "id": "SQ02",
+      "title": "Ne zavarj, felmosok",
+      "document": "SQ02.md",
+      "area": "city_slop_city",
+      "location": "loc_city_guesthouse",
+      "characters": [
+        "char_sq02_otto",
+        "char_sq02_vera"
+      ],
+      "cause": "kael",
+      "outcomes": [
+        "Talpon marad",
+        "Kocsiba ül",
+        "Félbehagyott műszak"
+      ],
+      "main_quest_effects": []
+    },
+    {
+      "id": "SQ03",
+      "title": "Három húr a kezdésig",
+      "document": "SQ03.md",
+      "area": "city_slop_city",
+      "location": "loc_city_kettes_kassza",
+      "characters": [
+        "char_sq03_donci",
+        "char_sq03_erna"
+      ],
+      "cause": "kael",
+      "outcomes": [
+        "Saját gitár, időben",
+        "Kölcsöngitár, rövid csúszás",
+        "Rövidített kezdés"
+      ],
+      "main_quest_effects": []
+    },
+    {
+      "id": "SQ04",
+      "title": "A porcelán bajnoka",
+      "document": "SQ04.md",
+      "area": "village_02",
+      "location": "loc_valley_pub",
+      "characters": [
+        "char_sq04_bogre",
+        "char_sq04_ilka"
+      ],
+      "cause": "kael",
+      "outcomes": [
+        "Bajnok, hibás vécével",
+        "Közös cím",
+        "Bögre marad a bajnok"
+      ],
+      "main_quest_effects": []
+    },
+    {
+      "id": "SQ05",
+      "title": "Fehéren, feketén, lilán",
+      "document": "SQ05.md",
+      "area": "city_slop_city",
+      "location": "loc_city_home",
+      "characters": [
+        "char_sq05_lenke"
+      ],
+      "cause": "kael",
+      "outcomes": [
+        "Megmentett díszterítő",
+        "Őszinte helyettesítés",
+        "Lenke veszi át"
+      ],
+      "main_quest_effects": []
+    },
+    {
+      "id": "SQ06",
+      "title": "A búcsúbeszéd előzenekara",
+      "document": "SQ06.md",
+      "area": "village_02",
+      "location": "loc_valley_village_hall",
+      "characters": [
+        "char_sq06_dezso",
+        "char_sq06_sari"
+      ],
+      "cause": "external",
+      "outcomes": [
+        "Teljes búcsú, későbbi koszorú",
+        "Koszorú időben, rövid beszéd",
+        "A személyzet veszi át"
+      ],
+      "main_quest_effects": []
+    },
+    {
+      "id": "SQ07",
+      "title": "Ez a szar szerepelt volna",
+      "document": "SQ07.md",
+      "area": "forest_01",
+      "location": "loc_forest01_film_clearing",
+      "characters": [
+        "char_sq07_milan",
+        "char_sq07_zsofi"
+      ],
+      "cause": "kael",
+      "outcomes": [
+        "Megmentett nagytotál",
+        "Közelről ugyanolyan kínos",
+        "Hangban marad a poén"
+      ],
+      "main_quest_effects": []
+    },
+    {
+      "id": "SQ08",
+      "title": "Füstbe ment a kóstoló",
+      "document": "SQ08.md",
+      "area": "village_01",
+      "location": "loc_coast_fish_yard",
+      "characters": [
+        "char_sq08_joli"
+      ],
+      "cause": "kael",
+      "outcomes": [
+        "A kóstoló kint folytatódik",
+        "Kisebb, rendes kóstoló",
+        "A gazda bezárja a kóstolót"
+      ],
+      "main_quest_effects": []
+    },
+    {
+      "id": "SQ09",
+      "title": "Engedd el, de előbb fogd meg",
+      "document": "SQ09.md",
+      "area": "upland_01",
+      "location": "loc_upland_retreat",
+      "characters": [
+        "char_sq09_denes",
+        "char_sq09_gabi"
+      ],
+      "cause": "external",
+      "outcomes": [
+        "Kisebb kör, nagyobb felismerés nélkül",
+        "Csak a tea marad",
+        "Gabi fejezi be"
+      ],
+      "main_quest_effects": []
+    },
+    {
+      "id": "SQ10",
+      "title": "Csendszolgálati közlemény",
+      "document": "SQ10.md",
+      "area": "forest_02",
+      "location": "loc_forest02_hide_walk",
+      "characters": [
+        "char_sq10_bercel",
+        "char_sq10_lidia"
+      ],
+      "cause": "external",
+      "outcomes": [
+        "Új csendablak",
+        "Csend van, vad nincs",
+        "A vezető lezárja"
+      ],
+      "main_quest_effects": []
+    }
+  ]
+}
