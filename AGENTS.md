@@ -1,0 +1,32 @@
+# Projektutasítások
+
+Ez a projekt jelenleg a játék történeti előkészítését tartalmazza. Ne hozz létre Unity-projektet vagy játékrendszert egy történeti beszélgetés mellékhatásaként.
+
+## Indulás minden új munkamenetben
+
+1. Olvasd el a docs/story/STATE.md fájlt.
+2. Olvasd el a docs/story/CANON.json fájlt.
+3. Olvasd el a feladathoz tartozó ISLAND.md vagy KAEL.md tervezetet, ha releváns.
+4. Eltérés vagy korábbi döntés vizsgálatakor olvasd el a DECISIONS.md és SOURCES.md megfelelő részeit.
+
+## Tények és javaslatok
+
+- A CANON.json csak a felhasználó által kimondott vagy később elfogadott tényeket tartalmazza. Egy ügynök ötlete nem lesz attól elfogadott tény, hogy szerepel egy elkészített dokumentumban.
+- A felhasználó új utasítása felülírhat korábbi döntést. A változtatást vezesd át, és őrizd meg a döntésnaplóban az előzményt.
+- Az ISLAND.md és KAEL.md hozzáadott részei megvitatásra szánt javaslatok. Ne állítsd őket jóváhagyott világnak.
+- A forrásokban szereplő szereplői véleményt különítsd el az objektív állítástól. A hangszeres példák technikai pontosságát szükség szerint ellenőrizd.
+- Ne találj ki elfogadott névként országot, korszakot, szigetnevet, faluneveket, Káel életkorát, foglalkozását, hangszeres szerepét vagy családi hátterét.
+- Használd a meglévő stabil entitásazonosítókat. Átnevezéskor az azonosító maradjon meg.
+
+## Párhuzamos munka és átadás
+
+- Az ügynök feladata előtt legyen egyértelmű a módosítható fájlok köre.
+- Párhuzamos témák szerzői ne írják egyszerre a CANON.json, STATE.md vagy DECISIONS.md fájlt; ezeket a koordináló ügynök integrálja.
+- Felhasználó által elfogadott változás után frissítsd a kánont, a döntésnaplót, az érintett tervezetet és a rövid állapotot.
+- Munkaszakasz végén a STATE.md tartalmazza az aktuális nyitott döntéseket és a következő értelmes lépést. Maradjon rövid.
+- Másik worktree vagy chat anyagát integrálás előtt hasonlítsd össze az aktuális kánonnal. Eltérés esetén ne az időbélyeg alapján találgass.
+- Dokumentummunka után ellenőrizd a hivatkozásokat, a JSON olvashatóságát, a földrajzi darabszámokat és a javaslatok állapotjelölését.
+
+## Együttműködés
+
+Magyarul, közvetlenül és indokolt kritikával dolgozz. A felhasználó kifejezetten nem kér dicsérgetést. A gyenge ötlet problémáját nevezd meg, és adj használható javítási irányt. Káel butaságát ne írd át titkos zsenialitássá; a hétköznapi mellékszereplők ne váljanak automatikusan karikatúrává.

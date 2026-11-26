@@ -1,0 +1,352 @@
+{
+  "schema_version": 1,
+  "updated_on": "2026-11-26",
+  "language": "hu",
+  "purpose": "Kizárólag a felhasználó által rögzített történeti tények. Az ügynöki javaslatok az ISLAND.md és KAEL.md tervezeteiben vannak.",
+  "sources": [
+    {
+      "id": "user_001",
+      "file": "SOURCES.md",
+      "section": "Első történeti felütés"
+    },
+    {
+      "id": "user_002",
+      "file": "SOURCES.md",
+      "section": "Káel és a sziget megadott alapjai"
+    }
+  ],
+  "entities": [
+    {
+      "id": "world_main",
+      "type": "world",
+      "name": null
+    },
+    {
+      "id": "island_main",
+      "type": "island",
+      "name": null
+    },
+    {
+      "id": "city_slop_city",
+      "type": "city",
+      "name": "Slop City"
+    },
+    {
+      "id": "district_suburb",
+      "type": "city_district",
+      "name": null
+    },
+    {
+      "id": "village_01",
+      "type": "village",
+      "name": null
+    },
+    {
+      "id": "village_02",
+      "type": "village",
+      "name": null
+    },
+    {
+      "id": "upland_01",
+      "type": "upland",
+      "name": null
+    },
+    {
+      "id": "forest_01",
+      "type": "forest",
+      "name": null
+    },
+    {
+      "id": "forest_02",
+      "type": "forest",
+      "name": null
+    },
+    {
+      "id": "char_kael",
+      "type": "character",
+      "name": "Káel"
+    },
+    {
+      "id": "band_takony",
+      "type": "band",
+      "name": "Takony"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F001",
+      "subject": "world_main",
+      "property": "reference",
+      "value": "GTA-szerű játékvilág, eltérő történettel.",
+      "sources": [
+        "user_001"
+      ]
+    },
+    {
+      "id": "F002",
+      "subject": "world_main",
+      "property": "excluded_gameplay",
+      "value": [
+        "fegyveres játékmenet",
+        "rablások",
+        "lövöldözés",
+        "bűnöző főszerep"
+      ],
+      "sources": [
+        "user_001",
+        "user_002"
+      ]
+    },
+    {
+      "id": "F003",
+      "subject": "city_slop_city",
+      "property": "residents",
+      "value": "Normális, hétköznapi emberek.",
+      "sources": [
+        "user_002"
+      ]
+    },
+    {
+      "id": "F004",
+      "subject": "world_main",
+      "property": "setting",
+      "value": "island_main",
+      "sources": [
+        "user_002"
+      ]
+    },
+    {
+      "id": "F005",
+      "subject": "island_main",
+      "property": "major_city_count",
+      "value": 1,
+      "sources": [
+        "user_002"
+      ]
+    },
+    {
+      "id": "F006",
+      "subject": "island_main",
+      "property": "village_count",
+      "value": 2,
+      "sources": [
+        "user_002"
+      ]
+    },
+    {
+      "id": "F007",
+      "subject": "island_main",
+      "property": "forest_count",
+      "value": 2,
+      "sources": [
+        "user_002"
+      ]
+    },
+    {
+      "id": "F008",
+      "subject": "island_main",
+      "property": "upland_count",
+      "value": 1,
+      "sources": [
+        "user_002"
+      ]
+    },
+    {
+      "id": "F009",
+      "subject": "city_slop_city",
+      "property": "located_on",
+      "value": "island_main",
+      "sources": [
+        "user_002"
+      ]
+    },
+    {
+      "id": "F010",
+      "subject": "district_suburb",
+      "property": "part_of",
+      "value": "city_slop_city",
+      "sources": [
+        "user_002"
+      ]
+    },
+    {
+      "id": "F011",
+      "subject": "village_01",
+      "property": "located_on",
+      "value": "island_main",
+      "sources": [
+        "user_002"
+      ]
+    },
+    {
+      "id": "F012",
+      "subject": "village_02",
+      "property": "located_on",
+      "value": "island_main",
+      "sources": [
+        "user_002"
+      ]
+    },
+    {
+      "id": "F013",
+      "subject": "upland_01",
+      "property": "located_on",
+      "value": "island_main",
+      "sources": [
+        "user_002"
+      ]
+    },
+    {
+      "id": "F014",
+      "subject": "forest_01",
+      "property": "located_on",
+      "value": "island_main",
+      "sources": [
+        "user_002"
+      ]
+    },
+    {
+      "id": "F015",
+      "subject": "forest_02",
+      "property": "located_on",
+      "value": "island_main",
+      "sources": [
+        "user_002"
+      ]
+    },
+    {
+      "id": "F016",
+      "subject": "char_kael",
+      "property": "lives_in",
+      "value": "city_slop_city",
+      "sources": [
+        "user_002"
+      ]
+    },
+    {
+      "id": "F017",
+      "subject": "char_kael",
+      "property": "character_baseline",
+      "value": "Tipikusan buta, egyszerű ember.",
+      "sources": [
+        "user_001",
+        "user_002"
+      ]
+    },
+    {
+      "id": "F018",
+      "subject": "char_kael",
+      "property": "band",
+      "value": "band_takony",
+      "sources": [
+        "user_002"
+      ]
+    },
+    {
+      "id": "F019",
+      "subject": "char_kael",
+      "property": "musical_ability",
+      "value": "Nem tud zenélni.",
+      "sources": [
+        "user_002"
+      ]
+    },
+    {
+      "id": "F020",
+      "subject": "band_takony",
+      "property": "genre",
+      "value": "Grindosabb zene; pontos műfaji besorolás nincs rögzítve.",
+      "sources": [
+        "user_002"
+      ]
+    },
+    {
+      "id": "F021",
+      "subject": "band_takony",
+      "property": "live_performance",
+      "value": "Borzalmas bulik, Káel zenei tudáshiánya miatt.",
+      "sources": [
+        "user_002"
+      ]
+    },
+    {
+      "id": "F022",
+      "subject": "char_kael",
+      "property": "concert_habit",
+      "value": "Mániákusan underground koncertekre jár; minél több koncertre el akar jutni.",
+      "sources": [
+        "user_001",
+        "user_002"
+      ]
+    },
+    {
+      "id": "F023",
+      "subject": "char_kael",
+      "property": "information_habit",
+      "value": "A zenekari tagokról minél több információt akar megtudni.",
+      "sources": [
+        "user_002"
+      ]
+    },
+    {
+      "id": "F024",
+      "subject": "char_kael",
+      "property": "personal_goal",
+      "value": "Egyszer egy nagyobb zenekarral fellépni.",
+      "sources": [
+        "user_002"
+      ],
+      "note": "A nagyobb zenekar és a közös fellépés pontos jelentése még nincs eldöntve."
+    },
+    {
+      "id": "F025",
+      "subject": "char_kael",
+      "property": "has_driving_licence",
+      "value": false,
+      "sources": [
+        "user_002"
+      ]
+    },
+    {
+      "id": "F026",
+      "subject": "char_kael",
+      "property": "transport",
+      "value": [
+        "busz",
+        "másoktól kért, tarhált fuvar"
+      ],
+      "sources": [
+        "user_002"
+      ]
+    },
+    {
+      "id": "F027",
+      "subject": "char_kael",
+      "property": "octave_knowledge",
+      "value": "Nem tudja, mi az oktáv.",
+      "sources": [
+        "user_002"
+      ]
+    },
+    {
+      "id": "F028",
+      "subject": "char_kael",
+      "property": "provocative_cd_opinion",
+      "value": "CD amúgy is elavult, ki a faszom vesz CD-t ha egy kattintás a telefonomon",
+      "sources": [
+        "user_002"
+      ],
+      "note": "Káel véleménye, nem a világ objektív igazsága."
+    },
+    {
+      "id": "F029",
+      "subject": "char_kael",
+      "property": "author_example_of_reasoning",
+      "value": "Öthúros basszus vásárlásától vár mélyebb hangzást, mert több rajta a húr.",
+      "sources": [
+        "user_002"
+      ],
+      "note": "Felhasználói karakterpélda. A hangszerelméleti magyarázatot nem tekintjük bizonyított fizikai ténynek; lásd a KAEL.md szerzői megjegyzését."
+    }
+  ]
+}
